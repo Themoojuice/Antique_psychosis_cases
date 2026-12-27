@@ -1,0 +1,15 @@
+"""Outbreaks: several people struck at once. One row per outbreak, not per person."""
+CLUSTERS = [
+ dict(ship='England', year=1826, people='"many"', what='convulsive fits, some like epilepsy', where='during a female convict voyage', surgeon_view='change from plain prison food to a rich diet, and the sea voyage', prison='', comparison='', source='ADM 101/62/5/4 (surgeon comparing ships)'),
+ dict(ship='Eliza', year=1829, people='"a very great number"', what='severe headache and fever with "complete mental derangement"', where='low latitudes', surgeon_view='intense heat', prison='', comparison='', source='ADM 101/23/6; typed journal p. 29'),
+ dict(ship='Mary III', year=1831, people='many', what='violent hysteria and convulsions', where='tropics', surgeon_view='heat, diet and distress', prison='', comparison='', source='typed journal p. 14'),
+ dict(ship='Navarino', year=1840, people='1 maniacal, 3 thought to be copying her', what='mania', where='at embarkation', surgeon_view='leaving the silent system', prison='Millbank', comparison='', source='typed journal pp. 4, 17-18'),
+ dict(ship='Rajah', year=1841, people='9 deranged, 5 of them landed; several with fits', what='derangement; "epileptical and hysterical seizures" on days 1 and 2', where='at embarkation; three again near the Equator', surgeon_view='silent system', prison='Millbank', comparison='Newgate women, about a quarter of the ship: none', source='ADM 101/63/1; typed journal p. 10'),
+ dict(ship='Sir George Seymour', year=1844, people='"many" of 345', what='convulsions, vomiting, "simulating hysteria"', where='at embarkation', surgeon_view='separate confinement', prison='Pentonville', comparison='', source='ADM 101/67/10; PMC3407954'),
+ dict(ship='Stratheden', year=1845, people='19', what='convulsions', where='straight after embarkation', surgeon_view='18 to 20 months of solitary confinement', prison='Pentonville', comparison='', source='ADM 101/69/6; PMC3407954'),
+ dict(ship='Eden', year=1848, people='19 of 193', what='convulsive fits', where='at embarkation', surgeon_view='separate confinement', prison='Pentonville', comparison='', source='PMC3407954'),
+ dict(ship='Hashemy', year=1848, people='at least 50', what='convulsions and fainting, up to nine at a time, for three days and nights', where='at embarkation', surgeon_view='solitary cells, then sudden company', prison='Pentonville and Wakefield', comparison='Parkhurst boys, who had worked together: none', source='ADM 101/32/5; Br J Psychiatry 2010;197:90; PMC3407954'),
+ dict(ship='Mountstewart Elphinstone', year=1849, people='7', what='fits "of an epileptic nature"', where='the day after embarkation', surgeon_view='separate confinement', prison='Pentonville', comparison='Portland prisoners: none', source='ADM 101/55/9; PMC3407954'),
+ dict(ship='Duke of Cornwall', year=1850, people='20 listed, many more unlisted', what='hysterical fits, days without speech, paralysis, "extravagant hallucinations"', where='throughout', surgeon_view='heat, crowding and "sympathy"', prison='Irish prisons', comparison='', source='typed journal pp. 19-20'),
+]
+if __name__ == '__main__': print(len(CLUSTERS))
