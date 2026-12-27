@@ -8,7 +8,7 @@ def r(**k): ROWS.append(k)
 
 r(ship='Mary Anne', year=1822, name='[not named], "robust country woman"', sex='F', role='convict', dx='symptoms of insanity, seemed feigned', group='feigned or doubted', psychosis=0,
   pdf='SurgeonsJournal_MaryAnn_1822', page=2, detail='C', treatment='purge', summary='Presented with pleuritic pain, then "exhibits symptoms of insanity"; the surgeon thought it put on.')
-r(ship='Mary Anne', year=1822, name='Keziah Hulley', sex='F', role='convict', age_text='old woman', dx='insanity', group='psychosis or mania', psychosis=3, onset='1822-04-01', onset_basis='journal date',
+r(ship='Mary Anne', year=1822, name='Keziah Hulley', sex='F', role='convict', age=50, dx='insanity', group='psychosis or mania', psychosis=3, onset='1822-04-01', onset_basis='journal date',
   pdf='SurgeonsJournal_MaryAnn_1822', page=30, detail='B', restraint=1, features='excitement;wasting', outcome='unchanged at landing', prior='estrangement noticed earlier in voyage',
   summary='Long odd in manner, then mischievous and "outrageous" enough to need coercion; furious at times, wasting; still insane near landing.')
 r(ship='Brothers', year=1824, name='Miss M. Falloon', sex='F', age=18, role='free settler', dx='hysteria, nostalgia?', group='delirium', psychosis=1, onset='1823-12-17', onset_basis='journal date',
@@ -107,7 +107,6 @@ r(ship='Anna Maria', year=1851, name='Elizabeth Douglas', sex='F', age=21, role=
   features='excitement;violence;sleepless', restraint=1, treatment='strait jacket;tartar emetic in large doses', prior='treated for the same complaint in Scotland', outcome='landed to hospital', summary='Excited and strange for days, then violent; first thought to be feigning until the sleeplessness convinced the surgeon. Only large doses of tartar emetic brought sleep.')
 r(ship='John William Dare', year=1851, name='[one woman, not named]', sex='F', role='convict', dx='mania', group='feigned or doubted', psychosis=0, pdf='JohnWilliamDare1852_SJ', page=23, detail='C', outcome='recovered', summary='Counted as mania but called unimportant; punished for temper on arrival.')
 r(ship='Midlothian', year=1852, name='Catherine Duggan', sex='F', age=20, role='convict', dx='delirium', group='delirium', psychosis=1, onset='1853-02-13', onset_basis='sick-list date', ill_to='1853-02-25', pdf='Midlothian1853_SJ', page=4, detail='C', outcome='landed to hospital', summary='Twelve days listed with delirium at the end of the voyage.')
-r(ship='Midlothian', year=1852, name='[two women with hysteria and delirium]', n=2, sex='F', role='convict', dx='irregular hysteria with delirium and paralysis', group='hysteria or functional', psychosis=0, pdf='Midlothian1853_SJ', page=6, detail='A', features='delirium;paralysis;pains', outcome='landed to hospital', summary='Months of recurring hysterical delirium, pains and one-sided loss of movement.')
 r(ship='Duchess of Northumberland', year=1852, name='[woman, "partially insane" with epileptic fits]', sex='F', role='convict', dx='epileptic fits; partially insane at times', group='epilepsy with psychosis', psychosis=1, pdf='DuchessOfNorthumberland1853_SJ', page=7, detail='A', features='seizures', summary='Fits of an epileptic character and spells of partial insanity; embarked against her will.')
 
 if __name__ == '__main__':

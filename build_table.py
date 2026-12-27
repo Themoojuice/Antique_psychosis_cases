@@ -98,7 +98,8 @@ def main():
     # --- journals described in the National Archives' catalogue
     codes = {c['entry']: c for c in tsv(CODING / 'codes_catalogue.tsv')}
     for e in table(DATA / 'catalogue_entries.csv'):
-        c = codes[e['entry']]; j = journal_of(e['ref']); v = voyages.get(j, {}); role = role_of(e['role_text'])
+        c = codes[e['entry']]; j = journal_of(e['ref']); v = voyages.get(j, {})
+        head = re.split(r'disease|sick or hurt|hurt or', e['text'], maxsplit=1, flags=re.I)[0][:220]; role = role_of(e['role_text']) or role_of(re.sub(r'^Folios?[^:]*:', '', head))
         name = re.sub(r'^(?:Folios?\b.*?:\s*|case\s*no\.?\s*\d+[a-z]?\s*[,:]?\s*)', '', e['name'], flags=re.I); y = re.search(r'\d{4}', e['on_list'] or e['date'])
         place = PLACE.search(e['text'])
         rows.append(row(key=e['entry'], name=name if name else '[not named]', sex=sex_of(name, e['role_text'], v.get('service', ''), e.get('sex', '')), age=e['age'], role=role, ship=v.get('ship', ''), service=v.get('service', ''), journal=j,
@@ -118,6 +119,8 @@ def main():
                    onset=r.get('onset', ''), onset_basis=r.get('onset_basis', ''), ill_until=r.get('ill_to', ''), diagnosis=r.get('dx', ''), group=r.get('group', ''), psychosis=int(r.get('psychosis', 0)), features=r.get('features', ''), cause=r.get('cause', ''),
                    treatment=r.get('treatment', ''), outcome=r.get('outcome', ''), followup=r.get('followup', ''), detail=r.get('detail', 'C'), summary=r.get('summary', ''), lat=r.get('lat', ''), lon=r.get('lon', ''),
                    people=r.get('n', 1), sources=source, url=url, place=r.get('place', ''))
+        if len(got['onset']) == 10: got['year'] = got['onset'][:4]
+        if not re.match(r'^[\d.]*$', str(got['age'])): got['features'] = ';'.join(x for x in (got['features'], str(got['age'])) if x); got['age'] = ''
         for k in ('restraint', 'self_harm'):
             if r.get(k): got[k] = 1
         if r.get('family'): got['family_history'] = 1
@@ -126,7 +129,7 @@ def main():
         got['key'] = f"{r.get('ship', '')}|{r.get('name', '')}"; got['extra_role'] = r.get('role', ''); got['cluster'] = r.get('cluster', ''); got['prior_text'] = r.get('prior', '') if isinstance(r.get('prior'), str) else ''
         rows.append(row(**got))
     FC = 'https://femaleconvicts.org.au/convict-ships/convict-ship-records'
-    for r in module(CODING / 'rows_typed_journals.py').ROWS: add(r, 'female convict ship', f"typed journal {r['pdf']} p.{r['page']}", r.get('url', FC))
+    for r in module(CODING / 'rows_typed_journals.py').ROWS + module(CODING / 'rows_typed_second.py').ROWS: add(r, 'female convict ship', f"typed journal {r['pdf']} p.{r['page']}", r.get('url', FC))
     for r in module(CODING / 'rows_whaling.py').ROWS: add(r, 'whaler', 'whaling log ' + r.get('source_ref', ''), r.get('url', ''))
     for r in module(CODING / 'rows_navy_logs.py').ROWS: add(r, 'naval ship', "ship's log, naval-history.net", r.get('url', ''))
     for r in module(CODING / 'rows_cliwoc.py').ROWS: add(r, r.get('ship_type', ''), r.get('source_ref', ''), r.get('url', ''))
@@ -192,6 +195,11 @@ def main():
         a, b = day(c['onset']), day(c['ill_until'])
         if a and b and 0 <= (b - a).days <= 400: c['days_ill'] = (b - a).days
         elif b and a and (b - a).days < 0: c['ill_until'] = ''
+    for c in cases:
+        if not c['ship'] and c['service'] == 'naval ship': c['service'] = 'navy, ship not named'
+        try: grown = float(c['age'] or 20) >= 12
+        except ValueError: grown = True
+        if not c['role'] and c['sex'] == 'F' and grown and 'convict' in c['service'] and not c['name'].startswith('Mrs'): c['role'] = 'convict (assumed)'
     # ------------------------------------------------------------------ what happened to them afterwards
     fu = tsv(CODING / 'followup.tsv')
     for l in fu:

@@ -163,7 +163,7 @@ ADM 101/12/5,Blenheim,convict ship,1848-09-23,1849-02-22,1848,T R H Thomson,,,,,
 ADM 101/12/6A,Blenheim,convict ship,1850-03-12,1850-07-31,1850,Charles Henry Fuller,1850-03-23,Van Diemen's Land and Norfolk Island,306,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11528774/
 ADM 101/12/6B,Blenheim,convict ship,1851-07-12,1851-11-19,1851,John Smith,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528775/
 ADM 101/12/7,Blundell,convict ship,1844-02-29,1844-08-01,1844,Benjamin Bynoe,1844-03-13,Van Diemen's Land,209,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106474/
-ADM 101/12/8,Borneo,convict ship,1828-03-17,1828-10-17,1828,Oliver Sproule,1828-05-07,Van Diemen's Land,73,68,https://beta.nationalarchives.gov.uk/catalogue/id/C4106475/
+ADM 101/12/8,Borneo,female convict ship,1828-03-17,1828-10-17,1828,Oliver Sproule,1828-05-07,Van Diemen's Land,73,68,https://beta.nationalarchives.gov.uk/catalogue/id/C4106475/
 ADM 101/120/1A,Scout,naval ship,1837-01-01,1838-01-02,1837,R. Henderson Brown,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542220/
 ADM 101/120/1B,Scout,naval ship,1838-01-03,1838-06-20,1838,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542221/
 ADM 101/120/2,Serapis,naval ship,1798-12-03,1799-05-22,1798,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107239/
@@ -227,7 +227,7 @@ ADM 101/13/5,British Sovereign,convict ship,1840-10-20,1841-03-31,1840,John Gran
 ADM 101/13/6,Brothers,female convict ship,1823-10-16,1824-05-15,1823,James Hall,1823-11-20,New South Wales and Van Diemen's Land,90,88,https://beta.nationalarchives.gov.uk/catalogue/id/C4106481/
 ADM 101/13/7,Brothers,female convict ship,,,1826,,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106482/
 ADM 101/13/8,Brunswick,emigrant ship,1825-04-05,1825-06-27,1825,John Tarn,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106483/
-ADM 101/13/9,Buffalo,convict ship,,,1833,J M Hamilton,1833-05-04,New South Wales,180,177,https://beta.nationalarchives.gov.uk/catalogue/id/C4106484/
+ADM 101/13/9,Buffalo,female convict ship,,,1833,J M Hamilton,1833-05-04,New South Wales,180,177,https://beta.nationalarchives.gov.uk/catalogue/id/C4106484/
 ADM 101/130,Arrogant,naval ship,1860-08-30,1861-08-31,1860,Hart Gimlette,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107274/
 ADM 101/131,Gorgon,naval ship,1860-11-07,1861-12-31,1860,David Ramsay,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107275/
 ADM 101/132,Ranger,naval ship,1861-01-01,1861-12-31,1861,Constantine Keenan,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107276/
@@ -347,7 +347,7 @@ ADM 101/19/2,David Clark,convict ship,1841-04-29,1841-10-09,1841,Edward Jeffery,
 ADM 101/19/3,David Lyon,convict ship,1830-04-03,1830-09-04,1830,Charles Cameron,1830-04-29,Van Diemen's Land,220,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106529/
 ADM 101/19/4,David Malcolm,convict ship,1845-05-09,1845-09-21,1845,Harvey Morris,1845-05-13,Van Diemen's Land and Norfolk Island,220,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106530/
 ADM 101/19/5,Diamond,convict ship,1837-10-20,1838-04-20,1837,William McDowill,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106531/
-ADM 101/19/6,Diana,convict ship,1832-10-27,1833-06-19,1832,J Ellis,1832-12-04,New South Wales,100,99,https://beta.nationalarchives.gov.uk/catalogue/id/C4106532/
+ADM 101/19/6,Diana,female convict ship,1832-10-27,1833-06-19,1832,J Ellis,1832-12-04,New South Wales,100,99,https://beta.nationalarchives.gov.uk/catalogue/id/C4106532/
 ADM 101/19/7,Dick,convict ship,1820-09-01,1821-03-15,1820,Robert Armstrong,1820-10-02,New South Wales,140,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106533/
 ADM 101/19/8,Dorothy,convict ship,1820-03-01,1820-09-29,1820,Robert Espie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106534/
 ADM 101/190,Thetis,naval ship,1873-01-01,1873-12-31,1873,Martin Magill,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107334/
@@ -366,14 +366,14 @@ ADM 101/199,Daphne,naval ship,1878-01-01,1878-12-31,1878,,,,,,https://beta.natio
 ADM 101/2/1,Almorah,convict ship,1820-06-24,1821-01-05,1820,S Alexander,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106404/
 ADM 101/2/2,Almorah,female convict ship,1824-03-17,1824-08-26,1824,Morgan Price,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106405/
 ADM 101/2/3,America,convict ship,1829-03-04,1829-08-31,1829,Alexander Stewart,1829-04-04,New South Wales,176,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106406/
-ADM 101/2/4,America,convict ship,1830-11-15,1831-05-17,1830,Richard Lewis,1830-12-30,Van Diemen's Land,121,120,https://beta.nationalarchives.gov.uk/catalogue/id/C4106407/
+ADM 101/2/4,America,female convict ship,1830-11-15,1831-05-17,1830,Richard Lewis,1830-12-30,Van Diemen's Land,121,120,https://beta.nationalarchives.gov.uk/catalogue/id/C4106407/
 ADM 101/2/5,Andromeda,convict ship,1826-09-04,1827-03-03,1826,William Bell Carlyle,1826-10-16,Van Diemen's Land,147,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106408/
 ADM 101/2/6,Andromeda,convict ship,1830-06-30,1830-12-31,1830,George Fairfowl,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106409/
 ADM 101/2/7,Andromeda,convict ship,1832-10-29,1833-03-29,1832,David Boyter,1832-11-13,New South Wales,186,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106410/
 ADM 101/2/8,Andromeda,convict ship,,,1834,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106411/
 ADM 101/2/8A,Andromeda,female convict ship,1834-05-16,1834-10-07,1834,Henry Kelsall,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11509388/
 ADM 101/2/8B,African,naval ship,1834-06-09,1835-08-12,1834,Thomas Brenan,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11509389/
-ADM 101/2/9,Angelina,convict ship,1844-04-03,1844-08-31,1844,J E Ring,1844-04-25,Van Diemen's Land,171,166,https://beta.nationalarchives.gov.uk/catalogue/id/C4106412/
+ADM 101/2/9,Angelina,female convict ship,1844-04-03,1844-08-31,1844,J E Ring,1844-04-25,Van Diemen's Land,171,166,https://beta.nationalarchives.gov.uk/catalogue/id/C4106412/
 ADM 101/20/1,Duchess of Northumberland,convict ship,1842-09-20,1843-01-26,1842,William West,1842-10-01,Van Diemen's Land,270,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106535/
 ADM 101/20/2,Dudbrook,convict ship,1852-10-23,1853-02-24,1852,Kevern,1852-11-17,Western Australia,235,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106536/
 ADM 101/20/3,Duke of Cornwall,convict ship,1850-07-05,1850-11-04,1850,Charles Smith,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106537/
@@ -423,7 +423,7 @@ ADM 101/22/4,Eden,convict ship,1842-03-03,1842-07-13,1842,Alexander Neill,1842-0
 ADM 101/22/5,Eden,convict ship,1848-10-22,1849-02-17,1848,Robert Beith,1848-09-30,Van Diemen's Land or Port Phillip,237,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106555/
 ADM 101/22/6,Edward,convict ship,1828-09-30,1829-05-14,1828,William C Watt,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106556/
 ADM 101/22/7,Edward,convict ship,1830-08-23,1831-03-14,1830,Thomas Bell,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106557/
-ADM 101/22/8,Edward,convict ship,1834-03-07,1834-09-09,1834,Joseph,1834-04-23,Van Diemen's Land,151,146,https://beta.nationalarchives.gov.uk/catalogue/id/C4106558/
+ADM 101/22/8,Edward,female convict ship,1834-03-07,1834-09-09,1834,Joseph,1834-04-23,Van Diemen's Land,151,146,https://beta.nationalarchives.gov.uk/catalogue/id/C4106558/
 ADM 101/22/9,Edward,convict ship,1852-11-22,1853-02-28,1852,William Rogers,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106559/
 ADM 101/220,Racer,naval ship,1861-07-01,1862-06-30,1861,George Duncan,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107364/
 ADM 101/221,Royal Marine Battalion,shore,1861-11-09,1862-05-23,1861,John Elliott,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107365/
@@ -465,8 +465,8 @@ ADM 101/24/3,Elizabeth,convict ship,1827-07-06,1828-01-26,1827,Joseph H Hughes,,
 ADM 101/24/4,Elizabeth,convict ship,1831-09-03,1832-02-20,1831,William Martin,1831-10-03,Van Diemen's Land,220,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106572/
 ADM 101/24/5,Elizabeth,female convict ship,1836-04-29,1836-10-24,1836,Robert Espie,1836-06-20,New South Wales,161,156,https://beta.nationalarchives.gov.uk/catalogue/id/C4106573/
 ADM 101/24/6,Elizabeth,convict ship,1845-01-13,1845-07-04,1845,T W Jewell,,Van Diemen's Land,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106574/
-ADM 101/24/7,Elizabeth,convict ship,1846-09-09,1847-01-08,1846,H Morris,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106575/
-ADM 101/24/8,Elizabeth,convict ship,1848-02-02,1848-07-06,1848,John Smith,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106576/
+ADM 101/24/7,Elizabeth and Henry,female convict ship,1846-09-09,1847-01-08,1846,H Morris,1846-09-14,Van Diemen's Land,170,165,https://beta.nationalarchives.gov.uk/catalogue/id/C4106575/
+ADM 101/24/8,Elizabeth and Henry,female convict ship,1848-02-02,1848-07-06,1848,John Smith,1848-02-11,Van Diemen's Land,170,162,https://beta.nationalarchives.gov.uk/catalogue/id/C4106576/
 ADM 101/24/9,Elphinstone,convict ship,1835-12-15,1836-05-30,1835,Colin Arrott Browning,1836-01-20,Van Diemen's Land,240,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106577/
 ADM 101/240/1A,Miranda,naval ship,1864-04-29,1864-12-31,1864,Henry Slade,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11529959/
 ADM 101/240/1B,Miranda,naval ship,1864-01-01,1864-12-31,1864,Henry Slade,,New Zealand,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11529960/
@@ -486,7 +486,7 @@ ADM 101/25/3,Emily,convict ship,1844-06-04,1844-11-27,1844,John Munro,,Van Dieme
 ADM 101/25/4,Emma Eugenia,convict ship,1837-10-07,1838-02-24,1837,Robert Wylie,1837-11-02,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106583/
 ADM 101/25/5A,Emma Eugenia,female convict ship,1841-09-09,1842-04-18,1841,John Kidd,1841-11-16,Van Diemen's Land,191,187,https://beta.nationalarchives.gov.uk/catalogue/id/C11527839/
 ADM 101/25/5B,Emma Eugenia,female convict ship,1843-11-14,1844-04-14,1843,John Wilson,1843-11-16,Van Diemen's Land,170,162,https://beta.nationalarchives.gov.uk/catalogue/id/C11527840/
-ADM 101/25/6,Emma Eugenia,convict ship,1846-01-19,1846-06-14,1846,John Wilson,1846-01-22,Van Diemen's Land,169,162,https://beta.nationalarchives.gov.uk/catalogue/id/C4106585/
+ADM 101/25/6,Emma Eugenia,female convict ship,1846-01-19,1846-06-14,1846,John Wilson,1846-01-22,Van Diemen's Land,169,162,https://beta.nationalarchives.gov.uk/catalogue/id/C4106585/
 ADM 101/25/7,Emma Eugenia,female convict ship,1850-10-25,1851-03-15,1850,John Bower,1850-10-25,Van Diemen's Land,174,165,https://beta.nationalarchives.gov.uk/catalogue/id/C4106586/
 ADM 101/25/8,Emperor Alexander,convict ship,1833-03-13,1833-08-16,1833,William Donnelly,1833-04-06,Van Diemen's Land,210,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106587/
 ADM 101/25/9,Enchantress,convict ship,1833-03-08,1833-08-05,1833,James Osborne,1833-04-06,Van Diemen's Land,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106588/
@@ -499,7 +499,7 @@ ADM 101/252/1D,Midlothian,female convict ship,1852-10-30,1853-03-03,1856,David T
 ADM 101/252/1E,Minden,convict ship,1851-06-15,1851-10-22,1851,John Gibson,1851-07-16,Western Australia,302,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11541874/
 ADM 101/252/1F,Nile,convict ship,1850-06-15,1850-10-15,1850,John Kidd,1850-06-27,Van Diemen's Land,309,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11541875/
 ADM 101/252/1G,Oriental Queen,convict ship,1852-09-22,1853-02-26,1852,D Geddes,1852-10-23,Van Diemen's Land,280,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11541876/
-ADM 101/253/1A,Phoebe Dunbar,naval ship,,,1853,,,Western Australia,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542199/
+ADM 101/253/1A,Phoebe Dunbar,convict ship,,,1853,,,Western Australia,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542199/
 ADM 101/253/1B,Ramillies,convict ship,1854-04-12,1854-08-14,1854,Daniel Ritchhie,1854-04-25,Western Australia,1,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11542200/
 ADM 101/253/1C,Robert Small,convict ship,1853-04-05,1853-09-13,1853,Harvey Morris,,Western Australia,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542201/
 ADM 101/253/1D,Scindian,convict ship,1855-01-16,1855-02-20,1855,George D. Maclaren,,Gibraltar,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542202/
@@ -507,7 +507,7 @@ ADM 101/253/1E,Sea Park,convict ship,1853-12-01,1854-04-21,1853,Joseph Caldwell,
 ADM 101/253/1F,Sibella,convict ship,1853-01-26,1853-03-02,1853,John Stewart,,Gibraltar,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542204/
 ADM 101/254/1A,Adelaide,convict ship,1855-04-02,1855-07-03,1855,Samuel Donnelly,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542117/
 ADM 101/254/1B,Castle Ellen,convict ship,1855-11-09,1856-03-26,1855,John Wilson Elliott,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542118/
-ADM 101/254/1C,Duchess of Northumberland,convict ship,1852-11-16,1853-04-27,1852,Charles Smith,1852-11-25,Van Diemen's Land,220,215,https://beta.nationalarchives.gov.uk/catalogue/id/C11542119/
+ADM 101/254/1C,Duchess of Northumberland,female convict ship,1852-11-16,1853-04-27,1852,Charles Smith,1852-11-25,Van Diemen's Land,220,215,https://beta.nationalarchives.gov.uk/catalogue/id/C11542119/
 ADM 101/254/1D,Hyderabad,convict ship,1850-08-20,1850-12-24,1850,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542120/
 ADM 101/254/1E,Horatio,naval ship,1852-01-23,1852-12-31,1852,Robert Grahame,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542121/
 ADM 101/254/1F,John William Dare,convict ship,1851-11-11,1852-05-29,1851,R Whitmore Clarke,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542122/
@@ -545,7 +545,7 @@ ADM 101/268,Impregnable,naval ship,1874-04-01,1874-12-31,1874,Henry Frederick No
 ADM 101/269,Discovery,naval ship,1875-04-15,1875-12-31,1875,Belgrave Ninnis,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107413/
 ADM 101/27/1,Fairlie,convict ship,1833-09-17,1834-03-08,1833,Alick Osborne,1833-10-14,New South Wales,376,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106598/
 ADM 101/27/2,Fairlie,convict ship,1852-02-08,1852-07-12,1852,Edward Nolloth,1852-03-09,Van Diemen's Land,306,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106599/
-ADM 101/27/3,Fanny,convict ship,1832-06-02,1833-02-19,1832,Francis Logan,1832-07-14,New South Wales,106,103,https://beta.nationalarchives.gov.uk/catalogue/id/C4106600/
+ADM 101/27/3,Fanny,female convict ship,1832-06-02,1833-02-19,1832,Francis Logan,1832-07-14,New South Wales,106,103,https://beta.nationalarchives.gov.uk/catalogue/id/C4106600/
 ADM 101/27/4,Ferguson,convict ship,1828-09-23,1829-04-08,1828,Charles Cameron,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106601/
 ADM 101/27/5,Florentia,convict ship,1827-07-23,1828-01-14,1827,James Dickson,1827-08-14,New South Wales,172,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106602/
 ADM 101/27/6,Florentia,convict ship,1830-07-16,1830-12-27,1830,Andrew Henderson,1830-08-11,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106603/
@@ -563,7 +563,7 @@ ADM 101/28/1,Forfarshire,convict ship,1843-06-08,1843-10-31,1843,,1843-06-24,Van
 ADM 101/28/2,Forth,convict ship,1829-12-20,1830-05-04,1829,William Clifford,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106605/
 ADM 101/28/3,Forth,convict ship,1830-04-27,1830-10-23,1830,Joseph Cook,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106606/
 ADM 101/28/4,Forth,convict ship,1834-08-30,1835-02-24,1834,Thomas Rovertson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106607/
-ADM 101/28/5,Francis Charlotte,convict ship,1832-07-28,1833-01-15,1832,John Osborne,1832-08-30,Van Diemen's Land,100,95,https://beta.nationalarchives.gov.uk/catalogue/id/C4106608/
+ADM 101/28/5,Francis Charlotte,female convict ship,1832-07-28,1833-01-15,1832,John Osborne,1832-08-30,Van Diemen's Land,100,95,https://beta.nationalarchives.gov.uk/catalogue/id/C4106608/
 ADM 101/280,Scout,naval ship,1873-01-01,1873-12-31,1873,Raymond H Carroll,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107424/
 ADM 101/281/1A,Esquimalt naval hospital,naval ship,1873-01-01,1873-12-31,1873,Edward Lawton Moss,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11530687/
 ADM 101/281/1B,Esquimalt naval hospital,naval ship,1874-01-01,1874-12-31,1874,Edward Lawton Moss,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11530688/
@@ -578,7 +578,7 @@ ADM 101/289/1A,Cracker,naval ship,1871-01-01,1871-12-31,1871,Alexander Turnbull,
 ADM 101/289/1B,Cracker,naval ship,1870-01-01,1870-12-31,1870,Alexander Turnbull,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542115/
 ADM 101/29/1,Garland Grove,female convict ship,1841-04-26,1841-10-18,1841,Robert Dobie,1841-06-14,Van Diemen's Land,180,175,https://beta.nationalarchives.gov.uk/catalogue/id/C4106609/
 ADM 101/29/10,Gilmore,convict ship,1843-03-12,1843-09-30,1843,James Syme,1843-04-12,Van Diemen's Land,254,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106618/
-ADM 101/29/2,Garland Grove,convict ship,1842-08-17,1843-02-21,1842,William Bland,1842-09-07,Van Diemen's Land,191,185,https://beta.nationalarchives.gov.uk/catalogue/id/C4106610/
+ADM 101/29/2,Garland Grove,female convict ship,1842-08-17,1843-02-21,1842,William Bland,1842-09-07,Van Diemen's Land,191,185,https://beta.nationalarchives.gov.uk/catalogue/id/C4106610/
 ADM 101/29/3,George Hibbert,female convict ship,1834-06-07,1834-12-18,1834,John Tarn,1834-07-22,New South Wales,144,140,https://beta.nationalarchives.gov.uk/catalogue/id/C4106611/
 ADM 101/29/4,Georgiana,convict ship,1828-10-10,1829-04-28,1828,D B Conway,1828-11-24,Van Diemen's Land,170,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106612/
 ADM 101/29/5,Georgiana,convict ship,1831-03-04,1831-08-11,1831,John Tarn,1831-03-29,New South Wales,181,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106613/
@@ -621,22 +621,22 @@ ADM 101/31/5,Guildford,convict ship,1829-05-14,1829-11-14,1829,,,,,,https://beta
 ADM 101/32/1,Hadlow,convict ship,,,1818,Thomas Christie Roylance,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106630/
 ADM 101/32/10,Hempsyke,convict ship,1851-07-21,1851-08-25,1851,Edward Nolloth,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106639/
 ADM 101/32/2,Hadlow,convict ship,1820-02-20,1820-08-15,1820,W Price,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106631/
-ADM 101/32/3,Harmony,convict ship,,,1827,,1827-05-12,New South Wales,80,77,https://beta.nationalarchives.gov.uk/catalogue/id/C4106632/
-ADM 101/32/4,Harmony,convict ship,1828-07-24,1829-02-02,1828,William Clifford,1828-09-09,Van Diemen's Land,100,95,https://beta.nationalarchives.gov.uk/catalogue/id/C4106633/
+ADM 101/32/3,Harmony,female convict ship,,,1827,,1827-05-12,New South Wales,80,77,https://beta.nationalarchives.gov.uk/catalogue/id/C4106632/
+ADM 101/32/4,Harmony,female convict ship,1828-07-24,1829-02-02,1828,William Clifford,1828-09-09,Van Diemen's Land,100,95,https://beta.nationalarchives.gov.uk/catalogue/id/C4106633/
 ADM 101/32/5,Hashemy,convict ship,1848-11-22,1849-06-22,1848,Colin Arrott Browning,1848-12-02,New South Wales,239,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106634/
 ADM 101/32/6,Hashemy,convict ship,1850-07-02,1850-11-01,1850,John William Bowler,1850-07-19,Western Australia,103,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106635/
 ADM 101/32/7,Havering,convict ship,1849-07-08,1849-12-07,1849,Thomas Bellott,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106636/
 ADM 101/32/8,Heber,convict ship,1837-03-04,1837-07-18,1837,Alexander Neill,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106637/
-ADM 101/32/9,Hector,convict ship,1835-05-19,1835-10-24,1835,Morgan Price,1835-06-11,Van Diemen's Land,134,129,https://beta.nationalarchives.gov.uk/catalogue/id/C4106638/
+ADM 101/32/9,Hector,female convict ship,1835-05-19,1835-10-24,1835,Morgan Price,1835-06-11,Van Diemen's Land,134,129,https://beta.nationalarchives.gov.uk/catalogue/id/C4106638/
 ADM 101/33/1,Henrietta,convict ship,1843-06-23,1843-11-28,1843,A B Bradford,1843-07-10,Van Diemen's Land,190,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106640/
 ADM 101/33/2,Henry,convict ship,1823-03-13,1823-08-29,1823,Thomas Davies,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106641/
-ADM 101/33/3,Henry,convict ship,1824-08-02,1825-03-01,1824,B Carlyle,1824-09-30,Van Diemen's Land,79,77,https://beta.nationalarchives.gov.uk/catalogue/id/C4106642/
+ADM 101/33/3,Henry,female convict ship,1824-08-02,1825-03-01,1824,B Carlyle,1824-09-30,Van Diemen's Land,79,77,https://beta.nationalarchives.gov.uk/catalogue/id/C4106642/
 ADM 101/33/4,Henry Porcher,convict ship,1825-06-22,1825-12-09,1825,Charles Carter,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106643/
 ADM 101/33/5,Henry Porcher,convict ship,1834-08-08,1835-01-21,1834,Thomas Galloway,1834-08-29,New South Wales,260,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106644/
 ADM 101/33/6,Henry Porcher,convict ship,1836-07-11,1836-11-28,1836,Jonathan Smith,1836-08-01,Van Diemen's Land,262,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106645/
 ADM 101/33/7,Henry Tanner,convict ship,1834-06-04,1834-11-14,1834,John Edwards,1834-06-27,New South Wales,220,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106646/
 ADM 101/33/8,Henry Wellesley,female convict ship,1835-08-27,1836-02-20,1835,Robert Wylie,1835-09-23,New South Wales,118,110,https://beta.nationalarchives.gov.uk/catalogue/id/C4106647/
-ADM 101/33/9,Henry Wellesley,convict ship,1837-06-02,1838-01-03,1837,H Leyson,1837-07-17,New South Wales,140,133,https://beta.nationalarchives.gov.uk/catalogue/id/C4106648/
+ADM 101/33/9,Henry Wellesley,female convict ship,1837-06-02,1838-01-03,1837,H Leyson,1837-07-17,New South Wales,140,133,https://beta.nationalarchives.gov.uk/catalogue/id/C4106648/
 ADM 101/34/1,Hercules,convict ship,,,1824,,1824-12-24,New South Wales,134,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106649/
 ADM 101/34/2,Hercules,convict ship,1830-05-22,1830-11-22,1830,William Martin,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106650/
 ADM 101/34/3,Hercules,convict ship,1832-05-21,1832-11-01,1832,John Edwards,1832-06-14,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106651/
@@ -652,7 +652,7 @@ ADM 101/35/3,Hooghley,female convict ship,1831-05-15,1831-10-13,1831,J Ellis,,,,
 ADM 101/35/4,Hooghley,convict ship,1834-06-28,1834-12-04,1834,James Rutherford,1834-07-25,New South Wales,260,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106661/
 ADM 101/35/5,Hope,convict ship,1842-03-31,1842-08-27,1842,Richard Lewis,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106662/
 ADM 101/35/6,Hyderabad,convict ship,1849-04-26,1849-09-04,1849,L T Cunningham,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106663/
-ADM 101/35/7,Hydery,convict ship,1832-03-03,1832-08-17,1832,Allan McLaren,1832-04-02,Van Diemen's Land,149,145,https://beta.nationalarchives.gov.uk/catalogue/id/C4106664/
+ADM 101/35/7,Hydery,female convict ship,1832-03-03,1832-08-17,1832,Allan McLaren,1832-04-02,Van Diemen's Land,149,145,https://beta.nationalarchives.gov.uk/catalogue/id/C4106664/
 ADM 101/35/8,Hyderabad,convict ship,1844-10-04,1845-03-04,1844,J O McWilliam,1844-10-15,Van Diemen's Land and Norfolk Island.,1,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106665/
 ADM 101/36/1,Isabella,convict ship,,,1818,,1818-04-03,New South Wales,2,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106666/
 ADM 101/36/2,Isabella,convict ship,1821-08-01,1822-03-14,1821,William Price,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106667/
@@ -682,7 +682,7 @@ ADM 101/38/5,John Barry,convict ship,1838-10-21,1839-03-26,1838,Campbell France,
 ADM 101/38/6,John Brewer,convict ship,1841-11-12,1842-04-27,1841,George E. Forman,1841-12-01,Van Diemen's Land,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106688/
 ADM 101/38/7,John Bull,female convict ship,1821-06-05,1822-01-07,1821,William Elyard,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106689/
 ADM 101/39/1,John Calvin,convict ship,1846-05-04,1846-10-08,1846,Henry Kelsall,1846-05-09,Van Diemen's Land and Norfolk Island,199,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106690/
-ADM 101/39/2,John Calvin,naval ship,1847-12-21,1848-05-23,1847,John Will Bowler,,Van Diemen's Land,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106691/
+ADM 101/39/2,John Calvin,female convict ship,1847-12-21,1848-05-23,1847,John Will Bowler,,Van Diemen's Land,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106691/
 ADM 101/39/3,John Renwick,female convict ship,1838-04-09,1838-09-05,1838,Andrew Smith,1838-04-25,New South Wales,173,166,https://beta.nationalarchives.gov.uk/catalogue/id/C4106692/
 ADM 101/39/4,John Renwick,convict ship,1842-11-04,1843-04-15,1842,T E Ring,1842-11-24,Van Diemen's Land,160,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106693/
 ADM 101/39/5,Joseph Somes,convict ship,1845-12-15,1846-05-29,1845,James L Clarke,1845-12-18,Van Diemen's Land,250,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106694/
@@ -691,7 +691,7 @@ ADM 101/39/7,Jupiter,convict ship,,,1832,A Ferguson,1832-12-31,Van Diemen's Land
 ADM 101/4/1,Arab,convict ship,1822-05-16,1822-11-24,1822,Charles Carter,1822-07-03,Van Diemen's Land,156,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106421/
 ADM 101/4/10,Asia,convict ship,1827-07-26,1827-12-14,1827,George Fairfowl,1827-07-25,Van Diemen's Land,158,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106430/
 ADM 101/4/2,Arab,convict ship,1834-02-08,1834-07-04,1834,Colin Arrott Browning,1834-02-22,Van Diemen's Land,230,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106422/
-ADM 101/4/3,Arab,convict ship,1835-11-20,1836-04-29,1835,William Rogers,1835-12-14,Van Diemen's Land,132,127,https://beta.nationalarchives.gov.uk/catalogue/id/C4106423/
+ADM 101/4/3,Arab,female convict ship,1835-11-20,1836-04-29,1835,William Rogers,1835-12-14,Van Diemen's Land,132,127,https://beta.nationalarchives.gov.uk/catalogue/id/C4106423/
 ADM 101/4/4,Arabian,convict ship,1846-10-31,1847-03-01,1846,Robert Wylie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106424/
 ADM 101/4/5,Argyle,convict ship,1831-02-15,1831-08-19,1831,Henry Gordon Brock,1831-03-05,Van Diemen's Land,251,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106425/
 ADM 101/4/6,Ascendant,convict ship,1851-11-17,1852-01-26,1851,James Stiell,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106426/
@@ -750,11 +750,11 @@ ADM 101/45/2,Lord William Bentinck,convict ship,,,1830,,,,,,https://beta.nationa
 ADM 101/45/2A,Lord William Bentinck,convict ship,1830-10-11,1831-01-06,1830,A Sanderson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11508974/
 ADM 101/45/2B,Lord William Bentinck,convict ship,,,1831,John J Lancaster,1832-04-28,Van Diemen's Land,186,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11508975/
 ADM 101/45/2C,Lord William Bentinck,prison hulk,,,1831,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11508976/
-ADM 101/45/2D,Lord William Bentinck,naval ship,1831-10-20,1831-11-21,1831,John Robertson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11508977/
+ADM 101/45/2D,Lord William Bentinck,troop or freight ship,1831-10-20,1831-11-21,1831,John Robertson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11508977/
 ADM 101/45/3,Lord William Bentinck,convict ship,1832-04-03,1832-09-03,1832,Andrew Henderson,1832-04-28,Van Diemen's Land,186,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106740/
 ADM 101/45/4,Lord William Bentinck,convict ship,1838-03-16,1838-09-03,1838,John Rankine,1838-04-11,Van Diemen's Land,320,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106741/
 ADM 101/45/5,Lotus,convict ship,1832-11-05,1833-05-21,1832,Henry Gordon Brook,1832-12-20,Van Diemen's Land,216,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106742/
-ADM 101/45/6,Louisa,convict ship,1827-07-06,1827-12-18,1827,Joseph Cook,1827-08-21,New South Wales,90,86,https://beta.nationalarchives.gov.uk/catalogue/id/C4106743/
+ADM 101/45/6,Louisa,female convict ship,1827-07-06,1827-12-18,1827,Joseph Cook,1827-08-21,New South Wales,90,86,https://beta.nationalarchives.gov.uk/catalogue/id/C4106743/
 ADM 101/46/1,Maitland,convict ship,1840-03-03,1840-07-22,1840,Philip Toms,1840-03-19,New South Wales,305,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106744/
 ADM 101/46/2,Maitland,convict ship,1843-07-21,1844-03-23,1843,Alan McLarin,1843-08-26,New South Wales and Norfolk Island,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106745/
 ADM 101/46/3,Maitland,convict ship,1846-05-01,1846-11-13,1846,John Robertson,1846-06-22,Van Diemen's Land.,299,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106746/
@@ -779,7 +779,7 @@ ADM 101/48/5,Margaret,female convict ship,1838-07-20,1839-01-14,1838,George Mexe
 ADM 101/48/6,Margaret,female convict ship,1840-04-20,1840-08-26,1840,C A Browning,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106765/
 ADM 101/48/7,Margaret,female convict ship,1842-11-08,1843-05-13,1842,B McAvoy,1842-12-24,Van Diemen's Land,156,152,https://beta.nationalarchives.gov.uk/catalogue/id/C4106766/
 ADM 101/48/8,Margaret,female convict ship,1843-05-14,1843-07-26,1843,John Arnold Mould,,Van Diemen's Land,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106767/
-ADM 101/49/1,Maria,convict ship,1818-03-07,1819-09-26,1818,Thomas Prosser,1818-05-15,New South Wales and Van Diemen's Land,126,119,https://beta.nationalarchives.gov.uk/catalogue/id/C4106768/
+ADM 101/49/1,Maria,female convict ship,1818-03-07,1819-09-26,1818,Thomas Prosser,1818-05-15,New South Wales and Van Diemen's Land,126,119,https://beta.nationalarchives.gov.uk/catalogue/id/C4106768/
 ADM 101/49/10,Marion,convict ship,1847-09-01,1848-02-05,1847,John Anderson,1847-09-27,Van Diemen's Land,299,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106777/
 ADM 101/49/2,Maria,convict ship,1821-08-13,1822-05-27,1821,William Hamilton,,Van Diemen's Land,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106769/
 ADM 101/49/3,Maria,female convict ship,1849-03-05,1849-07-28,1849,Edward Nolloth,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106770/
@@ -810,27 +810,27 @@ ADM 101/50/6,Marquis of Hastings,convict ship,1842-06-17,1842-11-20,1842,Alexand
 ADM 101/50/7,Marquis of Huntly,convict ship,1826-03-29,1826-09-21,1826,William Rae,1826-05-10,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106784/
 ADM 101/50/8,Marquis of Huntly,convict ship,1827-08-20,1828-02-11,1827,John Smith,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106785/
 ADM 101/50/9,Marquis of Huntly,convict ship,1830-03-11,1830-09-02,1830,William B Carlyle,1830-04-05,New South Wales,228,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106786/
-ADM 101/51/1,Martha,naval ship,1818-08-18,1819-01-04,1818,,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106788/
+ADM 101/51/1,Martha,convict ship,1818-08-18,1819-01-04,1818,,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106788/
 ADM 101/51/2,Mary,convict ship,1821-07-26,1822-01-28,1821,John Radmell,1821-08-28,New South Wales,176,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106789/
 ADM 101/51/3,Mary,female convict ship,1823-04-12,1823-11-03,1823,Harman Cochrane,1823-06-03,New South Wales and Van Diemen's Land,127,124,https://beta.nationalarchives.gov.uk/catalogue/id/C4106790/
 ADM 101/51/4,Mary,convict ship,,,1829,Robert Espie,1829-12-15,Van Diemen's Land,168,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106791/
 ADM 101/51/5,Mary,female convict ship,1831-04-28,1831-10-29,1831,Samuel Sinclair,1831-06-09,New South Wales,151,146,https://beta.nationalarchives.gov.uk/catalogue/id/C4106792/
 ADM 101/51/6,Mary,convict ship,1832-08-01,1833-01-23,1832,William C Watt,1832-08-21,New South Wales,170,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106793/
-ADM 101/51/7,Mary,convict ship,1835-03-03,1835-09-21,1835,John Inches,1835-04-13,New South Wales,179,176,https://beta.nationalarchives.gov.uk/catalogue/id/C4106794/
+ADM 101/51/7,Mary,female convict ship,1835-03-03,1835-09-21,1835,John Inches,1835-04-13,New South Wales,179,176,https://beta.nationalarchives.gov.uk/catalogue/id/C4106794/
 ADM 101/52/1,Mary Anne,female convict ship,1821-10-27,1822-05-25,1821,James Hall,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106795/
 ADM 101/52/2,Mary Anne,convict ship,1835-06-25,1835-11-12,1835,Campbell France,1835-07-06,New South Wales,306,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106796/
-ADM 101/52/3,Mary Anne,convict ship,1839-06-04,1839-11-18,1839,William Bland,1839-07-16,New South Wales,143,135,https://beta.nationalarchives.gov.uk/catalogue/id/C4106797/
+ADM 101/52/3,Mary Anne,female convict ship,1839-06-04,1839-11-18,1839,William Bland,1839-07-16,New South Wales,143,135,https://beta.nationalarchives.gov.uk/catalogue/id/C4106797/
 ADM 101/52/4,Mary Anne,female convict ship,1840-10-16,1841-03-30,1840,James Barr,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106798/
 ADM 101/52/5,Mayda,convict ship,1845-08-19,1846-01-30,1845,Alexander Kilroy,1845-08-27,VDI,199,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106799/
 ADM 101/52/6,Medina,convict ship,1823-07-19,1824-01-06,1823,John Rodmell,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106800/
 ADM 101/52/7,Medina,convict ship,1825-03-15,1825-09-16,1825,,1825-04-19,Van Diemen's Land,180,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106801/
 ADM 101/52/8,Medway,convict ship,1825-06-18,1825-12-10,1825,,1825-07-28,Van Diemen's Land,173,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106802/
 ADM 101/53/1,Mellish,convict ship,1828-10-07,1829-04-28,1828,Joseph Cook,1828-11-10,New South Wales,169,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106803/
-ADM 101/53/2,Mellish,convict ship,1830-05-04,1830-09-27,1830,John Love,1830-05-27,Van Diemen's Land,118,115,https://beta.nationalarchives.gov.uk/catalogue/id/C4106804/
+ADM 101/53/2,Mellish,female convict ship,1830-05-04,1830-09-27,1830,John Love,1830-05-27,Van Diemen's Land,118,115,https://beta.nationalarchives.gov.uk/catalogue/id/C4106804/
 ADM 101/53/3,Mermaid,female convict ship,1828-01-07,1828-07-04,1828,James Gilchrist,1828-02-15,New South Wales,99,96,https://beta.nationalarchives.gov.uk/catalogue/id/C4106805/
 ADM 101/53/4,Mermaid,convict ship,1829-10-29,1830-05-06,1829,David Boyter,1829-12-02,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106806/
 ADM 101/53/5,Mexborough,female convict ship,1841-07-28,1842-01-04,1841,J.S. Hampton,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106807/
-ADM 101/53/6,Midas,convict ship,1825-06-03,1825-12-23,1825,Charles Cameron,1825-07-22,New South Wales and Van Diemen's Land,109,107,https://beta.nationalarchives.gov.uk/catalogue/id/C4106808/
+ADM 101/53/6,Midas,female convict ship,1825-06-03,1825-12-23,1825,Charles Cameron,1825-07-22,New South Wales and Van Diemen's Land,109,107,https://beta.nationalarchives.gov.uk/catalogue/id/C4106808/
 ADM 101/53/7,Midas,convict ship,1826-08-23,1827-03-01,1826,James Morice,1826-10-07,New South Wales,148,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106809/
 ADM 101/54/1,Middlesex,convict ship,1839-06-01,1840-02-01,1839,John Baird,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106810/
 ADM 101/54/2,Minerva,convict ship,1817-09-05,1818-05-08,1817,James Hunter,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106811/
@@ -875,7 +875,7 @@ ADM 101/58/3,Parkfield,convict ship,1839-05-01,1839-09-07,1839,Alexander Neill,1
 ADM 101/58/4,Parmelia,convict ship,1832-06-18,1832-11-28,1832,R Allen,1832-07-23,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106847/
 ADM 101/58/5,Parmelia,convict ship,1833-09-18,1834-03-20,1833,A Donoghoe,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106848/
 ADM 101/58/6,Pekoe,convict ship,1840-06-03,1840-11-12,1840,Robert Bower,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106849/
-ADM 101/58/7,Persian,convict ship,1827-04-11,1827-08-10,1827,James Patten,1827-04-10,Van Diemen's Land,60,58,https://beta.nationalarchives.gov.uk/catalogue/id/C4106850/
+ADM 101/58/7,Persian,female convict ship,1827-04-11,1827-08-10,1827,James Patten,1827-04-10,Van Diemen's Land,60,58,https://beta.nationalarchives.gov.uk/catalogue/id/C4106850/
 ADM 101/58/8,Persian,convict ship,1830-06-14,1830-11-11,1830,Thomas Galloway,1830-06-26,Van Diemen's Land,198,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106851/
 ADM 101/59/1,Pestonjee Bomanjee,convict ship,1845-09-01,1846-01-12,1845,J Wingate Johnston,1845-09-06,Van Diemen's Land,300,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106852/
 ADM 101/59/2,Pestonjee Bomanjee,convict ship,1846-09-29,1847-02-28,1846,Colin Arrott Browning,1846-10-08,Van Diemen's Land,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106853/
@@ -895,11 +895,11 @@ ADM 101/6/4,Atwick,female convict ship,1837-08-21,1838-01-31,1837,Peter Leonard,
 ADM 101/6/5,Augusta Jessie,convict ship,1838-07-21,1838-12-10,1838,William Leyson,1838-08-10,Van Diemen's Land,210,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106446/
 ADM 101/6/6,Augusta Jessie,convict ship,1839-10-01,1840-04-09,1839,Thomas R Dunn,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106447/
 ADM 101/6/7,Aurora,convict ship,1835-05-25,1835-10-14,1835,Andrew Henderson,1835-06-18,Van Diemen's Land,300,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106448/
-ADM 101/6/8,Aurora,convict ship,1851-03-26,1851-08-18,1851,W J B Jones,1851-04-22,Van Diemen's Land,234,224,https://beta.nationalarchives.gov.uk/catalogue/id/C4106449/
+ADM 101/6/8,Aurora,female convict ship,1851-03-26,1851-08-18,1851,W J B Jones,1851-04-22,Van Diemen's Land,234,224,https://beta.nationalarchives.gov.uk/catalogue/id/C4106449/
 ADM 101/6/9,Australasia,female convict ship,1849-06-21,1849-10-04,1849,Alexander Kilroy,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106450/
-ADM 101/60/1,Platina,convict ship,1837-03-15,1837-11-19,1837,George Ellery Forman,1837-04-22,Van Diemen's Land,113,111,https://beta.nationalarchives.gov.uk/catalogue/id/C4106861/
+ADM 101/60/1,Platina,female convict ship,1837-03-15,1837-11-19,1837,George Ellery Forman,1837-04-22,Van Diemen's Land,113,111,https://beta.nationalarchives.gov.uk/catalogue/id/C4106861/
 ADM 101/60/2,Planter,convict ship,1832-05-14,1832-10-29,1832,Alick Osborne,1832-06-13,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106862/
-ADM 101/60/3,Planter,convict ship,1838-08-27,1839-03-16,1838,Thomas Robertson,1838-10-29,New South Wales,171,162,https://beta.nationalarchives.gov.uk/catalogue/id/C4106863/
+ADM 101/60/3,Planter,female convict ship,1838-08-27,1839-03-16,1838,Thomas Robertson,1838-10-29,New South Wales,171,162,https://beta.nationalarchives.gov.uk/catalogue/id/C4106863/
 ADM 101/60/4,Portland,convict ship,1831-10-21,1832-04-11,1831,Joseph Cook,1831-11-19,New South Wales,178,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106864/
 ADM 101/60/5,Portland,convict ship,1832-12-18,1833-07-13,1832,Charles Inches,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106865/
 ADM 101/60/6,Portsea,convict ship,1838-07-07,1838-12-22,1838,Thomas Bell,1838-07-24,New South Wales,240,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106866/
@@ -908,7 +908,7 @@ ADM 101/60/8,Prince of Orange,convict ship,,,1820,,1820-10-02,New South Wales,13
 ADM 101/60/9,Prince of Orange,convict ship,1822-03-09,1822-07-27,1822,John Crocket,1822-07-22,Van Diemen's Land,136,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106869/
 ADM 101/61/1,Prince Regent,convict ship,,,1819,,1819-09-17,New South Wales,159,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106870/
 ADM 101/61/1A,Prince Regent,convict ship,1819-09-01,1820-02-28,1819,James Hunter,1819-09-17,New South Wales,159,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11490699/
-ADM 101/61/1B,Prince Regent,naval ship,1820-06-21,1821-01-17,1820,Alexander Taylor,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11490700/
+ADM 101/61/1B,Prince Regent,convict ship,1820-06-21,1821-01-17,1820,Alexander Taylor,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11490700/
 ADM 101/61/2,Prince Regent,convict ship,1823-12-01,1824-07-21,1823,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106871/
 ADM 101/61/3,Prince Regent,convict ship,1827-05-01,1827-10-15,1827,William Rae,1827-06-08,New South Wales,181,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106872/
 ADM 101/61/4,Prince Regent,convict ship,1829-07-21,1830-01-17,1829,John Drummond,1829-08-17,Van Diemen's Land,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106873/
@@ -917,14 +917,14 @@ ADM 101/61/6,Princess Charlotte,convict ship,1824-06-12,1824-12-01,1824,John Dob
 ADM 101/61/7,Princess Charlotte,female convict ship,1827-02-09,1827-08-24,1827,Charles Cameron,1827-03-27,New South Wales,90,89,https://beta.nationalarchives.gov.uk/catalogue/id/C4106876/
 ADM 101/62/1,Princess Royal,female convict ship,1828-09-30,1829-05-24,1828,Andrew Douglas Wilson,1828-11-07,New South Wales,100,98,https://beta.nationalarchives.gov.uk/catalogue/id/C4106877/
 ADM 101/62/2,Proteus,convict ship,1831-04-06,1831-08-08,1831,Thomas Logan,1831-04-12,Van Diemen's Land,112,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106878/
-ADM 101/62/3,Providence,convict ship,1825-11-01,1826-05-18,1825,Matthew Burnside,1825-12-08,Van Diemen's Land,100,99,https://beta.nationalarchives.gov.uk/catalogue/id/C4106879/
-ADM 101/62/4,Pyramus,convict ship,1831-09-02,1832-03-16,1831,James Rutherford,1831-10-08,New South Wales,149,144,https://beta.nationalarchives.gov.uk/catalogue/id/C4106880/
+ADM 101/62/3,Providence,female convict ship,1825-11-01,1826-05-18,1825,Matthew Burnside,1825-12-08,Van Diemen's Land,100,99,https://beta.nationalarchives.gov.uk/catalogue/id/C4106879/
+ADM 101/62/4,Pyramus,female convict ship,1831-09-02,1832-03-16,1831,James Rutherford,1831-10-08,New South Wales,149,144,https://beta.nationalarchives.gov.uk/catalogue/id/C4106880/
 ADM 101/62/5,Pyramus,female convict ship,1836-07-23,1836-12-29,1836,Obadiah Pineo,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106881/
 ADM 101/62/6,Pyramus,convict ship,1838-10-29,1839-04-08,1838,G.E Forman,1838-11-16,Van Diemen's Land,170,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106882/
 ADM 101/62/7,Pyrenees,convict ship,,,1851,,1851-03-14,Western Australia,296,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106883/
 ADM 101/62/7A,Pyrenees,convict ship,1851-03-01,1851-07-26,1851,A B Macleroy,1851-03-14,Western Australia,296,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11528769/
 ADM 101/62/7B,Pyrenees,convict ship,1852-12-22,1853-05-16,1852,John Bower,1853-01-31,Western Australia,296,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11528770/
-ADM 101/63/1,Rajah,convict ship,1841-03-19,1841-07-19,1841,James Donovan,1841-04-01,Van Diemen's Land,180,171,https://beta.nationalarchives.gov.uk/catalogue/id/C4106884/
+ADM 101/63/1,Rajah,female convict ship,1841-03-19,1841-07-19,1841,James Donovan,1841-04-01,Van Diemen's Land,180,171,https://beta.nationalarchives.gov.uk/catalogue/id/C4106884/
 ADM 101/63/2,Randolph,convict ship,1849-07-05,1849-08-28,1849,Walter Laurance,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106885/
 ADM 101/63/3,Ratcliff,convict ship,1845-04-07,1845-09-04,1845,Robert Dobie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106886/
 ADM 101/63/4,Ratcliff,convict ship,1848-06-24,1848-11-30,1848,John Gibson,1848-07-25,Van Diemen's Land,250,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106887/
@@ -939,13 +939,13 @@ ADM 101/64/3A,Rodney,convict ship,1850-07-18,1850-12-10,1850,LeGrand,1850-08-19,
 ADM 101/64/3B,Rodney,convict ship,1851-09-03,1851-10-31,1851,Harvey Morris,1851-09-19,Van Diemen's Land,1,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11528777/
 ADM 101/64/3C,Rodney,convict ship,1852-10-19,1853-02-18,1852,Joseph Caldwell,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528778/
 ADM 101/64/4,Roslin Castle,convict ship,1828-07-17,1828-12-21,1828,James Anderson,1828-08-12,Van Diemen's Land,176,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106895/
-ADM 101/64/5,Roslin Castle,convict ship,1829-12-12,1830-07-15,1829,William C Watt,1830-02-17,New South Wales,128,124,https://beta.nationalarchives.gov.uk/catalogue/id/C4106896/
+ADM 101/64/5,Roslin Castle,female convict ship,1829-12-12,1830-07-15,1829,William C Watt,1830-02-17,New South Wales,128,124,https://beta.nationalarchives.gov.uk/catalogue/id/C4106896/
 ADM 101/64/6,Roslin Castle,convict ship,1832-08-01,1833-02-23,1832,George Imlay,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106897/
 ADM 101/64/7A,Roslin Castle,convict ship,1834-05-17,1834-09-25,1834,Robert Espie,1834-05-22,New South Wales,231,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11509394/
 ADM 101/64/7B,Roslin Castle,convict ship,1835-09-15,1836-03-14,1835,John Edwards,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11509395/
 ADM 101/65/1,Royal Admiral,convict ship,1830-07-31,1830-11-09,1830,,1830-07-01,New South Wales,192,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106899/
 ADM 101/65/2,Royal Admiral,convict ship,1833-04-03,1833-11-11,1833,Andrew Henderson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106900/
-ADM 101/65/3,Royal Admiral,convict ship,1842-02-23,1842-10-14,1842,J R Roberts,1842-05-02,Van Diemen's Land,205,202,https://beta.nationalarchives.gov.uk/catalogue/id/C4106901/
+ADM 101/65/3,Royal Admiral,female convict ship,1842-02-23,1842-10-14,1842,J R Roberts,1842-05-02,Van Diemen's Land,205,202,https://beta.nationalarchives.gov.uk/catalogue/id/C4106901/
 ADM 101/65/4,Royal Charlotte,convict ship,,,1824,,1824-11-18,New South Wales,136,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106902/
 ADM 101/65/5,Royal George,convict ship,,,1828,,1828-08-22,New South Wales,160,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106903/
 ADM 101/65/5A,Royal George,convict ship,1828-07-15,1829-01-06,1828,William Gregor,1828-08-22,New South Wales,160,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11511241/
@@ -955,8 +955,8 @@ ADM 101/65/7,Royal Sovereign,convict ship,1835-07-04,1835-12-30,1835,Francis Log
 ADM 101/65/8,Royal Sovereign,convict ship,1837-08-04,1838-01-17,1837,Andrew Henderson,1837-08-29,Van Diemen's Land,150,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106906/
 ADM 101/65/9,Runnymede,convict ship,1839-10-25,1840-04-02,1839,P Fisher,1839-11-11,Van Diemen's Land,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106907/
 ADM 101/66/1,Saint Vincent,convict ship,1836-07-13,1837-01-18,1836,Andrew Henderson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106908/
-ADM 101/66/10,Sea Queen,convict ship,1846-05-02,1846-09-07,1846,Thomas William Jewell,1846-05-08,Van Diemen's Land,170,164,https://beta.nationalarchives.gov.uk/catalogue/id/C4106917/
-ADM 101/66/2,St Vincent,convict ship,1849-12-07,1850-04-17,1849,Samuel Donnelly,1849-12-13,Van Diemen's Land,207,193,https://beta.nationalarchives.gov.uk/catalogue/id/C4106909/
+ADM 101/66/10,Sea Queen,female convict ship,1846-05-02,1846-09-07,1846,Thomas William Jewell,1846-05-08,Van Diemen's Land,170,164,https://beta.nationalarchives.gov.uk/catalogue/id/C4106917/
+ADM 101/66/2,St Vincent,female convict ship,1849-12-07,1850-04-17,1849,Samuel Donnelly,1849-12-13,Van Diemen's Land,207,193,https://beta.nationalarchives.gov.uk/catalogue/id/C4106909/
 ADM 101/66/3,St Vincent,convict ship,1852-11-22,1853-05-31,1852,Thomas Somerville,1852-12-28,Van Diemen's Land,214,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106910/
 ADM 101/66/4,Samuel Boddington,convict ship,1845-08-25,1846-01-22,1845,James Carmichael,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106911/
 ADM 101/66/5,Sarah,convict ship,,,1829,Alick Osborne,1829-08-22,New South Wales,200,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106912/
@@ -975,7 +975,7 @@ ADM 101/67/3B,Shipley,convict ship,1820-04-11,1820-09-19,1820,,1820-05-22,New So
 ADM 101/67/4,Shipley,convict ship,1821-10-04,1822-03-14,1821,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106921/
 ADM 101/67/5,Silvia,convict ship,,,1832,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106922/
 ADM 101/67/6,Sir Charles Forbes,convict ship,1824-11-01,1825-04-29,1824,Joseph Cook,1824-11-23,Van Diemen's Land,130,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106923/
-ADM 101/67/7,Sir Charles Forbes,convict ship,1826-08-09,1827-01-13,1826,James McTernan,1826-08-31,Van Diemen's Land,72,68,https://beta.nationalarchives.gov.uk/catalogue/id/C4106924/
+ADM 101/67/7,Sir Charles Forbes,female convict ship,1826-08-09,1827-01-13,1826,James McTernan,1826-08-31,Van Diemen's Land,72,68,https://beta.nationalarchives.gov.uk/catalogue/id/C4106924/
 ADM 101/67/8,Sir Charles Forbes,convict ship,1830-02-27,1830-08-01,1830,William Petrie,1830-04-01,Van Diemen's Land,160,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106925/
 ADM 101/67/9,Sir Charles Forbes,convict ship,1837-08-10,1838-01-02,1837,William Clifford,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106926/
 ADM 101/68/1,Sir Godfrey Webster,convict ship,1825-05-13,1826-01-16,1825,William Evans,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106928/
@@ -988,12 +988,12 @@ ADM 101/68/6,Sophia,convict ship,1828-06-07,1829-01-25,1828,Alick Osborne,,,,,ht
 ADM 101/68/7,Southworth,convict ship,1821-09-18,1822-03-13,1821,Joseph Cook,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106934/
 ADM 101/68/8,Southworth,convict ship,1830-06-24,1830-10-28,1830,Alexander Stewart,1830-06-23,Van Diemen's Land,160,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106935/
 ADM 101/68/9,Southworth,convict ship,1831-12-02,1832-06-08,1831,James Jonester,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106936/
-ADM 101/69/1,Sovereign,convict ship,1829-03-07,1829-08-14,1829,George Fairfowl,1829-04-15,New South Wales,119,119,https://beta.nationalarchives.gov.uk/catalogue/id/C4106938/
+ADM 101/69/1,Sovereign,female convict ship,1829-03-07,1829-08-14,1829,George Fairfowl,1829-04-15,New South Wales,119,119,https://beta.nationalarchives.gov.uk/catalogue/id/C4106938/
 ADM 101/69/10,Surry,convict ship,,,1822,,1822-10-02,New South Wales,160,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106947/
 ADM 101/69/2,Sovereign,female convict ship,1827-06-02,1827-12-29,1827,Robert Malcolm,1827-07-12,Van Diemen's Land,81,77,https://beta.nationalarchives.gov.uk/catalogue/id/C4106939/
 ADM 101/69/3,Speke,convict ship,1826-07-17,1826-12-08,1826,Alick Osborne,1826-08-05,New South Wales,156,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106940/
 ADM 101/69/4,Stakesby,convict ship,1833-04-27,1833-09-09,1833,David Thomson,1833-05-20,Van Diemen's Land,216,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106941/
-ADM 101/69/5,Stately,convict ship,1849-05-14,1849-09-10,1849,J W Elliott,1849-05-12,Van Diemen's Land,175,170,https://beta.nationalarchives.gov.uk/catalogue/id/C4106942/
+ADM 101/69/5,Stately,female convict ship,1849-05-14,1849-09-10,1849,J W Elliott,1849-05-12,Van Diemen's Land,175,170,https://beta.nationalarchives.gov.uk/catalogue/id/C4106942/
 ADM 101/69/6,Stratheden,convict ship,1845-07-22,1846-01-07,1845,Henry Baker,1845-07-31,V.D.I.,155,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106943/
 ADM 101/69/7,Strathfieldsay,convict ship,1831-06-15,1831-11-21,1831,David Ross,1831-07-22,Van Diemen's Land,224,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106944/
 ADM 101/69/8,Strathfieldsay,convict ship,1835-12-16,1836-06-24,1835,T B Wilson,1836-02-11,New South Wales,270,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106945/
@@ -1004,7 +1004,7 @@ ADM 101/7/2,Bangalore,convict ship,1849-12-17,1850-06-10,1849,W J B Jones,1850-0
 ADM 101/7/3,Bardaster,convict ship,1835-08-12,1836-01-18,1835,Joseph Steret,1835-09-07,Van Diemen's Land,237,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106453/
 ADM 101/7/4,Baring,convict ship,,,1818,David Reid,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106454/
 ADM 101/7/5,Bonetta,convict ship,1845-12-08,1846-05-08,1845,James Osborne,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106455/
-ADM 101/7/6,Baretto Junior,convict ship,1850-03-23,1850-08-05,1850,R Whitmore Clarke,1850-04-05,Van Diemen's Land,190,188,https://beta.nationalarchives.gov.uk/catalogue/id/C4106456/
+ADM 101/7/6,Baretto Junior,female convict ship,1850-03-23,1850-08-05,1850,R Whitmore Clarke,1850-04-05,Van Diemen's Land,190,188,https://beta.nationalarchives.gov.uk/catalogue/id/C4106456/
 ADM 101/7/7,Barrosa,convict ship,1839-07-07,1839-12-16,1839,Robert Wylie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106457/
 ADM 101/7/8,Barrosa,convict ship,1841-08-12,1842-01-22,1841,Henry W Mahon,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106458/
 ADM 101/7/9,Barrosa,convict ship,1844-04-05,1844-09-28,1844,John Gannon,,Van Diemen's Land,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106459/
@@ -1016,13 +1016,13 @@ ADM 101/70/3,Surry,female convict ship,1832-08-25,1833-03-28,1832,E J Bromley,18
 ADM 101/70/4,Surry,convict ship,1832-11-02,1833-05-06,1832,David Wisse,1832-11-19,Van Diemen's Land,214,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106951/
 ADM 101/70/5,Surry,convict ship,1834-03-20,1834-09-03,1834,John Smith,1834-04-09,New South Wales,259,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106952/
 ADM 101/70/6,Surry,convict ship,1835-10-09,1836-06-04,1835,Thomas Robertson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106953/
-ADM 101/70/7A,Surry,convict ship,1840-03-09,1840-07-27,1840,Edward Leah,1840-03-28,New South Wales,213,208,https://beta.nationalarchives.gov.uk/catalogue/id/C11527903/
+ADM 101/70/7A,Surry,female convict ship,1840-03-09,1840-07-27,1840,Edward Leah,1840-03-28,New South Wales,213,208,https://beta.nationalarchives.gov.uk/catalogue/id/C11527903/
 ADM 101/70/7B,Surry,convict ship,1842-03-01,1842-08-18,1840,John Tarn,1842-03-16,Van Diemen's Land,250,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11527904/
 ADM 101/70/8,Susan,convict ship,,,1834,,1834-03-07,New South Wales,300,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106955/
 ADM 101/70/9,Susan,convict ship,1835-09-12,1836-02-26,1835,Thomas Galloway,1835-10-06,New South Wales,298,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106956/
 ADM 101/71/1,Tasmania,female convict ship,1844-09-27,1844-12-27,1844,Thomas Seaton,1844-09-09,Van Diemen's Land,192,187,https://beta.nationalarchives.gov.uk/catalogue/id/C4106959/
 ADM 101/71/10,Tory,convict ship,1846-09-21,1847-06-25,1846,Robert McLean,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106968/
-ADM 101/71/11,Tory,convict ship,1848-04-22,1848-08-11,1848,Charles Smith,1848-04-26,Van Diemen's Land,170,166,https://beta.nationalarchives.gov.uk/catalogue/id/C4106969/
+ADM 101/71/11,Tory,female convict ship,1848-04-22,1848-08-11,1848,Charles Smith,1848-04-26,Van Diemen's Land,170,166,https://beta.nationalarchives.gov.uk/catalogue/id/C4106969/
 ADM 101/71/2,Tasmania,female convict ship,1845-08-28,1845-12-09,1845,Jason Lardner,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106960/
 ADM 101/71/3,Thames,convict ship,1829-06-17,1829-11-23,1829,Thomas Bell,1829-07-27,Van Diemen's Land,160,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106961/
 ADM 101/71/4,Theresa,convict ship,1838-09-08,1839-02-07,1838,Edward Hilditch,1838-10-05,New South Wales,266,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106962/
@@ -1030,7 +1030,7 @@ ADM 101/71/5,Theresa,convict ship,1845-03-05,1845-07-10,1845,C A Browning,1845-0
 ADM 101/71/6,Thomas Arbuthnot,convict ship,1846-11-30,1847-05-08,1846,Henry Baker,1847-01-06,Van Diemen's Land,290,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106964/
 ADM 101/71/7,Thomas Harrison,convict ship,,,1836,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106965/
 ADM 101/71/8,Tortoise,convict ship,1841-08-21,1842-02-25,1841,Thomas Brownrigg,1841-09-28,Van Diemen's Land,400,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106966/
-ADM 101/71/9,Tory,convict ship,1845-02-22,1845-07-10,1845,J Sloan,1845-03-17,Van Diemen's Land,171,164,https://beta.nationalarchives.gov.uk/catalogue/id/C4106967/
+ADM 101/71/9,Tory,female convict ship,1845-02-22,1845-07-10,1845,J Sloan,1845-03-17,Van Diemen's Land,171,164,https://beta.nationalarchives.gov.uk/catalogue/id/C4106967/
 ADM 101/72/1,Tottenham,convict ship,,,1817,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106970/
 ADM 101/72/2,Triton,convict ship,1842-07-25,1842-12-24,1842,William McDowell,1842-08-04,Van Diemen's Land,256,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106971/
 ADM 101/72/3,Tyne,convict ship,1818-07-16,1819-01-13,1818,Henry Ryan,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106972/
@@ -1049,17 +1049,17 @@ ADM 101/73/8,Waverley,convict ship,1842-08-04,1842-12-21,1842,Samuel Mackey,,,,,
 ADM 101/73/9,Waverley,convict ship,1847-06-21,1847-11-04,1847,Philip Toms,,Van Diemen's Land,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106982/
 ADM 101/74/1,Westmoreland,convict ship,1835-02-25,1835-07-28,1835,Charles Inches,1835-03-03,New South Wales,220,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106983/
 ADM 101/74/10,William Mitcalf,convict ship,1834-04-05,1834-09-12,1834,Henry Gordon Brock,1834-05-23,Van Diemen's Land,240,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106992/
-ADM 101/74/2,Westmoreland,convict ship,1836-06-21,1836-12-09,1836,James Ellis,1836-08-09,Van Diemen's Land,185,177,https://beta.nationalarchives.gov.uk/catalogue/id/C4106984/
+ADM 101/74/2,Westmoreland,female convict ship,1836-06-21,1836-12-09,1836,James Ellis,1836-08-09,Van Diemen's Land,185,177,https://beta.nationalarchives.gov.uk/catalogue/id/C4106984/
 ADM 101/74/3,Westmoreland,convict ship,1838-04-07,1838-08-30,1838,George McClure,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106985/
 ADM 101/74/4,Westmoreland,convict ship,1841-05-06,1841-09-20,1841,John Gibson,1841-05-15,Van Diemen's Land,204,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106986/
 ADM 101/74/5,Whitby,convict ship,1839-02-05,1839-07-02,1839,John Kidd,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106987/
-ADM 101/74/6,William Bryan,convict ship,1833-05-10,1833-10-28,1833,Thomas Robertson,1833-06-13,Van Diemen's Land,130,124,https://beta.nationalarchives.gov.uk/catalogue/id/C4106988/
+ADM 101/74/6,William Bryan,female convict ship,1833-05-10,1833-10-28,1833,Thomas Robertson,1833-06-13,Van Diemen's Land,130,124,https://beta.nationalarchives.gov.uk/catalogue/id/C4106988/
 ADM 101/74/7,William Glen Anderson,convict ship,1831-05-02,1831-11-07,1831,Charles Inches,1831-05-31,Van Diemen's Land,167,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106989/
 ADM 101/74/8,William Hammond,convict ship,1855-12-06,1856-04-02,1855,George D Maclaren,1856-01-03,Western Australia,250,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106990/
 ADM 101/74/9,William Jardine,convict ship,1844-07-10,1844-11-25,1844,John Robertson,1844-08-10,Van Diemen's Land,270,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106991/
 ADM 101/75/1,William Miles,convict ship,1828-03-17,1828-08-23,1828,E Johnston,1828-03-15,Van Diemen's Land,192,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106993/
 ADM 101/75/2,Woodbridge,convict ship,1839-09-21,1840-03-11,1839,George S Moxey,1839-10-10,New South Wales,230,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106994/
-ADM 101/75/3,Woodbridge,convict ship,1843-07-14,1844-01-06,1843,Jason Lardner,1843-08-20,Van Diemen's Land,204,195,https://beta.nationalarchives.gov.uk/catalogue/id/C4106995/
+ADM 101/75/3,Woodbridge,female convict ship,1843-07-14,1844-01-06,1843,Jason Lardner,1843-08-20,Van Diemen's Land,204,195,https://beta.nationalarchives.gov.uk/catalogue/id/C4106995/
 ADM 101/75/4,Woodford,convict ship,1826-07-13,1826-12-26,1826,James Dickson,1826-07-29,Van Diemen's Land,100,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106996/
 ADM 101/75/5,Woodford,convict ship,1828-03-29,1828-08-31,1828,William Petrie,1828-04-29,Van Diemen's Land,184,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106997/
 ADM 101/75/6,Woodman,female convict ship,1822-07-29,1824-06-20,1822,George Fairfowl,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106998/
@@ -1078,30 +1078,30 @@ ADM 101/76/7,Crescent,emigrant ship,1839-10-03,1840-07-11,1839,John Patchell,,,,
 ADM 101/76/8,David Clark,emigrant ship,1839-06-06,1839-11-02,1839,Archibald Gilchrist,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107008/
 ADM 101/76/9,Elizabeth,emigrant ship,1825-05-04,1825-07-21,1825,P Power,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107009/
 ADM 101/77/1,Fortitude,emigrant ship,1825-04-28,1825-07-01,1825,Francis Connin,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107011/
-ADM 101/77/10,Lady Nugent,naval ship,1838-07-10,1838-11-30,1838,G Roberts,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107020/
+ADM 101/77/10,Lady Nugent,emigrant ship,1838-07-10,1838-11-30,1838,G Roberts,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107020/
 ADM 101/77/2,Garrow,emigrant ship,1838-11-01,1839-03-02,1838,Harry Goldney,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107012/
 ADM 101/77/3,General Palmer,emigrant ship,1848-06-12,1848-08-21,1848,Alexander Muirhead,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107013/
 ADM 101/77/4,Hercules,emigrant ship,1852-09-09,1853-03-30,1852,Laurence Carey,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107014/
 ADM 101/77/5,Hercules,naval ship,1853-04-01,1853-12-31,1853,Edward Nolloth,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107015/
-ADM 101/77/6,How,naval ship,,,1839,D King,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107016/
+ADM 101/77/6,How,emigrant ship,,,1839,D King,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107016/
 ADM 101/77/7,James Pattison,emigrant ship,1839-10-25,1840-02-11,1839,G Roberts,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107017/
 ADM 101/77/8,John Barry,emigrant ship,1825-04-22,1825-07-25,1825,William Burnie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107018/
 ADM 101/77/9,Juliana,emigrant ship,1838-10-17,1839-05-21,1838,Henry Kelsall,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107019/
 ADM 101/78/1,Maitland,emigrant ship,,,1838,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107021/
 ADM 101/78/10,Regulus,emigrant ship,,,1825,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107030/
 ADM 101/78/2,Mandarin,emigrant ship,1838-06-07,1838-10-22,1838,Edward Leah,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107022/
-ADM 101/78/3,Navarino,naval ship,1839-05-11,1839-08-28,1839,William Chartres,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107023/
+ADM 101/78/3,Navarino,emigrant ship,1839-05-11,1839-08-28,1839,William Chartres,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107023/
 ADM 101/78/4,Neptune,emigrant ship,1839-06-01,1839-10-03,1839,D Geddes,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107024/
 ADM 101/78/5,North Britain,emigrant ship,1839-08-13,1839-11-27,1839,D G Miller,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107025/
 ADM 101/78/6,Orestes,emigrant ship,1839-07-22,1839-12-04,1839,Peter Leonard,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107026/
 ADM 101/78/7,Palmyra,emigrant ship,1838-05-11,1838-10-09,1838,Charles Carter,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107027/
-ADM 101/78/8,Parland,naval ship,1838-05-24,1838-10-07,1838,David Ross,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107028/
+ADM 101/78/8,Parland,emigrant ship,1838-05-24,1838-10-07,1838,David Ross,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107028/
 ADM 101/78/9,Prince Regent,naval ship,1838-10-29,1839-03-22,1838,Thomas Galloway,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107029/
 ADM 101/79/1,Sir Robert Sale,troop or freight ship,,,1847,,,New Zealand,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107031/
 ADM 101/79/2,Sir George Seymour,troop or freight ship,1847-08-10,1847-12-16,1847,Harry Goldney,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107032/
-ADM 101/79/3,Star,naval ship,1825-04-06,1825-07-13,1825,Ninian McMorris,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107033/
+ADM 101/79/3,Star,emigrant ship,1825-04-06,1825-07-13,1825,Ninian McMorris,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107033/
 ADM 101/79/4,Susan,emigrant ship,1838-10-10,1839-02-01,1838,Charles Kennedy,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107034/
-ADM 101/79/5,Thames,naval ship,1825-09-20,1826-04-15,1825,Charles Linton,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107035/
+ADM 101/79/5,Thames,emigrant ship,1825-09-20,1826-04-15,1825,Charles Linton,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107035/
 ADM 101/79/6,Westminster,emigrant ship,1838-03-21,1838-06-30,1838,James Lawrence,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107036/
 ADM 101/79/7,William Nicol,emigrant ship,1837-07-03,1837-10-28,1837,G Roberts,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107037/
 ADM 101/79/8,Woodbridge,emigrant ship,1838-04-02,1838-09-18,1839,Alexander Stewart,,New South Wales,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107038/
