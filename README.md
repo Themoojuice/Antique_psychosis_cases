@@ -2,7 +2,7 @@
 
 People who went mad at sea between 1503 and 1922, read out of naval surgeons' journals, ships' logs, letters to the Admiralty, discharge papers and old voyage books.
 
-**1,919 people. 573 of them probably or clearly psychotic.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
+**1,919 cases. 573 of them probable or clear psychosis.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Themoojuice/Antique_psychosis_cases/blob/main/ships_log_scraper.ipynb)
 
@@ -12,7 +12,7 @@ People who went mad at sea between 1503 and 1922, read out of naval surgeons' jo
 
 | File | What it holds |
 |---|---|
-| [`data/cases.csv`](data/cases.csv) | The case table. One row is one person on one ship. |
+| [`data/cases.csv`](data/cases.csv) | The case table. One row is one person on one ship. About twenty rows are groups. |
 | [`data/voyages.csv`](data/voyages.csv) | 1,241 surgeons' journals: ship, dates, surgeon, convicts aboard, sick-list entries, cases. These are the denominators. |
 | [`data/navy_1830s.csv`](data/navy_1830s.csv) | Every case of "mental disease" the Navy counted in 1830 to 1836, by station. Ship by ship in `navy_1830s_by_ship.csv`. |
 | [`data/clusters.csv`](data/clusters.csv) | Fifteen outbreaks. |

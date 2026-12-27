@@ -372,8 +372,11 @@ def book_text(b):
 def harvest_books(workers=4):
     with (HERE / 'data' / 'books.csv').open(encoding='utf-8', newline='') as f: books = list(csv.DictReader(f))
     print(f'Books: {len(books)} to read', flush=True)
+    done = []
     def one(b):
         if out_of_time(): return []
+        done.append(1)
+        if len(done) % 100 == 0: print(f'   {len(done)} books', flush=True)
         t = book_text(b); out = []; last = -10 ** 9; url = f"https://www.gutenberg.org/ebooks/{b['id']}" if b['source'] == 'gutenberg' else f"https://archive.org/details/{b['id']}"
         for m in BOOK_WORDS.finditer(t):
             c = t[max(0, m.start() - 170):m.end() + 230]
