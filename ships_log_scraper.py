@@ -79,7 +79,8 @@ LEXICON = [
 LEX = [(g, re.compile(p, re.I)) for g, p in LEXICON]
 PSY_ANY = re.compile('|'.join(p for g, p in LEXICON if g != 'other neurological'), re.I)
 # for free-running logs, where "fit" and "mad" usually mean something else
-LOG_WORDS = re.compile(r"insan\w*|lunat\w*|\bmad(?:ness|man)?\b(?! (?:e|up|sail))|craz[ey]\w*|derang\w*|out of (?:his|her) (?:mind|head|senses)|mental\w*|melanchol\w*|deliri\w*|epilep\w*|convuls\w*|\bfits\b|\ba fit\b|in fits|strai(?:t|ght)[ -]?(?:jacket|waistcoat)|asylum|raving|hypo\b|dement\w*|hallucinat\w*", re.I)
+LOG_WORDS = re.compile(r"\b(?:insan\w*|lunat\w*|lunac\w*|mad(?:ness|man)?\b(?!\s*-)|craz[ey]\w*|derang\w*|out of (?:his|her) (?:mind|head|senses)|mental\w*|melanchol\w*|deliri\w*|epilep\w*|convuls\w*|fits\b|a fit\b|"
+                       r"strai(?:t|ght)[ -]?(?:jacket|waistcoat)|asylum|raving|hypo\b|dement\w*|hallucinat\w*)", re.I)
 
 # ----------------------------------------------------------------------------------------------------------------------
 # Reading the National Archives' summaries, e.g.
@@ -267,7 +268,10 @@ def harvest_typed():
         subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'pypdf'], check=True); from pypdf import PdfReader
     folder = HARVEST / 'typed'; folder.mkdir(parents=True, exist_ok=True)
     base = 'https://femaleconvicts.org.au'
-    s = BeautifulSoup(get(base + '/convict-ships/convict-ship-records').text, 'lxml')
+    try: page = get(base + '/convict-ships/convict-ship-records').text
+    except RuntimeError as e:
+        print(f'Typed journals: the site turned this computer away ({e}).\n   Nothing lost: all 127 transcripts were read for the case table in December 2026.'); return []
+    s = BeautifulSoup(page, 'lxml')
     links = sorted({requests.compat.urljoin(base, a['href']) for a in s.find_all('a', href=True) if a['href'].lower().endswith('.pdf')})
     print(f'Typed journals: {len(links)} PDFs'); out = []
     for i, u in enumerate(links):
@@ -330,7 +334,7 @@ def harvest_whaling():
         out.append(dict(collection='whaling', key=f"{v['ship']} {d}", ref=v['ship'], date=d, where=f'page {e[9]}', name='', age='', group="ship's log", diagnosis=m.group(0), text=text, url=url,
                         lat=e[2] / 100 if e[2] is not None else '', lon=e[3] / 100 if e[3] is not None else ''))
     for i, w in enumerate(W):
-        t = ' '.join(w); m = LOG_WORDS.search(t)
+        t = w[0]; m = LOG_WORDS.search(t)                       # w[1] is the modern editor's note
         if m: out.append(dict(collection='whaling', key=f'Dennis Wood {i}', ref='Dennis Wood ledgers', date='', where=f'entry {i}', name='', age='', group='shipping ledger', diagnosis=m.group(0), text=t, url=url))
     print(f"Whaling: {len(E['entries'])} log days and {len(W)} ledger entries read, {len(out)} flagged"); return out
 

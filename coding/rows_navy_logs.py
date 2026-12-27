@@ -34,6 +34,8 @@ r('HMS Foxglove', '1920-05-08', '[not named]', 'rating', M, P, 2, 'Received by H
 r('HMS Malaya', '1921-02-17', 'Walter James Mason', "chief ship's cook", 'general paralysis of the insane', 'intellectual disability or dementia', 1, 'Died at sea off Sumatra of neurosyphilis.', 'OWShips-WW1-01-HMS_Malaya.htm', 5.21, 99.25, age=35, outcome='died')
 r('HMS Hawkins', '1921-04-08', '[not named]', 'rating', M, P, 2, 'Four marines sent to guard him in hospital at Hong Kong.', 'OWShips-WW1-06-HMS_Hawkins.htm', 22.29, 114.17, restraint=1, outcome='landed to hospital')
 r('HMS Laburnum', '1922-05-06', '[not named]', 'petty officer', M, P, 3, 'Placed under restraint at Auckland one night and shipped to England the next.', 'OWShips-WW1-18-HMS_Laburnum.htm', -36.83, 174.77, restraint=1, outcome='invalided')
+r('HMS Astraea', '1917-09-24', '[not named]', 'rating', 'sent to an asylum', P, 2, 'Nine in the morning at Durban: one rating discharged to the asylum at Pietermaritzburg.', 'OWShips-WW1-05-HMS_Astraea.htm', -29.87, 31.03, outcome='asylum')
+r('HMS Calcutta', '1920-07-20', '[a typhoid patient]', 'rating', 'delirious with typhoid', 'delirium', 0, 'His temperature and his delirium were logged day by day.', 'OWShips-WW1-06-HMS_Calcutta.htm')
 if __name__ == '__main__':
     import collections
     print(len(ROWS), collections.Counter(x['group'] for x in ROWS))
