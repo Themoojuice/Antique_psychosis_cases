@@ -2,12 +2,13 @@
 """
 SHIPS' LOG PSYCHOSIS SCRAPER
 ============================
-Searches five open collections of ships' records for madness, fits, melancholy and delirium, and lists what it finds.
+Searches six open collections of ships' records for madness, fits, melancholy and delirium, and lists what it finds.
 
     catalogue   UK National Archives: every naval surgeon's journal, plus Admiralty letters and marine records
     typed       Female Convicts Research Centre: typed transcripts of surgeons' journals on convict ships
     navy        naval-history.net: Royal Navy logs, 1914-22
     whaling     whalinghistory.org: 35 whaling logbooks and the Dennis Wood shipping ledgers
+    books       about 900 out-of-copyright voyage books from Project Gutenberg and the Internet Archive (data/books.csv)
     voyages     State Library of Queensland: every convict on every transport from England (for the denominators)
 
 In Google Colab:
@@ -36,6 +37,8 @@ except ImportError:
     from bs4 import BeautifulSoup
 
 HARVEST, FOUND = Path('harvest'), Path('found')
+HERE = Path(__file__).resolve().parent
+SEARCH_AGAIN = False                             # set by --search-again
 HEADERS = {'User-Agent': 'Mozilla/5.0 (research; ships log psychosis project; github.com/Themoojuice/Antique_psychosis_cases)'}
 DEADLINE = None                                  # set by --minutes
 
@@ -62,17 +65,20 @@ def get(url, tries=4, **kw):
 # ----------------------------------------------------------------------------------------------------------------------
 # What counts as a find. Strongest group first: the first one that matches in the diagnosis wins.
 # ----------------------------------------------------------------------------------------------------------------------
-LEXICON = [
+LEXICON = [                                      # misspellings are the transcribers' own: each one hid a real case
     ('feigned or doubted', r'feign|malinger|simulat|sham(?:med|ming)|pretend'),
     ('puerperal', r'puerper\w*\s+(?:mania|insan)|mania\s+puerper'),
-    ('alcohol', r'delirium\s*(?:et|e)?\s*(?:tremens|tremefaciens|ebrio)|mania\s+a\s+potu|ebriosit|alcoholi|intoxicat|drunk|inebri|temulentia'),
-    ('psychosis or mania', r'\bmania\b|maniac|insan|lunac|lunatic|monomania|mental\s+(?:derang|alienat|aberrat|disease|disorder|disturb|affection|unsound)|alienatio|aberration|unsound\s+mind|derang\w*\s+(?:of\s+)?(?:the\s+|his\s+|her\s+)?(?:mind|intellect|reason|mental)|deranged|hallucinat|delusion|\bmad(?:ness)?\b|frenzy|paranoi|vesania'),
-    ('melancholia', r'melanchol|hypochondriasis|hypochondriac\b(?!\s+region)|despond|deject|depress\w*\s+(?:of\s+)?(?:spirits|mind)|mental\s+depress|low\s+spirit|nervous\s+depress'),
-    ('nostalgia', r'nostalg|home\s*sick'),
-    ('intellectual disability or dementia', r'amentia|dementia|idio[tc]|imbecil|fatuit|fatuous|weak\s+(?:in\s+)?(?:mind|intellect)|general\s+paralysis|paralysis\s+of\s+the\s+insane'),
-    ('hysteria or functional', r'hyster(?!itis|ic\s+passion)|catalep|ecstasi|trance|somnambul|globus'),
-    ('epilepsy or seizures', r'epilep|convuls|\bfits?\b|eclampsia'),
-    ('delirium', r'phrenit|deliri|encephalitis|brain\s+fever'),
+    ('alcohol', r'd[ei]l[aeiou]r\w*\s*(?:et|e)?\s*(?:tremens|tremefaciens|ebrio)|mania\s+a\s+potu|dipsomani|ebriosit|alcoholi|intoxicat|drunk|inebri|temulentia'),
+    ('psychosis or mania', r'\b(?:mono|theo|eroto|nympho|megalo|klepto|pyro|demono)?mania\b|maniac|insan|lunac|lunatic|monomani|mental(?:ly)?\s+(?:derang|alienat|aberrat|diseas|disorder|disturb|affect|unsound|infirm|debilit|incapac|excite|afflict|condition|state|distress)|alienatio|aberration|unsound\s+(?:of\s+)?mind|'
+                           r'derang\w*\s+(?:of\s+)?(?:the\s+|his\s+|her\s+)?(?:mind|intellect|reason|mental)|deranged|hallu[cs]\w*nat|delusion|\bmad(?:ness|man)?\b|frenzy|paranoi|vesania|raving|incoheren|bewilder|'
+                           r'(?:affect\w*|disorder\w*|diseas\w*|aberrat\w*|alienat\w*)\s+(?:of|in)\s+(?:the\s+|his\s+|her\s+)?(?:mind|intellect|reason|brain)|(?:diseased|disordered|disturbed|distracted|wandering|deranged)[\'\u2019"]?\s+(?:mind|intellect|reason|brain)|'
+                           r'out\s+of\s+(?:his|her)\s+(?:mind|senses|head)|(?:loss|lost|depriv\w*)\s+(?:of\s+)?(?:his\s+|her\s+)?(?:reason|senses|intellect)'),
+    ('melancholia', r'm[ea]l[ae]nchol|h[yi]p\w{1,3}chondriasis|hydrochondriasis|hypochondriosis|hypochondriac\b(?!\s+region)|despond|deject|depress\w*\s+(?:of\s+)?(?:spirits|mind)|mental\s+depress|low\s+spirit|nervous\s+depress'),
+    ('nostalgia', r'n[ao]st[ae]lg|home\s*sick'),
+    ('intellectual disability or dementia', r'amentia|dementia|idio[tc]|[ei]mb[ei]c[ei]l|fatuit|fatuous|weak\s+(?:in\s+)?(?:mind|intellect)|general\s+paralysis|paralysis\s+of\s+the\s+insane'),
+    ('hysteria or functional', r'h[yi]ster(?!itis|ic\s+passion)|catalep|ecstasi|trance|somnambul|globus'),
+    ('epilepsy or seizures', r'[ae]p[ei]l[eiy][ps]|elilip|convuls|\bfits?\b|eclampsia'),
+    ('delirium', r'phren[ei]t|phrens[iy]|d[ei]l[aeiou]ri|delil[iu]r|encephalitis|brain\s+fever'),
     ('heat', r'coup\s+de\s+soleil|sun\s*stroke|insolat|heat\s*(?:stroke|apoplex)|ictus\s+solis|calenture'),
     ('other neurological', r'chorea|paralys|hemipleg|parapleg|apoplex|cephal|vertigo|tetan|neuralg|tremor'),
 ]
@@ -219,9 +225,15 @@ def harvest_catalogue(workers=5):
                 if not hits or page * 20 >= total: done.add((term, 'end'))
             if (term, 'end') in done: return
             page += 1
-    print('Catalogue: listing records ...', flush=True)
-    jobs = [(t, True) for t in JOURNAL_TERMS] + [(t, False) for t in MADNESS_TERMS]
-    with ThreadPoolExecutor(workers) as ex: errors = [e for e in (_quiet(ex.submit(walk, *j)) for j in jobs) if e]
+    known = HERE / 'data' / 'catalogue_records.csv'                # every record found in December 2026
+    if known.exists():
+        with known.open(encoding='utf-8', newline='') as f:
+            for r in csv.DictReader(f): idx['hits'].setdefault(r['id'], r)
+    errors = []
+    if SEARCH_AGAIN or not known.exists():
+        print('Catalogue: searching for records ...', flush=True)
+        jobs = [(t, True) for t in JOURNAL_TERMS] + [(t, False) for t in MADNESS_TERMS]
+        with ThreadPoolExecutor(workers) as ex: errors = [e for e in (_quiet(ex.submit(walk, *j)) for j in jobs) if e]
     idx['done'] = sorted(done, key=str); index_path.write_text(json.dumps(idx))
     for e in errors[:3]: print('   problem:', e)
     recs = Records(HARVEST / 'catalogue_records.jsonl')
@@ -316,7 +328,7 @@ def harvest_navy(workers=4):
 
 def _safe(fn, *a):
     try: return fn(*a)
-    except Exception as e: print('   skipped', a[0], '-', e); return []
+    except Exception as e: print('   skipped', a[0].get('title', '') if isinstance(a[0], dict) else a[0], '-', e or type(e).__name__); return []
 
 # ----------------------------------------------------------------------------------------------------------------------
 # 4. Whaling
@@ -339,7 +351,41 @@ def harvest_whaling():
     print(f"Whaling: {len(E['entries'])} log days and {len(W)} ledger entries read, {len(out)} flagged"); return out
 
 # ----------------------------------------------------------------------------------------------------------------------
-# 5. Convict numbers, for rates
+# 5. Voyage books
+# ----------------------------------------------------------------------------------------------------------------------
+BOOK_WORDS = re.compile(r"\b(insane|insanity|derange(?:d|ment)|lunatics?|lunacy|mad(?:ness|man|men|house)|(?:went|gone|going|ran|run|became|stark|raving|half|quite)\s+mad|maniacs?|mania|deliri(?:um|ous)|melancholia|hallucinat\w*|"
+                        r"delusions?|(?:out of|lost) (?:his|their|her) (?:mind|senses|reason|wits)|(?:bereft|deprived) of (?:reason|his senses|his reason)|crazy|crazed|raving|unhinged|unsound mind|aberration of mind|mental aberration|"
+                        r"hypochondri\w*|epilep(?:sy|tic)|demented|imbecil\w*|mental (?:derange\w*|disease|disorder\w*|alienation))\b", re.I)
+PERSON = re.compile(r"\b(he|she|him|man|men|captain|mate|sailor|seaman|crew|officer|cook|surgeon|doctor|passenger|convict|steward|boy|woman|soldier|marine|lieutenant|patient|cases?)\b", re.I)
+def book_text(b):
+    f = HARVEST / 'books' / f"{b['source']}_{b['id']}.txt"
+    if not f.exists():
+        f.parent.mkdir(parents=True, exist_ok=True)
+        if b['source'] == 'gutenberg':
+            i = b['id']; base = 'https://mirror.csclub.uwaterloo.ca/gutenberg/' + ('/'.join(i[:-1]) if len(i) > 1 else '0') + f'/{i}/'   # a mirror, as Gutenberg asks of scripts
+            names = set(re.findall(r'href="([^"/?]+\.txt)"', get(base).text)); raw = get(base + next(n for n in (f'{i}-0.txt', f'{i}-8.txt', f'{i}.txt') if n in names)).content
+        else: raw = get(f"https://archive.org/download/{b['id']}/{b['id']}_djvu.txt").content
+        try: t = raw.decode('utf-8')
+        except UnicodeDecodeError: t = raw.decode('cp1252', 'replace')
+        f.write_text(re.sub(r'\s+', ' ', re.sub(r'-\s*\n\s*', '', t) if b['source'] == 'archive' else t), encoding='utf-8')
+    return f.read_text(encoding='utf-8')
+def harvest_books(workers=4):
+    with (HERE / 'data' / 'books.csv').open(encoding='utf-8', newline='') as f: books = list(csv.DictReader(f))
+    print(f'Books: {len(books)} to read', flush=True)
+    def one(b):
+        if out_of_time(): return []
+        t = book_text(b); out = []; last = -10 ** 9; url = f"https://www.gutenberg.org/ebooks/{b['id']}" if b['source'] == 'gutenberg' else f"https://archive.org/details/{b['id']}"
+        for m in BOOK_WORDS.finditer(t):
+            c = t[max(0, m.start() - 170):m.end() + 230]
+            if m.start() - last < 500 or not PERSON.search(c): continue
+            last = m.start(); where = f'{100 * m.start() / len(t):.1f}%'
+            out.append(dict(collection='books', key=f"book {b['id']} {where}", ref=b['title'], date='', where=where + ' of the way through', name='', age='', group='voyage book', diagnosis=m.group(0), text=t[max(0, m.start() - 500):m.end() + 700], url=url))
+        return out
+    with ThreadPoolExecutor(workers) as ex: res = list(ex.map(lambda b: _safe(one, b), books))
+    out = [x for r in res for x in r]; print(f'Books: {len(out)} passages flagged'); return out
+
+# ----------------------------------------------------------------------------------------------------------------------
+# 6. Convict numbers, for rates
 # ----------------------------------------------------------------------------------------------------------------------
 SLQ = ('https://www.data.qld.gov.au/dataset/458eb59f-e5f1-466f-925b-9dbcebb4f073/resource/dbcfa4a6-3ec7-4264-bcee-43b21a470d34/'
        'download/slqbritishconvictregisters201605.csv')
@@ -358,7 +404,7 @@ def harvest_voyages():
     print(f'Voyages: {sum(n.values())} convicts on {len(n)} listed voyages'); return []
 
 # ----------------------------------------------------------------------------------------------------------------------
-JOBS = {'whaling': harvest_whaling, 'voyages': harvest_voyages, 'typed': harvest_typed, 'navy': harvest_navy,
+JOBS = {'whaling': harvest_whaling, 'voyages': harvest_voyages, 'typed': harvest_typed, 'navy': harvest_navy, 'books': harvest_books,
         'catalogue': lambda: flag_catalogue(harvest_catalogue())}
 FIELDS = ['collection', 'key', 'ref', 'date', 'where', 'name', 'age', 'group', 'diagnosis', 'text', 'url', 'lat', 'lon']
 
@@ -369,24 +415,25 @@ def save(path, rows):
 
 def already_read():
     """Every passage that has been read and coded, whether or not it turned out to be a case."""
-    for p in (Path('coding/read_already.txt'), Path(__file__).resolve().parent / 'coding' / 'read_already.txt'):
-        if p.exists(): return set(p.read_text(encoding='utf-8').split('\n'))
-    return set()
+    p = HERE / 'coding' / 'read_already.txt'
+    return set(p.read_text(encoding='utf-8').split('\n')) if p.exists() else set()
 
 def main():
-    global DEADLINE
+    global DEADLINE, SEARCH_AGAIN
     a = argparse.ArgumentParser(description="Search ships' records for madness.")
     a.add_argument('--only', choices=JOBS, help='run one collection'); a.add_argument('--minutes', type=float, help='stop after this long')
-    a = a.parse_args(); DEADLINE = time.time() + a.minutes * 60 if a.minutes else None
-    finds = []
+    a.add_argument('--search-again', action='store_true', help='also search the National Archives for records added since December 2026')
+    a = a.parse_args(); DEADLINE = time.time() + a.minutes * 60 if a.minutes else None; SEARCH_AGAIN = a.search_again
     for name, job in JOBS.items():
         if a.only and a.only != name: continue
         if out_of_time(): print('Out of time before', name); break
         try: rows = job()
         except Exception as e: print(f'{name}: could not finish ({e})'); continue
-        if rows: save(FOUND / f'flagged_{name}.csv', rows); finds += rows
-    read = already_read(); new = [r for r in finds if r['key'] not in read]
-    save(FOUND / 'new_finds.csv', new)
+        if rows: save(FOUND / f'flagged_{name}.csv', rows)
+    finds = []                                                       # this run and any earlier one
+    for p in sorted(FOUND.glob('flagged_*.csv')):
+        with p.open(encoding='utf-8', newline='') as f: finds += list(csv.DictReader(f))
+    read = already_read(); new = [r for r in finds if r['key'] not in read]; save(FOUND / 'new_finds.csv', new)
     print(f'\nDone. {len(finds)} passages flagged, {len(new)} of them not read yet. Open found/new_finds.csv')
 
 if __name__ == '__main__': main()

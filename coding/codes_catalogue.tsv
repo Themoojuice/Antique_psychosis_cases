@@ -1,6 +1,7 @@
 entry	psychosis	group	flags	features	cause	outcome	summary	coded_by
 ADM 101/1/3/3#15	X							read
 ADM 101/1/4/4#2	X							read
+ADM 101/1/6/2#19	0	-	-			-	A soldier's child listed with "mental distress" and an injured arm.	read
 ADM 101/1/6/3#9	0	epilepsy or seizures				-		rule
 ADM 101/1/7/1#1	0	infant convulsions				-		rule
 ADM 101/1/7/4#5	0	epilepsy or seizures				-		rule
@@ -230,6 +231,7 @@ ADM 101/17/3B#38	0	epilepsy or seizures				recovered		read
 ADM 101/17/3B#39	2	melancholia		low mood, or "a paroxysm"		landed to asylum	An army lieutenant, a passenger, handed over to a doctor at the Liverpool asylum.	read
 ADM 101/17/4/2#3	X							rule
 ADM 101/17/4/3#2	X							rule
+ADM 101/17/5/1#5	0	melancholia	-	no appetite;extremely emaciated;no disease found	"affection of the mind"	recovered	A convict of 58 who wasted for three months from an "affection of the mind", with nothing else wrong. Kept alive on baths, wine and food from the captain's table, he was landed "in good spirits".	read
 ADM 101/17/7/1#21	0	epilepsy or seizures				-		rule
 ADM 101/17/7/1#28	0	hysteria or functional				-		rule
 ADM 101/17/7/4#0	X							read

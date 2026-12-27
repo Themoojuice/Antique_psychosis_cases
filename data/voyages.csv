@@ -151,8 +151,7 @@ ADM 101/117/5A,Rivoli,naval ship,1815-06-27,1816-01-22,1815,James Biggan,,,,,htt
 ADM 101/117/5B,Rivoli,naval ship,1816-01-22,1817-01-22,1816,John S Hasted,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11508093/
 ADM 101/118/2,Russell,naval ship,1801-04-03,1801-10-24,1801,George McGrath,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107232/
 ADM 101/119/1,Saint George,naval ship,1796-02-17,1798-03-09,1796,John Fraser,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107233/
-ADM 101/119/1/2,Saint George,naval ship,1796-11-01,1796-11-11,1796,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10023491/
-ADM 101/119/2,St Jean,naval ship,1856-01-15,1856-11-06,1856,James Jenkins,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107234/
+ADM 101/119/2,St Jean d'Acre,naval ship,1856-01-15,1856-11-06,1856,James Jenkins,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107234/
 ADM 101/119/3,Samarang,naval ship,1846-01-01,1847-01-18,1846,Henry Walsh Mahon,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107235/
 ADM 101/119/5,Saturn,naval ship,1799-04-19,1799-11-02,1799,Thomas Johnston,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107237/
 ADM 101/12/1,Blackfriar,convict ship,1851-01-07,1851-06-07,1850,John Moody,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106468/
@@ -180,8 +179,6 @@ ADM 101/120/6D,Seahorse,naval ship,1799-08-21,1800-08-18,1799,Thomas Eshelby,,,,
 ADM 101/120/6E,Seahorse,naval ship,1800-08-19,1801-08-29,1800,Thomas Eshelby,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11447321/
 ADM 101/120/6F,Seahorse,naval ship,1801-09-10,1802-10-07,1801,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11539885/
 ADM 101/121/1,Success,naval ship,1840-06-12,1840-10-28,1840,J J W Roberts,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107244/
-ADM 101/121/1/1,Success,prison hulk,,,1840,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10372294/
-ADM 101/121/1/2,Success,prison hulk,1840-06-09,1840-10-28,1840,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10372295/
 ADM 101/121/3A,Swiftsure,naval ship,1797-07-07,1798-07-08,1797,James Dalziel,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11527834/
 ADM 101/121/3B,Swiftsure,naval ship,1798-07-08,1799-07-09,1798,James Dalziel,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11527835/
 ADM 101/121/3C,Swiftsure,naval ship,1799-07-09,1800-07-09,1799,James Dalziel,,Gibraltar,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11527836/
@@ -295,7 +292,6 @@ ADM 101/163,"Royal Marines, China",naval ship,,,1857,,,,,,https://beta.nationala
 ADM 101/164/1A,Nimrod,naval ship,1857-03-24,1858-03-24,1857,John Rose,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528772/
 ADM 101/164/1B,Nimrod,naval ship,1858-03-24,1858-05-28,1858,John Rose,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528773/
 ADM 101/165,Forts on the Canton River,naval ship,1857-10-01,1858-08-16,1857,Frederick Piercy,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107309/
-ADM 101/166,Sanspareil,shore,1860-01-01,1860-12-31,1858,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107310/
 ADM 101/166/1A,Sanspareil,naval ship,1858-01-01,1859-02-15,1858,Richard Mason,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528312/
 ADM 101/166/1B,Sanspareil,naval ship,1860-01-01,1860-12-31,1860,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528313/
 ADM 101/167,Pylades,naval ship,,,1858,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107311/
@@ -384,7 +380,7 @@ ADM 101/20/7,Dunvegan Castle,convict ship,1832-05-22,1833-06-24,1832,P McTernan,
 ADM 101/200,Ruby,naval ship,1880-07-02,1880-12-31,1880,John N Stone,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107344/
 ADM 101/201/1C,Firefly,naval ship,1856-04-01,1857-03-31,1856,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528050/
 ADM 101/202,Majestic,naval ship,1857-01-01,1857-05-15,1857,Andrew Graham,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107346/
-ADM 101/203,St Jean D'Acre,naval ship,,,1859,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107347/
+ADM 101/203,St Jean d'Acre,naval ship,,,1859,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107347/
 ADM 101/204,Melpomene,naval ship,1859-06-10,1860-06-30,1859,L J Monteith,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107348/
 ADM 101/205,Liffey,naval ship,1859-07-14,1860-06-30,1859,John Jack,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107349/
 ADM 101/206,Marlborough,naval ship,,,1861,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107350/
@@ -1109,55 +1105,7 @@ ADM 101/8/1,Bengal Merchant,convict ship,1834-09-06,1835-02-20,1834,J Ellis,1834
 ADM 101/8/2,Bengal Merchant,convict ship,1836-07-13,1836-12-17,1836,John Tarn,1836-08-04,New South Wales,270,0,https://beta.nationalarchives.gov.uk/catalogue/id/C4106462/
 ADM 101/8/3A,Bengal Merchant,convict ship,1838-03-05,1838-07-28,1838,Isaac Noott,1838-03-24,New South Wales,270,0,https://beta.nationalarchives.gov.uk/catalogue/id/C11527761/
 ADM 101/8/3B,Basilisk,naval ship,1837-04-25,1838-04-26,1837,Alexander Anderson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11527762/
-ADM 101/8/4,Bermuda naval hospital,convict ship,,,1824,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106464/
-ADM 101/8/4/1,Bermuda naval hospital,naval hospital,,,1824,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542477/
-ADM 101/8/4/10,Bermuda naval hospital,naval hospital,,,1826,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542486/
-ADM 101/8/4/11,Bermuda naval hospital,naval hospital,,,1826,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542487/
-ADM 101/8/4/12,Bermuda naval hospital,naval hospital,,,1826,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542488/
-ADM 101/8/4/13,Bermuda naval hospital,naval hospital,,,1826,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542489/
-ADM 101/8/4/14,Bermuda naval hospital,naval hospital,,,1827,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542490/
-ADM 101/8/4/15,Bermuda naval hospital,naval hospital,,,1827,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542491/
-ADM 101/8/4/16,Bermuda naval hospital,naval hospital,,,1827,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542492/
-ADM 101/8/4/17,Bermuda naval hospital,naval hospital,,,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542493/
-ADM 101/8/4/18,Bermuda naval hospital,naval hospital,,,1828,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542494/
-ADM 101/8/4/19,Bermuda naval hospital,naval hospital,,,1828,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542495/
-ADM 101/8/4/2,Bermuda naval hospital,naval hospital,,,1824,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542478/
-ADM 101/8/4/20,Bermuda naval hospital,naval hospital,,,1828,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542496/
-ADM 101/8/4/21,Bermuda naval hospital,naval hospital,,,1828,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542497/
-ADM 101/8/4/22,Bermuda naval hospital,naval hospital,,,1828,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542498/
-ADM 101/8/4/23,Bermuda naval hospital,naval hospital,,,1829,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542499/
-ADM 101/8/4/24,Bermuda naval hospital,naval hospital,,,1829,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542500/
-ADM 101/8/4/25,Bermuda naval hospital,naval hospital,1829-07-01,1829-09-30,1829,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542501/
-ADM 101/8/4/26,Bermuda naval hospital,naval hospital,,,1829,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542502/
-ADM 101/8/4/27,Bermuda naval hospital,naval hospital,,,1830,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542503/
-ADM 101/8/4/28,Bermuda naval hospital,naval hospital,,,1830,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542504/
-ADM 101/8/4/29,Bermuda naval hospital,naval hospital,,,1830,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542505/
-ADM 101/8/4/3,Bermuda naval hospital,naval hospital,1824-07-31,1824-09-30,1824,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542479/
-ADM 101/8/4/30,Bermuda naval hospital,naval hospital,,,1830,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542506/
-ADM 101/8/4/31,Bermuda naval hospital,naval hospital,,,1831,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542507/
-ADM 101/8/4/32,Bermuda naval hospital,naval hospital,,,1831,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542508/
-ADM 101/8/4/33,Bermuda naval hospital,naval hospital,,,1831,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542509/
-ADM 101/8/4/34,Bermuda naval hospital,naval hospital,,,1831,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542510/
-ADM 101/8/4/35,Bermuda naval hospital,naval hospital,,,1831,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542511/
-ADM 101/8/4/36,Bermuda naval hospital,naval hospital,1832-01-01,1832-04-01,1832,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542512/
-ADM 101/8/4/37,Bermuda naval hospital,naval hospital,1832-04-01,1832-07-01,1832,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542513/
-ADM 101/8/4/38,Bermuda naval hospital,naval hospital,,,1832,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542514/
-ADM 101/8/4/39,Bermuda naval hospital,naval hospital,,,1832,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542515/
-ADM 101/8/4/4,Bermuda naval hospital,naval hospital,1824-07-31,1824-09-30,1824,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542480/
-ADM 101/8/4/40,Bermuda naval hospital,naval hospital,,,1833,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542516/
-ADM 101/8/4/41,Bermuda naval hospital,naval hospital,,,1833,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542517/
-ADM 101/8/4/42,Bermuda naval hospital,naval hospital,,,1833,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542518/
-ADM 101/8/4/43,Bermuda naval hospital,naval hospital,,,1833,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542519/
-ADM 101/8/4/44,Bermuda naval hospital,naval hospital,,,1834,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542520/
-ADM 101/8/4/45,Bermuda naval hospital,naval hospital,,,1834,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542521/
-ADM 101/8/4/46,Bermuda naval hospital,naval hospital,,,1834,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542522/
-ADM 101/8/4/47,Bermuda naval hospital,naval hospital,,,1834,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542523/
-ADM 101/8/4/48,Bermuda naval hospital,naval hospital,,,1835,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542524/
-ADM 101/8/4/5,Bermuda naval hospital,naval hospital,,,1824,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542481/
-ADM 101/8/4/6,Bermuda naval hospital,naval hospital,,,1825,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542482/
-ADM 101/8/4/7,Bermuda naval hospital,naval hospital,,,1825,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542483/
-ADM 101/8/4/8,Bermuda naval hospital,naval hospital,1825-07-01,1825-10-01,1825,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542484/
-ADM 101/8/4/9,Bermuda naval hospital,naval hospital,,,1825,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11542485/
+ADM 101/8/4,Bermuda naval hospital,naval hospital,,,1824,,,Bermuda,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4106464/
 ADM 101/80/1A,Abercrombie,naval ship,1809-04-17,1809-06-14,1809,Robert Hamilton,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11540201/
 ADM 101/80/1B,Abercrombie,naval ship,1809-07-22,1810-03-30,1809,William Eyre Odlum,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11540202/
 ADM 101/80/2A,Abergavenny,naval ship,1797-05-26,1797-11-06,1797,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11447314/
@@ -1201,20 +1149,13 @@ ADM 101/84/1B,Alkmaar,naval ship,1800-12-14,1801-03-11,1800,John McCully,,,,,htt
 ADM 101/84/2,Alkmaar,naval ship,1801-04-18,1802-01-04,1801,William Jamieson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107059/
 ADM 101/84/3,Alligator,naval ship,1821-03-29,1821-10-25,1821,James Hall,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107060/
 ADM 101/84/4,Alligator,naval ship,1827-03-18,1828-03-31,1827,Colin Arrott Browning,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107061/
-ADM 101/84/4/10,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240711/
-ADM 101/84/4/11,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240712/
-ADM 101/84/4/12,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240713/
-ADM 101/84/4/3,Alligator,naval ship,,,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240694/
-ADM 101/84/4/4,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240695/
-ADM 101/84/4/6,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240697/
-ADM 101/84/4/7,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240698/
-ADM 101/84/4/8,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240699/
-ADM 101/84/4/9,Alligator,naval ship,1827-03-18,1828-03-18,1827,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10240710/
 ADM 101/84/5,Alphea,naval ship,1809-02-24,1810-11-24,1809,John L McKie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107062/
 ADM 101/84/6A,Ambuscade,naval ship,1800-08-26,1801-08-27,1800,Thomas Hendry,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11539704/
 ADM 101/84/6B,Ambuscade,naval ship,1801-08-28,1802-05-27,1801,Thomas Hendry,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11539705/
 ADM 101/84/6C,Ambuscade,naval ship,1802-01-27,1802-09-04,1802,J Anderson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11539706/
 ADM 101/84/6D,Ambuscade,naval ship,1802-09-28,1803-03-15,1802,J Anderson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11539707/
+ADM 101/85/1,Amelia,naval ship,1804-10-12,1805-02-03,1804,Robert Reeder,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107064/
+ADM 101/85/2,Amphitrite (Dutch),naval ship,1801-01-29,1802-05-10,1801,Peter Rheehoist,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107065/
 ADM 101/85/3,Antelope,naval ship,1847-08-04,1848-09-30,1847,James Henry,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107066/
 ADM 101/85/4A,Arab,naval ship,1799-03-27,1800-03-27,1799,Thomas Tappen,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11508930/
 ADM 101/85/4B,Arab,naval ship,1800-03-01,1800-09-01,1800,Thomas Tappen,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11508931/
@@ -1223,16 +1164,13 @@ ADM 101/85/5B,Arachne,naval ship,1813-06-26,1814-01-15,1813,W A Dalziel,,,,,http
 ADM 101/85/5C,Arachne,naval ship,1813-01-16,1814-01-15,1813,W A Dalziel,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11496370/
 ADM 101/85/6,Araxes,naval ship,1814-08-02,1815-11-07,1814,John Strang,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107069/
 ADM 101/85/7,Ardent,naval ship,,,1797,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107070/
-ADM 101/85/7/2,Ardent,naval ship,,,1797,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10075812/
 ADM 101/86/1,Arethusa,naval ship,1805-05-15,1806-06-13,1805,Thomas Simpson,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107071/
-ADM 101/86/1/1,Arethusa,naval ship,,,1805,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10245755/
-ADM 101/86/1/2,Arethusa,naval ship,,,1805,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10245756/
-ADM 101/86/1/3,Arethusa,naval ship,,,1805,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C10245757/
 ADM 101/86/2,Arethusa,naval ship,,,1853,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107072/
 ADM 101/86/2A,Arethusa,naval ship,1853-01-01,1853-12-31,1853,Charles Deane Steel,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528320/
 ADM 101/86/2B,Arethusa,naval ship,1854-01-01,1855-01-15,1854,Charles Deane Steel,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11528321/
 ADM 101/86/3A,Argo,naval ship,1806-07-02,1807-07-02,1806,John Morris,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11541462/
 ADM 101/86/3B,Argo,naval ship,1806-07-26,1807-07-21,1806,Robert Purdie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11541463/
+ADM 101/86/3C,Argo,naval ship,1807-07-22,1808-07-21,1807,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11541464/
 ADM 101/86/3D,Argo,naval ship,1808-07-22,1809-09-21,1808,Robert Purdie,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11541465/
 ADM 101/86/3E,Argo,naval ship,1809-11-13,1810-12-06,1809,James Bowman,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11541466/
 ADM 101/87/1,Ariadne,naval ship,1803-11-20,1804-03-24,1803,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107074/
@@ -1256,6 +1194,7 @@ ADM 101/90/1,Bellerophon,naval ship,,,1803,,,,,,https://beta.nationalarchives.go
 ADM 101/91/1,Bittern,naval ship,1798-01-07,1798-11-09,1798,Joseph Graham,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107092/
 ADM 101/91/2,Blenheim,naval ship,1802-05-20,1804-03-07,1802,Jeremiah Smithers,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107093/
 ADM 101/91/3,Blossom,naval ship,1823-02-05,1824-06-26,1823,P M Dougall,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107094/
+ADM 101/91/4,Bombay,naval ship,1808-05-14,1809-05-13,1808,John Knox,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107095/
 ADM 101/92/1B,Bourdelois,naval ship,1801-02-22,1802-06-18,1801,,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11490308/
 ADM 101/92/2,Britannia,naval ship,1854-01-01,1854-08-14,1854,John Rees,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C4107097/
 ADM 101/93/1A,Canopus,naval ship,1806-06-17,1807-06-16,1806,A Martin,,,,,https://beta.nationalarchives.gov.uk/catalogue/id/C11526268/

@@ -20,7 +20,7 @@ COLS = ['case_id', 'name', 'sex', 'age', 'role', 'ship', 'service', 'voyage', 'y
         'diagnosis', 'group', 'psychosis', 'features', 'cause', 'treatment', 'restraint', 'outcome', 'followup', 'self_harm', 'family_history', 'earlier_episode', 'doubted', 'people',
         'detail', 'summary', 'sources', 'n_entries', 'coded_by', 'url']
 CLINICAL = {'psychosis or mania': 0, 'puerperal': 1, 'epilepsy with psychosis': 2, 'melancholia': 3, 'nostalgia': 4, 'feigned or doubted': 5, 'alcohol': 6, 'delirium': 7,
-            'hysteria or functional': 8, 'nervous debility': 9, 'epilepsy or seizures': 10, 'heat': 11, 'intellectual disability or dementia': 12, 'other neurological': 13, 'infant convulsions': 14, '-': 15, '': 16}
+            'hysteria or functional': 8, 'nervous debility': 9, 'epilepsy or seizures': 10, 'heat': 11, 'intellectual disability or dementia': 12, 'other neurological': 13, 'infant convulsions': 14, 'unclear': 15, '-': 15, '': 16}
 
 def tsv(p):
     with p.open(encoding='utf-8', newline='') as f: return list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
@@ -124,6 +124,7 @@ def main():
         for k in ('restraint', 'self_harm'):
             if r.get(k): got[k] = 1
         if r.get('family'): got['family_history'] = 1
+        if r.get('doubted'): got['doubted'] = 1
         if r.get('prior'): got['earlier_episode'] = 1
         if r.get('group') == 'feigned or doubted': got['doubted'] = 1
         got['key'] = f"{r.get('ship', '')}|{r.get('name', '')}"; got['extra_role'] = r.get('role', ''); got['cluster'] = r.get('cluster', ''); got['prior_text'] = r.get('prior', '') if isinstance(r.get('prior'), str) else ''
@@ -132,7 +133,8 @@ def main():
     for r in module(CODING / 'rows_typed_journals.py').ROWS + module(CODING / 'rows_typed_second.py').ROWS: add(r, 'female convict ship', f"typed journal {r['pdf']} p.{r['page']}", r.get('url', FC))
     for r in module(CODING / 'rows_whaling.py').ROWS: add(r, 'whaler', 'whaling log ' + r.get('source_ref', ''), r.get('url', ''))
     for r in module(CODING / 'rows_navy_logs.py').ROWS: add(r, 'naval ship', "ship's log, naval-history.net", r.get('url', ''))
-    for r in module(CODING / 'rows_cliwoc.py').ROWS: add(r, r.get('ship_type', ''), r.get('source_ref', ''), r.get('url', ''))
+    for r in module(CODING / 'rows_cliwoc.py').ROWS: add(r, {'warship': 'naval ship'}.get(r.get('ship_type', ''), r.get('ship_type', '')), r.get('source_ref', ''), r.get('url', ''))
+    for r in module(CODING / 'rows_books.py').ROWS: add(r, r['ship_type'], 'book: ' + r['source_ref'], r['url'])
     for r in module(CODING / 'rows_expeditions.py').ROWS: add(r, 'expedition', 'second-hand: ' + r['source_ref'], r['url'])
     for r in module(CODING / 'rows_literature.py').ROWS: add(r, {'warship': 'naval ship'}.get(r.get('ship_type', ''), r.get('ship_type', 'emigrant ship')), ('LEAD, unchecked: ' if r.get('lead') else 'second-hand: ') + str(r.get('source_ref', '')), r.get('url', ''))
     for l in tsv(CODING / 'letters.tsv'):
@@ -146,7 +148,7 @@ def main():
         if k in seen: seen[k]['sources'] += '; ' + m['ref']; seen[k]['n_entries'] += 1; continue
         served = f"{int(m['discharged']) - int(m['joined'])} years' service" if m['joined'] and m['discharged'] else ''
         rows.append(row(name=m['name'], sex='M', age=m['age'], role='marine', service='marine service record', year=m['discharged'], onset_basis='year of discharge', diagnosis=m['reason'], group=m['group'], psychosis=int(m['psychosis']),
-                        outcome='discharged', summary=m['summary'], cause='', features=served, detail='C', sources=m['ref'], url=m['url'], coded_by='rule')); seen[k] = rows[-1]
+                        outcome='discharged', summary=m['summary'], cause='', features=served, detail='C', sources=m['ref'], url=m['url'], coded_by='rule', key=m['ref'])); seen[k] = rows[-1]
     if (CODING / 'families.tsv').exists():
         for l in tsv(CODING / 'families.tsv'):
             rows.append(row(name=l['name'], sex=l['sex'], role=l['role'], service='naval ship' if l['role'] == 'crew' else 'marine service record', year=l['year'], onset_basis='year given in a child\'s school application', diagnosis=l['diagnosis'], group=l['group'],
@@ -207,6 +209,8 @@ def main():
         l['case'] = hit[0] if hit else None
         if hit: hit[0]['followup'] = l['followup']
         else: print('no case found for follow-up:', l['name'], l['ship'])
+    for c in cases:
+        if c['group'] in ('', '-'): c['group'] = 'unclear'
     cases.sort(key=lambda c: (c['year'][:4] or '9999', c['onset'] or '9', c['ship'], c['name']))
     for i, c in enumerate(cases, 1): c['case_id'] = f'AP{i:04d}'
     with (DATA / 'cases.csv').open('w', newline='', encoding='utf-8') as f:
@@ -214,8 +218,9 @@ def main():
     with (DATA / 'followup.csv').open('w', newline='', encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(['case_id', 'name', 'ship', 'year', 'diagnosis', 'psychosis', 'status', 'followup', 'source', 'url'])
         for l in sorted((l for l in fu if l['case']), key=lambda l: l['year']): c = l['case']; w.writerow([c['case_id'], c['name'], c['ship'], c['year'], c['diagnosis'], c['psychosis'], l['status'], l['followup'], l['source'], l['url']])
-        for c in cases:
-            if c['service'] == 'expedition': w.writerow([c['case_id'], c['name'], c['ship'], c['year'], c['diagnosis'], c['psychosis'], 'never recovered', c['followup'], c['sources'], c['url']])
+        known = {id(l['case']) for l in fu if l['case']}
+        for c in cases:                                          # follow-ups that came with the source itself
+            if c['followup'] and id(c) not in known: w.writerow([c['case_id'], c['name'], c['ship'], c['year'], c['diagnosis'], c['psychosis'], 'never recovered' if re.search('until he died|[Nn]ever recovered', c['followup']) else c['outcome'], c['followup'], c['sources'], c['url']])
     cl = module(CODING / 'clusters.py').CLUSTERS
     with (DATA / 'clusters.csv').open('w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, list(cl[0])); w.writeheader(); w.writerows(cl)
@@ -240,7 +245,7 @@ ORDER = {'died': 0, 'asylum': 1, 'invalided': 2, 'landed to hospital': 3, 'sent 
 def merge(g):
     if len(g) == 1: return g[0]
     typed = [r for r in g if r['sources'].startswith('typed')]
-    g = sorted(g, key=lambda r: (not r['sources'].startswith('typed'), -int(r['psychosis']), CLINICAL.get(r['group'], 16), r['coded_by'] != 'read', -len(r['summary'])))
+    g = sorted(g, key=lambda r: (r['service'] == 'marine service record', not r['sources'].startswith('typed'), -int(r['psychosis']), CLINICAL.get(r['group'], 16), r['coded_by'] != 'read', -len(r['summary'])))
     c = dict(g[0])
     def join(k):
         out = []
