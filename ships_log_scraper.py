@@ -382,7 +382,8 @@ def harvest_books(workers=4):
             c = t[max(0, m.start() - 170):m.end() + 230]
             if m.start() - last < 500 or not PERSON.search(c): continue
             last = m.start(); where = f'{100 * m.start() / len(t):.1f}%'
-            out.append(dict(collection='books', key=f"book {b['id']} {where}", ref=b['title'], date='', where=where + ' of the way through', name='', age='', group='voyage book', diagnosis=m.group(0), text=t[max(0, m.start() - 500):m.end() + 700], url=url))
+            sig = re.sub('[^a-z]', '', t[m.start():m.start() + 160].lower())[:36]     # named by its words, because the percentage shifts a little between editions
+            out.append(dict(collection='books', key=f"book {b['id']} {sig}", ref=b['title'], date='', where=where + ' of the way through', name='', age='', group='voyage book', diagnosis=m.group(0), text=t[max(0, m.start() - 500):m.end() + 700], url=url))
         return out
     with ThreadPoolExecutor(workers) as ex: res = list(ex.map(lambda b: _safe(one, b), books))
     out = [x for r in res for x in r]; print(f'Books: {len(out)} passages flagged'); return out
