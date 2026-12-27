@@ -1,361 +1,3 @@
-Arab 1852-06-15
-Bowditch 1846-12-26
-Bowditch 1846-12-28
-Bowditch 1846-12-30
-Bowditch 1847-01-14
-Bowditch 1847-07-04
-Bowditch 1849-02-19
-Bowditch 1849-09-21
-Bowditch 1849-12-03
-Bowditch 1849-12-05
-Bowditch 1849-12-08
-Bowditch 1850-03-25
-Bowditch 1850-04-15
-Bowditch 1850-04-24
-Bowditch 1850-04-25
-Bowditch 1850-04-26
-Bowditch 1850-06-16
-Bowditch 1850-09-17
-Bowditch 1851-02-13
-Bowditch 1851-04-25
-Bowditch 1851-09-19
-Bowditch 1851-09-20
-Bowditch 1852-01-31
-Bowditch 1853-03-28
-Bowditch 1853-05-18
-Clematis 1854-10-29
-Corinthian 1853-08-12
-Covington 1852-12-22
-Covington 1855-04-28
-Dennis Wood 1180
-Dennis Wood 1294
-Dennis Wood 1353
-Dennis Wood 1599
-Dennis Wood 1915
-Dennis Wood 1937
-Dennis Wood 2208
-Dennis Wood 2294
-Dennis Wood 2323
-Dennis Wood 2523
-Dennis Wood 2681
-Dennis Wood 2740
-Dennis Wood 289
-Dennis Wood 3150
-Dennis Wood 3214
-Dennis Wood 322
-Dennis Wood 3351
-Dennis Wood 3538
-Dennis Wood 3570
-Dennis Wood 36
-Dennis Wood 3727
-Dennis Wood 3730
-Dennis Wood 3766
-Dennis Wood 3988
-Dennis Wood 4153
-Dennis Wood 463
-Dennis Wood 4717
-Dennis Wood 4869
-Dennis Wood 4870
-Dennis Wood 4871
-Dennis Wood 4872
-Dennis Wood 4938
-Dennis Wood 5077
-Dennis Wood 5100
-Dennis Wood 5165
-Dennis Wood 5166
-Dennis Wood 5188
-Dennis Wood 53
-Dennis Wood 5607
-Dennis Wood 5803
-Dennis Wood 5823
-Dennis Wood 5925
-Dennis Wood 6131
-Dennis Wood 6153
-Dennis Wood 6156
-Dennis Wood 6199
-Dennis Wood 6283
-Dennis Wood 6293
-Dennis Wood 6301
-Dennis Wood 6447
-Dennis Wood 6449
-Dennis Wood 6549
-Dennis Wood 6560
-Dennis Wood 6569
-Dennis Wood 6594
-Dennis Wood 6762
-Dennis Wood 7026
-Dennis Wood 7147
-Dennis Wood 7305
-Dennis Wood 7321
-Dennis Wood 7709
-Dennis Wood 7832
-Dennis Wood 7845
-Dennis Wood 7918
-Dennis Wood 881
-Helen Augusta 1852-07-12
-Helen Augusta 1853-12-28
-Henry Kneeland 1849-06-13
-OWShips-WW1-01-HMS_Barham 1921-06-16
-OWShips-WW1-01-HMS_Britannia 1918-07-27
-OWShips-WW1-01-HMS_Malaya 1921-02-17
-OWShips-WW1-01-HMS_Swiftsure 1914-05-05
-OWShips-WW1-01-HMS_Vengeance 1916-10-09
-OWShips-WW1-02-HMS_Hood 1923-07-19
-OWShips-WW1-02-HMS_Hood 1923-09-26
-OWShips-WW1-02-HMS_Invincible 1914-08-05
-OWShips-WW1-02-HMS_Invincible 1914-08-08
-OWShips-WW1-02-HMS_Invincible 1914-08-10
-OWShips-WW1-02-HMS_Invincible 1914-08-15
-OWShips-WW1-02-HMS_Repulse 1923-11-26
-OWShips-WW1-04-HMS_Ark_Royal 1915-02-01
-OWShips-WW1-04-HMS_Ark_Royal 1916-03-30
-OWShips-WW1-04-HMS_Ben-my-Chree 1915-06-15
-OWShips-WW1-04-HMS_Ben-my-Chree 1915-06-19
-OWShips-WW1-04-HMS_Ben-my-Chree 1915-07-01
-OWShips-WW1-04-HMS_Ben-my-Chree 1915-07-13
-OWShips-WW1-04-HMS_Empress 1918-06-24
-OWShips-WW1-04-HMS_Vindictive 1919-01-30
-OWShips-WW1-05-HMS_Astraea 1915-03-31
-OWShips-WW1-05-HMS_Astraea 1915-04-01
-OWShips-WW1-05-HMS_Astraea 1917-09-24
-OWShips-WW1-05-HMS_Carnarvon 1913-09-10
-OWShips-WW1-05-HMS_Challenger 1918-03-24
-OWShips-WW1-05-HMS_Donegal 1915-03-28
-OWShips-WW1-05-HMS_Donegal 1916-02-20
-OWShips-WW1-05-HMS_Donegal 1916-02-21
-OWShips-WW1-05-HMS_Donegal 1916-02-22
-OWShips-WW1-05-HMS_Donegal 1916-02-23
-OWShips-WW1-05-HMS_Donegal 1916-02-24
-OWShips-WW1-05-HMS_Donegal 1916-02-25
-OWShips-WW1-05-HMS_Donegal 1916-02-26
-OWShips-WW1-05-HMS_Donegal 1916-02-27
-OWShips-WW1-05-HMS_Donegal 1916-02-28
-OWShips-WW1-05-HMS_Donegal 1916-02-29
-OWShips-WW1-05-HMS_Donegal 1916-03-01
-OWShips-WW1-05-HMS_Donegal 1916-03-02
-OWShips-WW1-05-HMS_Donegal 1916-03-03
-OWShips-WW1-05-HMS_Donegal 1916-03-04
-OWShips-WW1-05-HMS_Donegal 1916-03-05
-OWShips-WW1-05-HMS_Donegal 1916-03-06
-OWShips-WW1-05-HMS_Donegal 1916-03-07
-OWShips-WW1-05-HMS_Donegal 1916-03-08
-OWShips-WW1-05-HMS_Donegal 1916-08-19
-OWShips-WW1-05-HMS_Donegal 1916-08-20
-OWShips-WW1-05-HMS_Donegal 1916-08-21
-OWShips-WW1-05-HMS_Donegal 1916-08-22
-OWShips-WW1-05-HMS_Donegal 1916-08-23
-OWShips-WW1-05-HMS_Donegal 1916-08-24
-OWShips-WW1-05-HMS_Donegal 1916-08-25
-OWShips-WW1-05-HMS_Donegal 1916-08-26
-OWShips-WW1-05-HMS_Donegal 1916-08-27
-OWShips-WW1-05-HMS_Donegal 1916-08-28
-OWShips-WW1-05-HMS_Donegal 1916-08-29
-OWShips-WW1-05-HMS_Donegal 1916-08-30
-OWShips-WW1-05-HMS_Donegal 1916-08-31
-OWShips-WW1-05-HMS_Donegal 1916-09-01
-OWShips-WW1-05-HMS_Donegal 1916-09-02
-OWShips-WW1-05-HMS_Donegal 1917-11-17
-OWShips-WW1-05-HMS_Donegal 1917-11-18
-OWShips-WW1-05-HMS_Donegal 1917-11-19
-OWShips-WW1-05-HMS_Donegal 1917-11-20
-OWShips-WW1-05-HMS_Donegal 1917-11-21
-OWShips-WW1-05-HMS_Donegal 1917-11-22
-OWShips-WW1-05-HMS_Donegal 1917-11-23
-OWShips-WW1-05-HMS_Donegal 1918-10-19
-OWShips-WW1-05-HMS_Drake 1916-12-24
-OWShips-WW1-05-HMS_Essex 1915-05-01
-OWShips-WW1-05-HMS_Euryalus 1916-08-19
-OWShips-WW1-05-HMS_Iphigenia 1916-04-10
-OWShips-WW1-05-HMS_Isis 1918-10-18
-OWShips-WW1-05-HMS_Juno 1915-04-23
-OWShips-WW1-05-HMS_Juno 1916-04-29
-OWShips-WW1-05-HMS_Leviathan 1917-07-10
-OWShips-WW1-05-HMS_Leviathan 1917-08-03
-OWShips-WW1-05-HMS_Leviathan 1918-06-19
-OWShips-WW1-05-HMS_Minerva 1917-12-22
-OWShips-WW1-05-HMS_Minerva 1917-12-28
-OWShips-WW1-05-HMS_Minerva 1918-01-25
-OWShips-WW1-05-HMS_Roxburgh 1916-06-29
-OWShips-WW1-05-HMS_Roxburgh 1917-10-16
-OWShips-WW1-05-HMS_Roxburgh 1918-10-03
-OWShips-WW1-05-HMS_Roxburgh 1918-10-04
-OWShips-WW1-05-HMS_Roxburgh 1918-10-05
-OWShips-WW1-05-HMS_Roxburgh 1918-10-06
-OWShips-WW1-05-HMS_Roxburgh 1918-10-07
-OWShips-WW1-05-HMS_Roxburgh 1918-10-08
-OWShips-WW1-05-HMS_Roxburgh 1918-10-09
-OWShips-WW1-05-HMS_Roxburgh 1918-10-10
-OWShips-WW1-05-HMS_Roxburgh 1918-10-11
-OWShips-WW1-05-HMS_Roxburgh 1918-10-12
-OWShips-WW1-05-HMS_Roxburgh 1918-10-13
-OWShips-WW1-05-HMS_St_George 1913-05-25
-OWShips-WW1-05-HMS_St_George 1914-02-18
-OWShips-WW1-05-HMS_St_George 1915-07-02
-OWShips-WW1-06-HMS_Calcutta 1920-07-30
-OWShips-WW1-06-HMS_Caroline 1921-04-01
-OWShips-WW1-06-HMS_Caroline 1921-04-02
-OWShips-WW1-06-HMS_Colombo 1920-05-04
-OWShips-WW1-06-HMS_Colombo 1920-05-08
-OWShips-WW1-06-HMS_Coventry 1920-06-19
-OWShips-WW1-06-HMS_Dragon 1921-07-11
-OWShips-WW1-06-HMS_Hawkins 1920-08-26
-OWShips-WW1-06-HMS_Hawkins 1921-04-08
-OWShips-WW1-06-HMS_Liverpool 1915-03-03
-OWShips-WW1-06-HMS_Phaeton 1915-05-25
-OWShips-WW1-06-HMS_Weymouth 1920-09-27
-OWShips-WW1-08-HMS_Almanzora 1917-06-16
-OWShips-WW1-08-HMS_Alsatian 1915-07-09
-OWShips-WW1-08-HMS_Alsatian 1916-05-12
-OWShips-WW1-08-HMS_Alsatian 1916-06-27
-OWShips-WW1-08-HMS_Alsatian 1917-05-21
-OWShips-WW1-08-HMS_Alsatian 1918-11-06
-OWShips-WW1-08-HMS_Alsatian 1918-11-09
-OWShips-WW1-08-HMS_Ambrose 1915-04-29
-OWShips-WW1-08-HMS_Andes 1915-11-14
-OWShips-WW1-08-HMS_Andes 1915-11-17
-OWShips-WW1-08-HMS_Andes 1916-07-24
-OWShips-WW1-08-HMS_Andes 1916-08-01
-OWShips-WW1-08-HMS_Andes 1916-08-23
-OWShips-WW1-08-HMS_Andes 1916-12-13
-OWShips-WW1-08-HMS_Andes 1916-12-19
-OWShips-WW1-08-HMS_Andes 1917-07-21
-OWShips-WW1-08-HMS_Andes 1917-08-23
-OWShips-WW1-08-HMS_Andes 1918-09-14
-OWShips-WW1-08-HMS_Arlanza 1917-05-07
-OWShips-WW1-08-HMS_Arlanza 1917-12-05
-OWShips-WW1-08-HMS_Arlanza 1917-12-13
-OWShips-WW1-08-HMS_Arlanza 1918-08-16
-OWShips-WW1-08-HMS_Arlanza 1918-08-19
-OWShips-WW1-08-HMS_ArmadaleCastle 1917-01-27
-OWShips-WW1-08-HMS_Calgarian 1914-10-26
-OWShips-WW1-08-HMS_Calgarian 1914-10-27
-OWShips-WW1-08-HMS_Calgarian 1914-10-28
-OWShips-WW1-08-HMS_Calgarian 1914-10-29
-OWShips-WW1-08-HMS_Calgarian 1914-10-30
-OWShips-WW1-08-HMS_Calgarian 1914-10-31
-OWShips-WW1-08-HMS_Calgarian 1914-11-01
-OWShips-WW1-08-HMS_Calgarian 1915-08-11
-OWShips-WW1-08-HMS_Calgarian 1915-08-12
-OWShips-WW1-08-HMS_Calgarian 1915-08-13
-OWShips-WW1-08-HMS_Calgarian 1915-08-14
-OWShips-WW1-08-HMS_Calgarian 1917-02-25
-OWShips-WW1-08-HMS_Caronia 1915-04-19
-OWShips-WW1-08-HMS_Caronia 1915-05-29
-OWShips-WW1-08-HMS_Changuinola 1916-01-28
-OWShips-WW1-08-HMS_Changuinola 1916-06-08
-OWShips-WW1-08-HMS_City_of_London 1916-04-22
-OWShips-WW1-08-HMS_City_of_London 1916-09-19
-OWShips-WW1-08-HMS_Digby 1915-07-20
-OWShips-WW1-08-HMS_Ebro 1915-12-05
-OWShips-WW1-08-HMS_Ebro 1916-02-03
-OWShips-WW1-08-HMS_Ebro 1916-02-04
-OWShips-WW1-08-HMS_Ebro 1916-08-08
-OWShips-WW1-08-HMS_Edinburgh_Castle 1915-01-02
-OWShips-WW1-08-HMS_Edinburgh_Castle 1915-10-26
-OWShips-WW1-08-HMS_Edinburgh_Castle 1918-03-27
-OWShips-WW1-08-HMS_EmpressOfBritain 1915-03-02
-OWShips-WW1-08-HMS_Hildebrand 1916-01-21
-OWShips-WW1-08-HMS_Hildebrand 1916-01-22
-OWShips-WW1-08-HMS_Hildebrand 1916-01-23
-OWShips-WW1-08-HMS_Hildebrand 1916-01-24
-OWShips-WW1-08-HMS_Hildebrand 1916-07-17
-OWShips-WW1-08-HMS_Hildebrand 1916-07-18
-OWShips-WW1-08-HMS_Hildebrand 1916-07-19
-OWShips-WW1-08-HMS_Hildebrand 1916-07-20
-OWShips-WW1-08-HMS_Hildebrand 1916-07-21
-OWShips-WW1-08-HMS_Hildebrand 1916-07-22
-OWShips-WW1-08-HMS_Hildebrand 1916-07-23
-OWShips-WW1-08-HMS_Hildebrand 1916-07-24
-OWShips-WW1-08-HMS_Hildebrand 1916-07-25
-OWShips-WW1-08-HMS_Hildebrand 1917-10-12
-OWShips-WW1-08-HMS_Hildebrand 1917-12-12
-OWShips-WW1-08-HMS_Himalaya 1917-02-20
-OWShips-WW1-08-HMS_Kildonan_Castle 1916-08-28
-OWShips-WW1-08-HMS_Kildonan_Castle 1918-08-22
-OWShips-WW1-08-HMS_Kildonan_Castle 1918-11-04
-OWShips-WW1-08-HMS_Laurentic 1916-10-25
-OWShips-WW1-08-HMS_Macedonia 1915-02-01
-OWShips-WW1-08-HMS_Macedonia 1915-02-02
-OWShips-WW1-08-HMS_Macedonia 1915-02-03
-OWShips-WW1-08-HMS_Macedonia 1915-02-04
-OWShips-WW1-08-HMS_Macedonia 1917-06-16
-OWShips-WW1-08-HMS_Marmora 1916-08-30
-OWShips-WW1-08-HMS_Marmora 1916-08-31
-OWShips-WW1-08-HMS_Marmora 1916-09-02
-OWShips-WW1-08-HMS_Marmora 1917-04-10
-OWShips-WW1-08-HMS_Marmora 1918-01-04
-OWShips-WW1-08-HMS_Motagua 1915-07-05
-OWShips-WW1-08-HMS_Motagua 1916-04-03
-OWShips-WW1-08-HMS_Orbita 1916-02-15
-OWShips-WW1-08-HMS_Orbita 1916-02-16
-OWShips-WW1-08-HMS_Orbita 1916-02-17
-OWShips-WW1-08-HMS_Orbita 1916-02-18
-OWShips-WW1-08-HMS_Orbita 1916-02-19
-OWShips-WW1-08-HMS_Orbita 1916-02-20
-OWShips-WW1-08-HMS_Orbita 1916-02-21
-OWShips-WW1-08-HMS_Orbita 1916-02-22
-OWShips-WW1-08-HMS_Orbita 1916-10-23
-OWShips-WW1-08-HMS_Orbita 1916-10-24
-OWShips-WW1-08-HMS_Orbita 1918-10-17
-OWShips-WW1-08-HMS_Orbita 1918-10-18
-OWShips-WW1-08-HMS_Orbita 1918-10-19
-OWShips-WW1-08-HMS_Orbita 1918-10-20
-OWShips-WW1-08-HMS_Orbita 1918-10-21
-OWShips-WW1-08-HMS_Orcoma 1916-03-02
-OWShips-WW1-08-HMS_Orcoma 1917-07-17
-OWShips-WW1-08-HMS_Orcoma 1918-02-01
-OWShips-WW1-08-HMS_Orvieto 1916-12-03
-OWShips-WW1-08-HMS_Orvieto 1916-12-09
-OWShips-WW1-08-HMS_Orvieto 1918-01-18
-OWShips-WW1-08-HMS_Orvieto 1918-08-23
-OWShips-WW1-08-HMS_Orvieto 1918-08-26
-OWShips-WW1-08-HMS_Otranto 1915-04-07
-OWShips-WW1-08-HMS_Otranto 1915-04-12
-OWShips-WW1-08-HMS_Otway 1916-01-03
-OWShips-WW1-08-HMS_Otway 1917-04-22
-OWShips-WW1-08-HMS_Patia 1915-06-18
-OWShips-WW1-08-HMS_Teutonic 1918-07-05
-OWShips-WW1-08-HMS_Victorian 1916-01-16
-OWShips-WW1-08-HMS_Victorian 1916-01-19
-OWShips-WW1-08-HMS_Victorian 1916-07-13
-OWShips-WW1-08-HMS_Victorian 1917-02-03
-OWShips-WW1-08-HMS_Victorian 1917-02-04
-OWShips-WW1-08-HMS_Victorian 1917-02-05
-OWShips-WW1-08-HMS_Victorian 1918-04-24
-OWShips-WW1-08-HMS_Victorian 1918-04-25
-OWShips-WW1-08-HMS_Victorian 1918-04-26
-OWShips-WW1-08-HMS_Victorian 1918-04-27
-OWShips-WW1-08-HMS_Victorian 1918-04-28
-OWShips-WW1-08-HMS_Victorian 1918-04-29
-OWShips-WW1-08-HMS_Virginian 1916-04-18
-OWShips-WW1-08-HMS_Virginian 1916-04-19
-OWShips-WW1-08-HMS_Virginian 1916-04-20
-OWShips-WW1-08-HMS_Virginian 1916-04-21
-OWShips-WW1-08-HMS_Virginian 1916-12-15
-OWShips-WW1-08-HMS_Virginian 1916-12-16
-OWShips-WW1-08-HMS_Virginian 1916-12-17
-OWShips-WW1-08-HMS_Virginian 1917-06-28
-OWShips-WW1-09-HMS_Lama 1917-02-09
-OWShips-WW1-09-HMS_Perth 1917-04-02
-OWShips-WW1-09-HMS_Trent 1916-05-18
-OWShips-WW1-10-HMS_Colne 1918-01-30
-OWShips-WW1-10-HMS_Jed 1914-06-15
-OWShips-WW1-10-HMS_Torch 1922-05-09
-OWShips-WW1-10-HM_TB_35 1916-06-13
-OWShips-WW1-10-HM_TB_36 1916-02-21
-OWShips-WW1-11-HMS_Moorhen 1922-09-25
-OWShips-WW1-18-HMS_Cadmus 1914-06-04
-OWShips-WW1-18-HMS_Crocus 1921-09-25
-OWShips-WW1-18-HMS_Crocus 1922-09-09
-OWShips-WW1-18-HMS_Cyclamen 1923-04-12
-OWShips-WW1-18-HMS_Enterprise 
-OWShips-WW1-18-HMS_Espiegle 1922-01-26
-OWShips-WW1-18-HMS_Hollyhock 1923-10-30
-Saratoga 1849-09-20
-Sea Breeze 1866-03-31
-Sea Breeze 1866-08-18
-Shepherdess 1848-08-26
-Trident 1848-08-31
 ADM 1/10803
 ADM 1/12685
 ADM 1/1446/139
@@ -707,6 +349,22 @@ ADM 1/6436
 ADM 1/6945
 ADM 1/8748/152
 ADM 1/8841
+ADM 101/121/3A/2#15
+ADM 101/121/3A/6#10
+ADM 101/136/1A#5
+ADM 101/19/1/5#0
+ADM 101/19/3/1#12
+ADM 101/20/1/4#12
+ADM 101/26/9/1#8
+ADM 101/29/6/1#1
+ADM 101/4/5/2#21
+ADM 101/4/5/2#28
+ADM 101/64/3C/1#12
+ADM 101/64/3C/2#7
+ADM 101/7/5/1#12
+ADM 101/75/5/6#12
+ADM 101/78/9/4#4
+ADM 101/87/3B#19
 ADM 105/28
 ADM 105/85
 ADM 106/1012/232
@@ -1031,19 +689,2839 @@ ADM 73/366/82
 ADM 73/377/78
 ADM 73/457
 ADM 9/2/196
-ADM 101/121/3A/2#15
-ADM 101/121/3A/6#10
-ADM 101/136/1A#5
-ADM 101/19/1/5#0
-ADM 101/19/3/1#12
-ADM 101/20/1/4#12
-ADM 101/26/9/1#8
-ADM 101/29/6/1#1
-ADM 101/4/5/2#21
-ADM 101/4/5/2#28
-ADM 101/64/3C/1#12
-ADM 101/64/3C/2#7
-ADM 101/7/5/1#12
-ADM 101/75/5/6#12
-ADM 101/78/9/4#4
-ADM 101/87/3B#19
+Arab 1852-06-15
+Bowditch 1846-12-26
+Bowditch 1846-12-28
+Bowditch 1846-12-30
+Bowditch 1847-01-14
+Bowditch 1847-07-04
+Bowditch 1849-02-19
+Bowditch 1849-09-21
+Bowditch 1849-12-03
+Bowditch 1849-12-05
+Bowditch 1849-12-08
+Bowditch 1850-02-06
+Bowditch 1850-03-25
+Bowditch 1850-04-15
+Bowditch 1850-04-24
+Bowditch 1850-04-25
+Bowditch 1850-04-26
+Bowditch 1850-06-16
+Bowditch 1850-09-17
+Bowditch 1851-02-13
+Bowditch 1851-04-23
+Bowditch 1851-04-25
+Bowditch 1851-04-27
+Bowditch 1851-09-19
+Bowditch 1851-09-20
+Bowditch 1852-01-31
+Bowditch 1853-03-28
+Bowditch 1853-05-10
+Bowditch 1853-05-18
+Clematis 1854-10-29
+Corinthian 1853-08-12
+Covington 1852-12-22
+Covington 1855-04-28
+Dennis Wood 1180
+Dennis Wood 1294
+Dennis Wood 1353
+Dennis Wood 1599
+Dennis Wood 1915
+Dennis Wood 1937
+Dennis Wood 2208
+Dennis Wood 2294
+Dennis Wood 2323
+Dennis Wood 2523
+Dennis Wood 2681
+Dennis Wood 2740
+Dennis Wood 289
+Dennis Wood 3150
+Dennis Wood 3214
+Dennis Wood 322
+Dennis Wood 3351
+Dennis Wood 3538
+Dennis Wood 3570
+Dennis Wood 36
+Dennis Wood 3727
+Dennis Wood 3730
+Dennis Wood 3766
+Dennis Wood 3988
+Dennis Wood 4153
+Dennis Wood 463
+Dennis Wood 4717
+Dennis Wood 4869
+Dennis Wood 4870
+Dennis Wood 4871
+Dennis Wood 4872
+Dennis Wood 4938
+Dennis Wood 5077
+Dennis Wood 5100
+Dennis Wood 5165
+Dennis Wood 5166
+Dennis Wood 5188
+Dennis Wood 53
+Dennis Wood 5607
+Dennis Wood 5803
+Dennis Wood 5823
+Dennis Wood 5925
+Dennis Wood 6131
+Dennis Wood 6153
+Dennis Wood 6156
+Dennis Wood 6199
+Dennis Wood 6283
+Dennis Wood 6293
+Dennis Wood 6301
+Dennis Wood 6447
+Dennis Wood 6449
+Dennis Wood 6549
+Dennis Wood 6560
+Dennis Wood 6569
+Dennis Wood 6594
+Dennis Wood 6762
+Dennis Wood 7026
+Dennis Wood 7147
+Dennis Wood 7305
+Dennis Wood 7321
+Dennis Wood 7709
+Dennis Wood 7832
+Dennis Wood 7845
+Dennis Wood 7918
+Dennis Wood 881
+Eliza Adams 1847-09-09
+Helen Augusta 1852-07-12
+Helen Augusta 1853-12-28
+Henry Kneeland 1849-06-13
+OWShips-WW1-01-HMS_Barham 1921-06-16
+OWShips-WW1-01-HMS_Britannia 1918-07-27
+OWShips-WW1-01-HMS_Malaya 1921-02-17
+OWShips-WW1-01-HMS_Swiftsure 1914-05-05
+OWShips-WW1-01-HMS_Vengeance 1916-10-09
+OWShips-WW1-02-HMS_Hood 1923-07-19
+OWShips-WW1-02-HMS_Hood 1923-09-26
+OWShips-WW1-02-HMS_Invincible 1914-08-05
+OWShips-WW1-02-HMS_Invincible 1914-08-08
+OWShips-WW1-02-HMS_Invincible 1914-08-10
+OWShips-WW1-02-HMS_Invincible 1914-08-15
+OWShips-WW1-02-HMS_Repulse 1923-11-26
+OWShips-WW1-04-HMS_Ark_Royal 1915-02-01
+OWShips-WW1-04-HMS_Ark_Royal 1916-03-30
+OWShips-WW1-04-HMS_Ben-my-Chree 1915-06-15
+OWShips-WW1-04-HMS_Ben-my-Chree 1915-06-19
+OWShips-WW1-04-HMS_Ben-my-Chree 1915-07-01
+OWShips-WW1-04-HMS_Ben-my-Chree 1915-07-13
+OWShips-WW1-04-HMS_Empress 1918-06-24
+OWShips-WW1-04-HMS_Vindictive 1919-01-30
+OWShips-WW1-05-HMS_Astraea 1915-03-31
+OWShips-WW1-05-HMS_Astraea 1915-04-01
+OWShips-WW1-05-HMS_Astraea 1917-09-24
+OWShips-WW1-05-HMS_Carnarvon 1913-09-10
+OWShips-WW1-05-HMS_Challenger 1918-03-24
+OWShips-WW1-05-HMS_Donegal 1915-03-28
+OWShips-WW1-05-HMS_Donegal 1916-02-20
+OWShips-WW1-05-HMS_Donegal 1916-02-21
+OWShips-WW1-05-HMS_Donegal 1916-02-22
+OWShips-WW1-05-HMS_Donegal 1916-02-23
+OWShips-WW1-05-HMS_Donegal 1916-02-24
+OWShips-WW1-05-HMS_Donegal 1916-02-25
+OWShips-WW1-05-HMS_Donegal 1916-02-26
+OWShips-WW1-05-HMS_Donegal 1916-02-27
+OWShips-WW1-05-HMS_Donegal 1916-02-28
+OWShips-WW1-05-HMS_Donegal 1916-02-29
+OWShips-WW1-05-HMS_Donegal 1916-03-01
+OWShips-WW1-05-HMS_Donegal 1916-03-02
+OWShips-WW1-05-HMS_Donegal 1916-03-03
+OWShips-WW1-05-HMS_Donegal 1916-03-04
+OWShips-WW1-05-HMS_Donegal 1916-03-05
+OWShips-WW1-05-HMS_Donegal 1916-03-06
+OWShips-WW1-05-HMS_Donegal 1916-03-07
+OWShips-WW1-05-HMS_Donegal 1916-03-08
+OWShips-WW1-05-HMS_Donegal 1916-08-19
+OWShips-WW1-05-HMS_Donegal 1916-08-20
+OWShips-WW1-05-HMS_Donegal 1916-08-21
+OWShips-WW1-05-HMS_Donegal 1916-08-22
+OWShips-WW1-05-HMS_Donegal 1916-08-23
+OWShips-WW1-05-HMS_Donegal 1916-08-24
+OWShips-WW1-05-HMS_Donegal 1916-08-25
+OWShips-WW1-05-HMS_Donegal 1916-08-26
+OWShips-WW1-05-HMS_Donegal 1916-08-27
+OWShips-WW1-05-HMS_Donegal 1916-08-28
+OWShips-WW1-05-HMS_Donegal 1916-08-29
+OWShips-WW1-05-HMS_Donegal 1916-08-30
+OWShips-WW1-05-HMS_Donegal 1916-08-31
+OWShips-WW1-05-HMS_Donegal 1916-09-01
+OWShips-WW1-05-HMS_Donegal 1916-09-02
+OWShips-WW1-05-HMS_Donegal 1917-11-17
+OWShips-WW1-05-HMS_Donegal 1917-11-18
+OWShips-WW1-05-HMS_Donegal 1917-11-19
+OWShips-WW1-05-HMS_Donegal 1917-11-20
+OWShips-WW1-05-HMS_Donegal 1917-11-21
+OWShips-WW1-05-HMS_Donegal 1917-11-22
+OWShips-WW1-05-HMS_Donegal 1917-11-23
+OWShips-WW1-05-HMS_Donegal 1918-10-19
+OWShips-WW1-05-HMS_Drake 1916-12-24
+OWShips-WW1-05-HMS_Essex 1915-05-01
+OWShips-WW1-05-HMS_Euryalus 1916-08-19
+OWShips-WW1-05-HMS_Iphigenia 1916-04-10
+OWShips-WW1-05-HMS_Isis 1918-10-18
+OWShips-WW1-05-HMS_Juno 1915-04-23
+OWShips-WW1-05-HMS_Juno 1916-04-29
+OWShips-WW1-05-HMS_Leviathan 1917-07-10
+OWShips-WW1-05-HMS_Leviathan 1917-08-03
+OWShips-WW1-05-HMS_Leviathan 1918-06-19
+OWShips-WW1-05-HMS_Minerva 1917-12-22
+OWShips-WW1-05-HMS_Minerva 1917-12-28
+OWShips-WW1-05-HMS_Minerva 1918-01-25
+OWShips-WW1-05-HMS_Roxburgh 1916-06-29
+OWShips-WW1-05-HMS_Roxburgh 1917-10-16
+OWShips-WW1-05-HMS_Roxburgh 1918-10-03
+OWShips-WW1-05-HMS_Roxburgh 1918-10-04
+OWShips-WW1-05-HMS_Roxburgh 1918-10-05
+OWShips-WW1-05-HMS_Roxburgh 1918-10-06
+OWShips-WW1-05-HMS_Roxburgh 1918-10-07
+OWShips-WW1-05-HMS_Roxburgh 1918-10-08
+OWShips-WW1-05-HMS_Roxburgh 1918-10-09
+OWShips-WW1-05-HMS_Roxburgh 1918-10-10
+OWShips-WW1-05-HMS_Roxburgh 1918-10-11
+OWShips-WW1-05-HMS_Roxburgh 1918-10-12
+OWShips-WW1-05-HMS_Roxburgh 1918-10-13
+OWShips-WW1-05-HMS_St_George 1913-05-25
+OWShips-WW1-05-HMS_St_George 1914-02-18
+OWShips-WW1-05-HMS_St_George 1915-07-02
+OWShips-WW1-06-HMS_Calcutta 1920-07-30
+OWShips-WW1-06-HMS_Caroline 1921-04-01
+OWShips-WW1-06-HMS_Caroline 1921-04-02
+OWShips-WW1-06-HMS_Colombo 1920-05-04
+OWShips-WW1-06-HMS_Colombo 1920-05-08
+OWShips-WW1-06-HMS_Coventry 1920-06-19
+OWShips-WW1-06-HMS_Dragon 1921-07-11
+OWShips-WW1-06-HMS_Hawkins 1920-08-26
+OWShips-WW1-06-HMS_Hawkins 1921-04-08
+OWShips-WW1-06-HMS_Liverpool 1915-03-03
+OWShips-WW1-06-HMS_Phaeton 1915-05-25
+OWShips-WW1-06-HMS_Weymouth 1920-09-27
+OWShips-WW1-08-HMS_Almanzora 1917-06-16
+OWShips-WW1-08-HMS_Alsatian 1915-07-09
+OWShips-WW1-08-HMS_Alsatian 1916-05-12
+OWShips-WW1-08-HMS_Alsatian 1916-06-27
+OWShips-WW1-08-HMS_Alsatian 1917-05-21
+OWShips-WW1-08-HMS_Alsatian 1918-11-06
+OWShips-WW1-08-HMS_Alsatian 1918-11-09
+OWShips-WW1-08-HMS_Ambrose 1915-04-29
+OWShips-WW1-08-HMS_Andes 1915-11-14
+OWShips-WW1-08-HMS_Andes 1915-11-17
+OWShips-WW1-08-HMS_Andes 1916-07-24
+OWShips-WW1-08-HMS_Andes 1916-08-01
+OWShips-WW1-08-HMS_Andes 1916-08-23
+OWShips-WW1-08-HMS_Andes 1916-12-13
+OWShips-WW1-08-HMS_Andes 1916-12-19
+OWShips-WW1-08-HMS_Andes 1917-07-21
+OWShips-WW1-08-HMS_Andes 1917-08-23
+OWShips-WW1-08-HMS_Andes 1918-09-14
+OWShips-WW1-08-HMS_Arlanza 1917-05-07
+OWShips-WW1-08-HMS_Arlanza 1917-12-05
+OWShips-WW1-08-HMS_Arlanza 1917-12-13
+OWShips-WW1-08-HMS_Arlanza 1918-08-16
+OWShips-WW1-08-HMS_Arlanza 1918-08-19
+OWShips-WW1-08-HMS_ArmadaleCastle 1917-01-27
+OWShips-WW1-08-HMS_Calgarian 1914-10-26
+OWShips-WW1-08-HMS_Calgarian 1914-10-27
+OWShips-WW1-08-HMS_Calgarian 1914-10-28
+OWShips-WW1-08-HMS_Calgarian 1914-10-29
+OWShips-WW1-08-HMS_Calgarian 1914-10-30
+OWShips-WW1-08-HMS_Calgarian 1914-10-31
+OWShips-WW1-08-HMS_Calgarian 1914-11-01
+OWShips-WW1-08-HMS_Calgarian 1915-08-11
+OWShips-WW1-08-HMS_Calgarian 1915-08-12
+OWShips-WW1-08-HMS_Calgarian 1915-08-13
+OWShips-WW1-08-HMS_Calgarian 1915-08-14
+OWShips-WW1-08-HMS_Calgarian 1917-02-25
+OWShips-WW1-08-HMS_Caronia 1915-04-19
+OWShips-WW1-08-HMS_Caronia 1915-05-29
+OWShips-WW1-08-HMS_Changuinola 1916-01-28
+OWShips-WW1-08-HMS_Changuinola 1916-06-08
+OWShips-WW1-08-HMS_City_of_London 1916-04-22
+OWShips-WW1-08-HMS_City_of_London 1916-09-19
+OWShips-WW1-08-HMS_Digby 1915-07-20
+OWShips-WW1-08-HMS_Ebro 1915-12-05
+OWShips-WW1-08-HMS_Ebro 1916-02-03
+OWShips-WW1-08-HMS_Ebro 1916-02-04
+OWShips-WW1-08-HMS_Ebro 1916-08-08
+OWShips-WW1-08-HMS_Edinburgh_Castle 1915-01-02
+OWShips-WW1-08-HMS_Edinburgh_Castle 1915-10-26
+OWShips-WW1-08-HMS_Edinburgh_Castle 1918-03-27
+OWShips-WW1-08-HMS_EmpressOfBritain 1915-03-02
+OWShips-WW1-08-HMS_Hildebrand 1916-01-21
+OWShips-WW1-08-HMS_Hildebrand 1916-01-22
+OWShips-WW1-08-HMS_Hildebrand 1916-01-23
+OWShips-WW1-08-HMS_Hildebrand 1916-01-24
+OWShips-WW1-08-HMS_Hildebrand 1916-07-17
+OWShips-WW1-08-HMS_Hildebrand 1916-07-18
+OWShips-WW1-08-HMS_Hildebrand 1916-07-19
+OWShips-WW1-08-HMS_Hildebrand 1916-07-20
+OWShips-WW1-08-HMS_Hildebrand 1916-07-21
+OWShips-WW1-08-HMS_Hildebrand 1916-07-22
+OWShips-WW1-08-HMS_Hildebrand 1916-07-23
+OWShips-WW1-08-HMS_Hildebrand 1916-07-24
+OWShips-WW1-08-HMS_Hildebrand 1916-07-25
+OWShips-WW1-08-HMS_Hildebrand 1917-10-12
+OWShips-WW1-08-HMS_Hildebrand 1917-12-12
+OWShips-WW1-08-HMS_Himalaya 1917-02-20
+OWShips-WW1-08-HMS_Kildonan_Castle 1916-08-28
+OWShips-WW1-08-HMS_Kildonan_Castle 1918-08-22
+OWShips-WW1-08-HMS_Kildonan_Castle 1918-11-04
+OWShips-WW1-08-HMS_Laurentic 1916-10-25
+OWShips-WW1-08-HMS_Macedonia 1915-02-01
+OWShips-WW1-08-HMS_Macedonia 1915-02-02
+OWShips-WW1-08-HMS_Macedonia 1915-02-03
+OWShips-WW1-08-HMS_Macedonia 1915-02-04
+OWShips-WW1-08-HMS_Macedonia 1917-06-16
+OWShips-WW1-08-HMS_Marmora 1916-08-30
+OWShips-WW1-08-HMS_Marmora 1916-08-31
+OWShips-WW1-08-HMS_Marmora 1916-09-02
+OWShips-WW1-08-HMS_Marmora 1917-04-10
+OWShips-WW1-08-HMS_Marmora 1918-01-04
+OWShips-WW1-08-HMS_Motagua 1915-07-05
+OWShips-WW1-08-HMS_Motagua 1916-04-03
+OWShips-WW1-08-HMS_Orbita 1916-02-15
+OWShips-WW1-08-HMS_Orbita 1916-02-16
+OWShips-WW1-08-HMS_Orbita 1916-02-17
+OWShips-WW1-08-HMS_Orbita 1916-02-18
+OWShips-WW1-08-HMS_Orbita 1916-02-19
+OWShips-WW1-08-HMS_Orbita 1916-02-20
+OWShips-WW1-08-HMS_Orbita 1916-02-21
+OWShips-WW1-08-HMS_Orbita 1916-02-22
+OWShips-WW1-08-HMS_Orbita 1916-10-23
+OWShips-WW1-08-HMS_Orbita 1916-10-24
+OWShips-WW1-08-HMS_Orbita 1918-10-17
+OWShips-WW1-08-HMS_Orbita 1918-10-18
+OWShips-WW1-08-HMS_Orbita 1918-10-19
+OWShips-WW1-08-HMS_Orbita 1918-10-20
+OWShips-WW1-08-HMS_Orbita 1918-10-21
+OWShips-WW1-08-HMS_Orcoma 1916-03-02
+OWShips-WW1-08-HMS_Orcoma 1917-07-17
+OWShips-WW1-08-HMS_Orcoma 1918-02-01
+OWShips-WW1-08-HMS_Orvieto 1916-12-03
+OWShips-WW1-08-HMS_Orvieto 1916-12-09
+OWShips-WW1-08-HMS_Orvieto 1918-01-18
+OWShips-WW1-08-HMS_Orvieto 1918-08-23
+OWShips-WW1-08-HMS_Orvieto 1918-08-26
+OWShips-WW1-08-HMS_Otranto 1915-04-07
+OWShips-WW1-08-HMS_Otranto 1915-04-12
+OWShips-WW1-08-HMS_Otway 1916-01-03
+OWShips-WW1-08-HMS_Otway 1917-04-22
+OWShips-WW1-08-HMS_Patia 1915-06-18
+OWShips-WW1-08-HMS_Teutonic 1918-07-05
+OWShips-WW1-08-HMS_Victorian 1916-01-16
+OWShips-WW1-08-HMS_Victorian 1916-01-19
+OWShips-WW1-08-HMS_Victorian 1916-07-13
+OWShips-WW1-08-HMS_Victorian 1917-02-03
+OWShips-WW1-08-HMS_Victorian 1917-02-04
+OWShips-WW1-08-HMS_Victorian 1917-02-05
+OWShips-WW1-08-HMS_Victorian 1918-04-24
+OWShips-WW1-08-HMS_Victorian 1918-04-25
+OWShips-WW1-08-HMS_Victorian 1918-04-26
+OWShips-WW1-08-HMS_Victorian 1918-04-27
+OWShips-WW1-08-HMS_Victorian 1918-04-28
+OWShips-WW1-08-HMS_Victorian 1918-04-29
+OWShips-WW1-08-HMS_Virginian 1916-04-18
+OWShips-WW1-08-HMS_Virginian 1916-04-19
+OWShips-WW1-08-HMS_Virginian 1916-04-20
+OWShips-WW1-08-HMS_Virginian 1916-04-21
+OWShips-WW1-08-HMS_Virginian 1916-12-15
+OWShips-WW1-08-HMS_Virginian 1916-12-16
+OWShips-WW1-08-HMS_Virginian 1916-12-17
+OWShips-WW1-08-HMS_Virginian 1917-06-28
+OWShips-WW1-09-HMS_Lama 1917-02-09
+OWShips-WW1-09-HMS_Perth 1917-04-02
+OWShips-WW1-09-HMS_Trent 1916-05-18
+OWShips-WW1-10-HMS_Colne 1918-01-30
+OWShips-WW1-10-HMS_Jed 1914-06-15
+OWShips-WW1-10-HMS_Torch 1922-05-09
+OWShips-WW1-10-HM_TB_35 1916-06-13
+OWShips-WW1-10-HM_TB_36 1916-02-21
+OWShips-WW1-11-HMS_Moorhen 1922-09-25
+OWShips-WW1-18-HMS_Cadmus 1914-06-04
+OWShips-WW1-18-HMS_Crocus 1921-09-25
+OWShips-WW1-18-HMS_Crocus 1922-09-09
+OWShips-WW1-18-HMS_Cyclamen 1923-04-12
+OWShips-WW1-18-HMS_Enterprise 
+OWShips-WW1-18-HMS_Espiegle 1922-01-26
+OWShips-WW1-18-HMS_Hollyhock 1923-10-30
+OWShips-WW1-18-HMS_Laburnum 1922-05-06
+OWShips-WW1-18-HMS_Laburnum 1922-05-07
+OWShips-WW1-18-HMS_Laburnum 1923-03-18
+OWShips-WW1-18-HMS_Merlin 1920-04-17
+OWShips-WW1-18-HMS_Odin 1915-04-29
+OWShips-WW1-18-HMS_Rinaldo 1918-12-12
+OWShips-WW1-19-HMS_Bramble 1918-12-06
+OWShips-WW1-19-HMS_Britomart 1919-03-31
+OWShips-WW1-19-HMS_Thistle 1919-05-11
+OWShips-WW1-75-RFA_Bacchus 1918-04-14
+OWShips-WW1-75-RIMS_Northbrook 1916-05-14
+Saratoga 1849-09-20
+Sea Breeze 1866-03-31
+Sea Breeze 1866-08-18
+Shepherdess 1848-08-26
+Trident 1848-08-31
+book 1039 10.5%
+book 1039 14.3%
+book 1039 2.4%
+book 1039 2.6%
+book 1039 23.5%
+book 1039 24.8%
+book 1039 26.0%
+book 1039 3.3%
+book 1039 33.4%
+book 1039 45.5%
+book 1039 57.7%
+book 1039 70.7%
+book 1039 77.0%
+book 1039 84.9%
+book 1039 86.7%
+book 1039 91.4%
+book 1039 95.4%
+book 1039 99.0%
+book 10430 7.0%
+book 10430 8.6%
+book 10430 80.3%
+book 10430 84.7%
+book 10461 48.7%
+book 1058 17.8%
+book 1058 69.8%
+book 1058 8.0%
+book 10633 16.5%
+book 10633 29.2%
+book 10633 32.3%
+book 10633 67.6%
+book 10633 67.8%
+book 10633 75.9%
+book 10633 82.4%
+book 10633 88.9%
+book 10636 14.0%
+book 10636 15.6%
+book 10636 17.6%
+book 10765 12.2%
+book 10765 13.7%
+book 10765 15.3%
+book 10765 15.7%
+book 10765 15.9%
+book 10765 48.5%
+book 10765 52.8%
+book 10765 53.5%
+book 10765 59.3%
+book 10765 78.8%
+book 10765 89.0%
+book 10803 17.8%
+book 10803 25.3%
+book 10803 29.1%
+book 10803 66.3%
+book 10840 32.4%
+book 10840 38.0%
+book 10840 43.7%
+book 10840 91.7%
+book 11039 10.8%
+book 11039 17.0%
+book 11039 21.6%
+book 11039 47.4%
+book 11145 77.0%
+book 11203 78.2%
+book 11399 45.9%
+book 11399 83.8%
+book 1146 40.7%
+book 11579 61.7%
+book 11772 15.8%
+book 11772 18.1%
+book 11772 21.2%
+book 11772 21.7%
+book 11772 22.5%
+book 11772 24.3%
+book 11772 25.1%
+book 11772 25.8%
+book 11772 26.0%
+book 11772 28.3%
+book 11772 29.2%
+book 11772 34.9%
+book 11772 57.2%
+book 11772 59.3%
+book 11772 98.1%
+book 11948 29.5%
+book 12046 99.2%
+book 12064 13.7%
+book 12089 2.2%
+book 12089 2.7%
+book 12089 22.7%
+book 12089 27.5%
+book 12089 7.9%
+book 12089 87.9%
+book 12089 92.1%
+book 12089 96.5%
+book 12089 97.9%
+book 12115 13.1%
+book 12115 25.8%
+book 12146 18.2%
+book 12216 19.2%
+book 12216 22.9%
+book 12216 30.8%
+book 12216 31.1%
+book 12216 87.9%
+book 12325 24.3%
+book 12325 39.3%
+book 12325 52.1%
+book 12325 65.5%
+book 1236 48.9%
+book 12410 21.4%
+book 12410 37.5%
+book 12410 52.9%
+book 12428 26.4%
+book 12428 54.2%
+book 12428 60.9%
+book 12507 37.7%
+book 12507 38.0%
+book 12507 55.0%
+book 12507 68.6%
+book 12507 82.1%
+book 12514 1.6%
+book 12514 93.8%
+book 12514 94.6%
+book 12528 68.3%
+book 12528 71.1%
+book 12528 85.5%
+book 12528 97.8%
+book 12565 1.0%
+book 12565 21.2%
+book 12565 21.7%
+book 12565 23.0%
+book 12565 23.3%
+book 12565 24.1%
+book 12565 49.8%
+book 12565 59.3%
+book 12565 73.7%
+book 12565 73.8%
+book 12565 80.3%
+book 12635 72.4%
+book 12635 77.2%
+book 12635 78.6%
+book 12667 24.6%
+book 12667 28.8%
+book 12667 29.1%
+book 12667 31.3%
+book 12667 5.3%
+book 12667 6.7%
+book 12667 64.9%
+book 12667 72.5%
+book 12667 75.4%
+book 12667 82.9%
+book 12667 90.4%
+book 12668 25.9%
+book 12668 61.8%
+book 12679 16.5%
+book 12679 31.5%
+book 12693 74.5%
+book 12928 9.4%
+book 12992 29.9%
+book 12992 36.0%
+book 12992 58.9%
+book 12992 65.7%
+book 13003 90.0%
+book 13055 70.5%
+book 13055 70.6%
+book 13121 42.5%
+book 13130 21.4%
+book 13130 34.7%
+book 13130 65.0%
+book 13130 87.6%
+book 13130 92.4%
+book 13225 72.4%
+book 13255 88.0%
+book 13255 89.2%
+book 13255 98.8%
+book 13280 82.1%
+book 13287 11.2%
+book 13287 14.0%
+book 13287 14.1%
+book 13287 14.3%
+book 13287 14.8%
+book 13287 15.6%
+book 13366 5.8%
+book 13366 78.9%
+book 13381 45.4%
+book 13512 84.4%
+book 13518 39.3%
+book 13518 95.5%
+book 13529 11.5%
+book 13529 51.1%
+book 13606 71.1%
+book 13616 26.4%
+book 1371 15.9%
+book 1371 25.3%
+book 1371 31.4%
+book 1371 56.8%
+book 1371 67.1%
+book 13749 2.6%
+book 13749 22.6%
+book 13749 24.0%
+book 13749 27.4%
+book 13749 58.1%
+book 13749 82.6%
+book 14363 28.1%
+book 14363 32.6%
+book 14363 42.5%
+book 14363 50.8%
+book 14363 8.2%
+book 14363 82.0%
+book 14363 84.7%
+book 14363 98.4%
+book 14384 16.5%
+book 14384 4.5%
+book 14384 54.0%
+book 14384 55.5%
+book 14384 62.7%
+book 14384 78.0%
+book 14384 88.2%
+book 14384 93.8%
+book 14384 93.9%
+book 14384 94.0%
+book 14384 94.6%
+book 14384 95.1%
+book 14423 53.8%
+book 14423 86.1%
+book 14424 33.9%
+book 14424 43.1%
+book 14424 45.5%
+book 14424 74.6%
+book 14424 80.4%
+book 14424 90.6%
+book 14424 94.7%
+book 14464 25.1%
+book 14464 59.1%
+book 14464 89.3%
+book 14464 89.5%
+book 14611 97.0%
+book 14685 65.1%
+book 14836 47.8%
+book 14981 32.4%
+book 14981 32.7%
+book 14984 37.1%
+book 14984 55.1%
+book 14984 77.9%
+book 15022 69.8%
+book 15022 85.2%
+book 15155 23.5%
+book 15155 24.4%
+book 15155 24.9%
+book 15155 28.6%
+book 15155 40.3%
+book 15155 54.7%
+book 15155 58.8%
+book 15155 80.8%
+book 15167 37.1%
+book 15167 37.9%
+book 15167 50.4%
+book 15167 52.0%
+book 15167 81.7%
+book 15167 86.0%
+book 15184 21.0%
+book 15184 23.2%
+book 15184 72.8%
+book 15222 39.8%
+book 15222 41.3%
+book 15222 54.0%
+book 15301 46.0%
+book 15301 46.4%
+book 15301 48.7%
+book 15301 79.2%
+book 15301 85.0%
+book 15336 16.8%
+book 15336 31.7%
+book 15336 57.5%
+book 15336 85.1%
+book 15376 13.7%
+book 15376 13.8%
+book 15376 41.9%
+book 15376 56.6%
+book 15376 62.3%
+book 15376 62.4%
+book 15399 30.9%
+book 15399 54.9%
+book 15411 53.4%
+book 15425 30.3%
+book 15425 61.4%
+book 15425 64.4%
+book 15425 71.7%
+book 15425 77.5%
+book 15425 85.0%
+book 15530 15.4%
+book 15530 18.9%
+book 15530 34.3%
+book 15662 59.1%
+book 15662 63.4%
+book 15662 68.1%
+book 15662 74.6%
+book 15662 74.7%
+book 15662 74.8%
+book 15777 64.1%
+book 15911 36.9%
+book 16027 19.9%
+book 16027 71.2%
+book 16027 71.3%
+book 16027 87.4%
+book 16086 21.8%
+book 16145 20.8%
+book 16145 24.4%
+book 16145 50.7%
+book 16203 37.2%
+book 16203 56.1%
+book 16203 61.5%
+book 16203 61.6%
+book 16203 61.8%
+book 16203 62.3%
+book 16203 67.0%
+book 16203 73.8%
+book 16243 44.2%
+book 16349 21.9%
+book 16349 32.4%
+book 16349 37.9%
+book 16349 4.8%
+book 16349 50.4%
+book 16349 51.5%
+book 16349 54.4%
+book 16349 8.0%
+book 16349 87.5%
+book 16471 11.3%
+book 16471 13.3%
+book 16471 33.2%
+book 16611 22.4%
+book 16611 28.9%
+book 16611 29.3%
+book 16912 81.4%
+book 16912 90.3%
+book 16913 11.7%
+book 16913 46.4%
+book 16914 20.9%
+book 16914 88.2%
+book 16915 25.8%
+book 16915 33.3%
+book 16915 35.4%
+book 16915 41.3%
+book 16915 44.9%
+book 16915 46.8%
+book 16915 65.3%
+book 17032 61.0%
+book 17253 15.9%
+book 17253 22.0%
+book 17253 42.0%
+book 17253 68.1%
+book 17253 83.8%
+book 17689 14.5%
+book 17689 16.0%
+book 17689 31.7%
+book 17689 50.7%
+book 17689 54.0%
+book 18038 30.7%
+book 18038 4.9%
+book 18038 42.5%
+book 18038 44.1%
+book 18038 59.9%
+book 18038 76.2%
+book 18102 11.7%
+book 18209 31.0%
+book 18216 33.9%
+book 18216 78.6%
+book 18314 61.3%
+book 18571 40.9%
+book 18571 51.8%
+book 18571 9.1%
+book 18636 14.0%
+book 18975 28.1%
+book 18975 42.5%
+book 18975 42.6%
+book 18975 47.5%
+book 18975 83.0%
+book 18975 84.0%
+book 18979 76.5%
+book 18985 87.2%
+book 19118 41.3%
+book 19118 55.0%
+book 19139 1.0%
+book 19198 15.3%
+book 19198 18.4%
+book 19198 19.7%
+book 19198 9.8%
+book 19230 21.9%
+book 19230 34.5%
+book 19230 41.1%
+book 19230 45.8%
+book 19230 62.5%
+book 19230 63.8%
+book 19230 70.0%
+book 19230 82.4%
+book 19230 89.1%
+book 19273 10.1%
+book 19273 18.4%
+book 19564 14.5%
+book 19564 23.4%
+book 19564 5.4%
+book 19564 57.3%
+book 19564 68.7%
+book 19564 79.6%
+book 19564 85.0%
+book 19765 17.1%
+book 19765 18.4%
+book 19765 22.9%
+book 19765 70.7%
+book 20382 70.2%
+book 20382 9.7%
+book 20520 29.6%
+book 2055 67.5%
+book 2055 96.7%
+book 20774 77.5%
+book 2087 1.8%
+book 2087 2.8%
+book 2087 3.7%
+book 2087 38.3%
+book 2087 56.7%
+book 2087 77.9%
+book 2087 78.7%
+book 20910 18.5%
+book 20910 24.8%
+book 20910 52.4%
+book 20910 8.5%
+book 20910 8.6%
+book 21391 34.6%
+book 21391 34.7%
+book 21391 68.6%
+book 21391 72.4%
+book 21391 73.2%
+book 21391 93.9%
+book 21402 23.0%
+book 21402 5.2%
+book 21543 18.0%
+book 21543 36.9%
+book 21543 69.7%
+book 21717 36.3%
+book 22169 13.4%
+book 22169 75.7%
+book 22588 53.5%
+book 22588 64.7%
+book 2272 58.3%
+book 22792 32.2%
+book 22792 41.1%
+book 22792 42.6%
+book 22792 47.2%
+book 22792 48.1%
+book 22792 48.5%
+book 22792 49.1%
+book 22792 49.6%
+book 22792 49.7%
+book 22792 54.7%
+book 22792 92.4%
+book 22834 55.2%
+book 22834 77.9%
+book 22834 88.1%
+book 22903 23.5%
+book 22903 23.6%
+book 22903 45.4%
+book 22903 64.8%
+book 22903 71.2%
+book 22903 77.0%
+book 22903 93.5%
+book 22903 94.2%
+book 23034 11.0%
+book 23034 17.5%
+book 23034 19.2%
+book 23034 19.4%
+book 23034 24.6%
+book 23034 24.7%
+book 23034 27.9%
+book 23034 50.2%
+book 23034 55.2%
+book 23034 56.1%
+book 23034 56.5%
+book 23034 7.6%
+book 23034 71.1%
+book 23034 91.1%
+book 23139 0.7%
+book 23139 22.4%
+book 23139 3.1%
+book 23139 32.7%
+book 23139 50.6%
+book 23139 63.8%
+book 23139 64.6%
+book 23139 92.4%
+book 23494 65.8%
+book 23494 67.1%
+book 23494 92.6%
+book 23494 92.9%
+book 23998 17.3%
+book 23998 20.7%
+book 23998 41.0%
+book 23998 52.9%
+book 24345 13.6%
+book 24345 53.6%
+book 24365 25.8%
+book 24365 38.4%
+book 24439 33.3%
+book 24580 42.1%
+book 24685 23.9%
+book 24685 81.0%
+book 24685 81.4%
+book 24685 82.2%
+book 24685 87.7%
+book 24745 51.1%
+book 24755 58.6%
+book 24755 70.9%
+book 24777 78.8%
+book 24777 86.5%
+book 24816 91.2%
+book 24882 46.4%
+book 24882 51.6%
+book 24882 62.1%
+book 24891 54.0%
+book 25088 15.3%
+book 25088 34.6%
+book 2512 1.0%
+book 2512 14.4%
+book 2512 54.8%
+book 2512 55.5%
+book 2512 55.8%
+book 2512 57.3%
+book 2512 57.8%
+book 2512 88.2%
+book 2512 89.6%
+book 2512 93.3%
+book 2512 93.6%
+book 2512 94.0%
+book 2519 10.6%
+book 2519 23.6%
+book 2519 32.5%
+book 2519 78.1%
+book 25556 42.2%
+book 25693 23.6%
+book 25693 49.9%
+book 25693 72.2%
+book 25784 16.5%
+book 25784 22.5%
+book 25815 14.1%
+book 25815 4.0%
+book 25815 55.6%
+book 25930 54.9%
+book 25930 93.1%
+book 25930 93.3%
+book 25976 40.9%
+book 25982 1.4%
+book 25982 13.9%
+book 25982 36.6%
+book 25982 37.2%
+book 25982 37.4%
+book 25982 37.9%
+book 25982 38.1%
+book 25982 38.2%
+book 25982 41.5%
+book 25982 5.2%
+book 25982 55.9%
+book 26004 53.2%
+book 26007 35.0%
+book 26007 39.8%
+book 26007 4.2%
+book 26007 40.0%
+book 26007 41.2%
+book 26007 41.3%
+book 26007 43.0%
+book 26007 51.0%
+book 26007 58.1%
+book 26049 35.4%
+book 26049 72.2%
+book 26049 74.3%
+book 26049 83.6%
+book 26382 44.0%
+book 26382 61.1%
+book 26509 90.6%
+book 2660 39.5%
+book 26690 18.6%
+book 26844 46.2%
+book 26844 49.8%
+book 26844 68.0%
+book 26844 79.0%
+book 26960 52.0%
+book 26960 75.0%
+book 27151 28.2%
+book 27193 46.3%
+book 27253 22.2%
+book 27253 79.3%
+book 27253 81.5%
+book 27253 86.1%
+book 27253 97.3%
+book 27520 20.7%
+book 27520 34.8%
+book 27520 49.4%
+book 27520 78.9%
+book 27520 79.1%
+book 27874 16.3%
+book 27874 32.6%
+book 27874 32.8%
+book 27874 43.5%
+book 27884 16.5%
+book 27884 46.5%
+book 27926 17.5%
+book 27926 26.2%
+book 27926 41.5%
+book 27926 78.1%
+book 28222 48.4%
+book 28222 48.5%
+book 28222 69.5%
+book 28340 26.3%
+book 28340 27.0%
+book 28340 53.8%
+book 28783 2.9%
+book 28783 58.5%
+book 2895 19.3%
+book 2895 19.4%
+book 2895 19.5%
+book 2895 20.0%
+book 2895 25.0%
+book 2895 35.0%
+book 2895 37.2%
+book 2895 4.5%
+book 2895 43.5%
+book 2895 5.5%
+book 2895 53.0%
+book 2895 58.1%
+book 2895 58.5%
+book 2895 6.7%
+book 2895 70.5%
+book 2895 72.8%
+book 2895 84.3%
+book 2895 84.8%
+book 2895 87.7%
+book 29189 19.8%
+book 29778 27.3%
+book 30039 60.5%
+book 3007 22.0%
+book 3007 34.4%
+book 3007 76.7%
+book 30145 19.3%
+book 30197 16.3%
+book 30197 31.3%
+book 30197 45.4%
+book 30197 81.0%
+book 30253 12.9%
+book 30253 13.9%
+book 30253 62.9%
+book 30253 76.0%
+book 30253 87.0%
+book 30253 94.4%
+book 30397 67.1%
+book 30607 62.4%
+book 30607 9.8%
+book 3176 12.5%
+book 3176 27.2%
+book 3176 31.6%
+book 3176 35.5%
+book 3176 41.7%
+book 3176 41.9%
+book 3176 42.4%
+book 3176 46.5%
+book 3176 52.0%
+book 3176 52.4%
+book 3176 74.3%
+book 3176 92.6%
+book 3176 94.2%
+book 3176 96.7%
+book 31908 30.3%
+book 31908 45.2%
+book 31908 72.9%
+book 32170 57.8%
+book 32170 71.2%
+book 32170 72.6%
+book 32170 78.0%
+book 32178 17.4%
+book 32178 63.3%
+book 32178 89.3%
+book 32178 96.1%
+book 32273 13.9%
+book 32273 22.7%
+book 32273 24.0%
+book 32273 50.9%
+book 32273 51.8%
+book 32273 59.4%
+book 32371 1.2%
+book 32371 11.7%
+book 32371 20.0%
+book 32371 32.2%
+book 3284 1.6%
+book 3284 17.0%
+book 3284 25.2%
+book 3284 25.7%
+book 3284 26.5%
+book 3284 34.6%
+book 3284 64.3%
+book 32977 1.6%
+book 32977 10.4%
+book 32977 12.2%
+book 32977 13.0%
+book 32977 22.5%
+book 32977 22.9%
+book 32977 33.4%
+book 32977 34.5%
+book 32977 59.1%
+book 32977 6.3%
+book 32977 61.1%
+book 32977 63.4%
+book 32977 66.1%
+book 32977 71.9%
+book 32977 72.0%
+book 32977 8.5%
+book 32977 82.3%
+book 32977 85.2%
+book 32977 88.6%
+book 32977 90.9%
+book 33079 3.2%
+book 33095 61.3%
+book 33455 58.5%
+book 33467 77.3%
+book 33472 44.1%
+book 33472 78.7%
+book 33472 82.4%
+book 33835 7.3%
+book 33835 73.6%
+book 34028 55.7%
+book 34028 87.7%
+book 34037 56.0%
+book 34037 74.1%
+book 34120 76.2%
+book 34120 81.4%
+book 3414 10.4%
+book 3414 5.6%
+book 3414 52.2%
+book 3414 52.4%
+book 3414 73.1%
+book 34167 29.5%
+book 34167 61.0%
+book 34827 27.8%
+book 34827 30.8%
+book 34827 55.4%
+book 34827 64.7%
+book 34827 7.1%
+book 34827 75.9%
+book 34827 9.7%
+book 34827 97.1%
+book 34909 48.4%
+book 34909 72.2%
+book 3535 3.6%
+book 35391 27.8%
+book 35391 67.7%
+book 35391 83.2%
+book 35632 67.6%
+book 35960 13.2%
+book 35960 37.1%
+book 35960 46.6%
+book 36069 13.0%
+book 36069 43.8%
+book 36069 60.9%
+book 36069 68.8%
+book 36069 69.2%
+book 36069 81.3%
+book 3607 22.9%
+book 3607 46.4%
+book 3607 6.6%
+book 3607 71.5%
+book 3607 72.5%
+book 3607 74.2%
+book 3607 74.4%
+book 3607 97.4%
+book 36177 67.7%
+book 36306 19.0%
+book 36306 21.6%
+book 36306 28.1%
+book 36306 40.0%
+book 36306 6.4%
+book 36306 91.6%
+book 36387 8.2%
+book 36475 22.5%
+book 36475 70.8%
+book 36475 71.9%
+book 36657 1.4%
+book 36657 10.9%
+book 36657 11.5%
+book 36657 22.8%
+book 36657 32.2%
+book 36657 34.6%
+book 36657 36.6%
+book 36657 39.9%
+book 36657 40.0%
+book 36657 40.1%
+book 36657 41.1%
+book 36657 42.3%
+book 36657 57.2%
+book 36657 57.5%
+book 36657 59.3%
+book 36657 65.7%
+book 36657 80.1%
+book 36657 85.1%
+book 36657 85.3%
+book 36657 86.1%
+book 36657 90.1%
+book 36657 91.8%
+book 36802 21.1%
+book 36962 16.1%
+book 36962 16.6%
+book 36962 3.9%
+book 36962 38.4%
+book 36962 5.6%
+book 36962 61.6%
+book 36962 68.9%
+book 36962 70.5%
+book 36962 73.7%
+book 36962 8.9%
+book 36962 80.6%
+book 36962 80.8%
+book 36962 80.9%
+book 36962 81.4%
+book 36962 82.8%
+book 36962 83.8%
+book 36962 94.8%
+book 3701 4.3%
+book 3701 7.5%
+book 3704 50.5%
+book 3704 59.0%
+book 3704 67.3%
+book 37116 76.7%
+book 37205 13.1%
+book 37205 38.5%
+book 37205 6.5%
+book 37205 63.0%
+book 37205 7.8%
+book 37205 73.8%
+book 37205 81.7%
+book 37205 85.7%
+book 37400 12.4%
+book 37400 82.0%
+book 37400 85.3%
+book 37400 86.2%
+book 37400 87.9%
+book 37669 45.7%
+book 37669 51.3%
+book 37691 13.1%
+book 38026 25.5%
+book 38026 27.1%
+book 38026 29.1%
+book 38026 55.8%
+book 38026 57.9%
+book 38026 61.0%
+book 38026 84.2%
+book 38253 42.9%
+book 38364 2.9%
+book 38364 35.2%
+book 38364 45.4%
+book 38364 58.8%
+book 38364 70.2%
+book 38364 72.4%
+book 38364 73.3%
+book 38456 1.6%
+book 38456 28.9%
+book 38456 39.3%
+book 38456 55.4%
+book 38456 72.5%
+book 38462 24.9%
+book 38462 52.7%
+book 38462 68.2%
+book 38462 79.0%
+book 38462 85.9%
+book 38462 86.2%
+book 38478 5.8%
+book 38478 64.3%
+book 38478 64.7%
+book 38631 30.2%
+book 38631 79.9%
+book 38632 76.4%
+book 38633 52.3%
+book 38633 56.3%
+book 38633 70.8%
+book 38633 91.9%
+book 38774 52.9%
+book 38858 10.7%
+book 38891 16.3%
+book 38891 16.7%
+book 38961 24.7%
+book 39013 10.7%
+book 39013 76.3%
+book 39013 78.9%
+book 39013 82.0%
+book 39013 84.8%
+book 39054 47.5%
+book 39054 63.2%
+book 39054 83.1%
+book 39108 10.8%
+book 39108 21.8%
+book 39108 28.6%
+book 39108 51.2%
+book 39108 57.2%
+book 39108 62.3%
+book 39322 19.3%
+book 39322 73.1%
+book 39322 78.7%
+book 39341 11.5%
+book 39341 13.7%
+book 39341 13.8%
+book 39341 2.5%
+book 39341 24.6%
+book 39341 25.0%
+book 39341 83.6%
+book 39342 27.8%
+book 39342 32.2%
+book 39342 7.7%
+book 39343 4.9%
+book 39343 49.3%
+book 39343 7.3%
+book 39343 72.1%
+book 39343 76.0%
+book 39343 81.1%
+book 39474 11.3%
+book 39474 11.5%
+book 39474 52.2%
+book 39474 9.6%
+book 39718 12.1%
+book 39718 38.8%
+book 39918 1.0%
+book 39918 1.3%
+book 39918 17.5%
+book 39918 26.3%
+book 39918 40.2%
+book 39918 5.8%
+book 39918 57.2%
+book 39918 72.3%
+book 39918 78.6%
+book 39918 86.6%
+book 39918 91.1%
+book 40143 23.6%
+book 40143 36.7%
+book 40143 43.1%
+book 40143 63.7%
+book 40143 68.6%
+book 40143 80.7%
+book 4019 24.0%
+book 40225 34.1%
+book 40225 65.9%
+book 40535 55.7%
+book 4054 68.1%
+book 4054 70.2%
+book 4054 71.5%
+book 40565 52.2%
+book 40565 53.1%
+book 40633 25.5%
+book 40634 59.6%
+book 40803 28.0%
+book 40887 25.3%
+book 40887 26.5%
+book 40887 32.0%
+book 40887 32.4%
+book 40887 85.5%
+book 4109 38.9%
+book 4110 45.2%
+book 4111 9.3%
+book 4112 19.2%
+book 4114 34.4%
+book 4114 38.7%
+book 4114 59.4%
+book 4114 63.7%
+book 4115 42.9%
+book 4116 20.2%
+book 4116 34.3%
+book 4116 41.1%
+book 4116 54.4%
+book 4116 75.3%
+book 4116 76.1%
+book 4116 79.9%
+book 4116 80.7%
+book 4116 91.4%
+book 41200 31.0%
+book 41270 34.8%
+book 41270 40.3%
+book 41270 41.1%
+book 41270 64.9%
+book 41270 69.6%
+book 41508 69.3%
+book 41508 77.1%
+book 41508 84.7%
+book 41530 46.0%
+book 41639 30.8%
+book 41639 45.2%
+book 41639 7.0%
+book 41639 7.2%
+book 41755 17.7%
+book 41755 22.6%
+book 41755 23.5%
+book 41755 55.1%
+book 41755 60.3%
+book 41755 71.0%
+book 41755 73.0%
+book 41755 89.9%
+book 42059 10.2%
+book 42059 30.1%
+book 42059 45.4%
+book 42059 54.5%
+book 42059 54.8%
+book 42059 60.8%
+book 42059 62.6%
+book 42059 66.9%
+book 42059 70.5%
+book 42059 70.6%
+book 42059 70.7%
+book 42059 70.8%
+book 42059 71.0%
+book 42059 76.8%
+book 42059 79.1%
+book 42059 80.5%
+book 42059 80.6%
+book 42059 97.3%
+book 4222 72.7%
+book 4229 26.1%
+book 4229 26.2%
+book 4229 3.1%
+book 4229 36.4%
+book 4229 5.4%
+book 4237 15.3%
+book 42394 21.8%
+book 42394 24.2%
+book 42399 43.4%
+book 42415 4.5%
+book 42415 79.8%
+book 42475 3.1%
+book 42475 81.4%
+book 42475 93.9%
+book 42475 94.0%
+book 42475 94.1%
+book 42475 94.2%
+book 4266 30.0%
+book 4277 15.8%
+book 4277 67.3%
+book 4277 92.4%
+book 42841 10.0%
+book 42841 68.8%
+book 42884 72.6%
+book 4316 24.9%
+book 4316 52.6%
+book 4316 56.5%
+book 4328 40.6%
+book 4329 77.4%
+book 4330 20.6%
+book 4330 42.0%
+book 4330 88.4%
+book 43342 12.3%
+book 43342 24.3%
+book 43342 70.4%
+book 43342 85.7%
+book 43366 39.7%
+book 43366 40.6%
+book 43366 54.8%
+book 43608 33.5%
+book 43608 40.4%
+book 43608 68.9%
+book 43745 45.5%
+book 43745 84.6%
+book 43751 57.5%
+book 43774 2.2%
+book 43774 20.1%
+book 43774 38.4%
+book 43774 38.8%
+book 43774 94.7%
+book 43775 24.3%
+book 43959 8.7%
+book 44193 13.8%
+book 44193 29.4%
+book 44193 67.2%
+book 44193 97.4%
+book 44413 48.6%
+book 45033 44.9%
+book 45033 50.9%
+book 45033 66.0%
+book 45033 71.2%
+book 45033 79.4%
+book 45033 80.2%
+book 45033 82.5%
+book 4521 35.6%
+book 4521 35.8%
+book 45376 97.5%
+book 45799 6.6%
+book 45799 65.9%
+book 45858 2.2%
+book 45858 66.4%
+book 45858 73.2%
+book 45871 10.6%
+book 45871 59.9%
+book 46032 15.4%
+book 46032 55.9%
+book 46032 66.2%
+book 46294 21.2%
+book 46294 22.7%
+book 46294 3.7%
+book 46294 42.1%
+book 46369 39.0%
+book 46372 25.3%
+book 46372 43.3%
+book 46372 48.8%
+book 46372 55.7%
+book 46372 58.0%
+book 46372 59.0%
+book 46372 61.1%
+book 46372 61.5%
+book 46372 81.4%
+book 46406 15.0%
+book 46406 7.1%
+book 46406 8.5%
+book 46406 97.3%
+book 46754 37.2%
+book 46754 6.2%
+book 46754 86.1%
+book 46754 88.9%
+book 46972 74.4%
+book 47043 72.0%
+book 47043 72.2%
+book 47043 91.8%
+book 47043 93.8%
+book 47043 95.3%
+book 47130 1.8%
+book 47130 29.5%
+book 47130 37.8%
+book 47130 38.0%
+book 47130 7.0%
+book 47130 72.0%
+book 47248 57.6%
+book 47663 10.7%
+book 47663 11.0%
+book 47663 14.3%
+book 47663 5.9%
+book 47663 86.3%
+book 47953 94.5%
+book 47953 97.6%
+book 47954 10.9%
+book 47954 11.1%
+book 47954 31.6%
+book 47954 76.6%
+book 47954 85.9%
+book 48013 44.2%
+book 48058 90.8%
+book 48481 49.8%
+book 48497 13.3%
+book 48497 28.0%
+book 48497 55.9%
+book 48497 95.4%
+book 48582 46.3%
+book 48582 52.5%
+book 48634 2.8%
+book 48634 37.0%
+book 48634 70.8%
+book 48634 77.4%
+book 48728 37.6%
+book 48728 54.9%
+book 48728 57.6%
+book 49071 22.0%
+book 49071 5.6%
+book 49071 53.8%
+book 49071 9.7%
+book 49230 13.2%
+book 49230 36.3%
+book 49230 48.0%
+book 49230 62.9%
+book 49230 63.1%
+book 49230 63.6%
+book 49230 65.7%
+book 49230 66.0%
+book 49230 66.3%
+book 49230 66.6%
+book 49230 67.1%
+book 49230 67.3%
+book 49230 67.4%
+book 49230 67.6%
+book 49230 67.9%
+book 49230 70.6%
+book 49230 70.9%
+book 49230 79.0%
+book 49230 80.0%
+book 49230 83.8%
+book 49230 88.1%
+book 49425 21.0%
+book 49425 41.0%
+book 49425 42.7%
+book 49425 59.5%
+book 49469 31.9%
+book 49469 32.2%
+book 49469 32.4%
+book 49469 32.9%
+book 49469 33.2%
+book 49469 33.4%
+book 49469 33.9%
+book 49469 36.0%
+book 49469 36.3%
+book 49469 47.8%
+book 49469 80.4%
+book 49469 81.5%
+book 4974 40.9%
+book 4974 5.2%
+book 4974 55.7%
+book 4974 86.7%
+book 4975 30.5%
+book 4975 4.1%
+book 4975 60.0%
+book 4975 62.5%
+book 4975 62.9%
+book 4975 63.6%
+book 4976 62.1%
+book 4976 77.2%
+book 49791 96.2%
+book 49811 39.5%
+book 49911 34.4%
+book 49911 62.3%
+book 49964 47.8%
+book 49964 50.0%
+book 49964 70.0%
+book 5005 1.3%
+book 5005 78.8%
+book 50111 28.2%
+book 50151 58.0%
+book 50229 62.4%
+book 50415 18.3%
+book 50415 18.4%
+book 50415 36.9%
+book 50415 54.5%
+book 50415 61.1%
+book 50550 2.3%
+book 50550 26.4%
+book 50550 28.5%
+book 50550 46.5%
+book 50550 49.5%
+book 50550 50.1%
+book 50550 50.9%
+book 50550 55.6%
+book 50550 73.4%
+book 50550 95.7%
+book 50550 96.0%
+book 50550 96.4%
+book 50550 96.9%
+book 50550 97.1%
+book 50608 14.2%
+book 50608 31.5%
+book 50608 36.0%
+book 50608 39.2%
+book 50631 50.4%
+book 50631 7.8%
+book 50883 13.8%
+book 50883 21.7%
+book 50883 27.9%
+book 50883 28.1%
+book 50883 33.8%
+book 50883 34.5%
+book 50883 55.6%
+book 50883 64.8%
+book 50883 65.8%
+book 50883 77.0%
+book 50883 99.4%
+book 50976 15.8%
+book 50976 30.5%
+book 50976 35.8%
+book 50976 8.6%
+book 50976 8.7%
+book 50987 37.2%
+book 50990 9.6%
+book 51061 91.8%
+book 51061 95.7%
+book 51291 53.9%
+book 51291 54.0%
+book 5136 25.1%
+book 5136 3.9%
+book 5136 5.2%
+book 5136 57.4%
+book 5136 57.8%
+book 5136 57.9%
+book 5136 59.0%
+book 5136 92.2%
+book 51470 45.1%
+book 51470 61.0%
+book 51789 3.7%
+book 51789 36.6%
+book 51789 43.6%
+book 51789 95.1%
+book 5199 56.1%
+book 52252 1.8%
+book 52268 20.8%
+book 52268 21.0%
+book 52268 22.0%
+book 52268 22.8%
+book 52268 25.7%
+book 52408 81.3%
+book 52435 35.1%
+book 52462 4.9%
+book 52569 26.4%
+book 52569 31.8%
+book 52631 10.8%
+book 52631 21.9%
+book 52631 29.4%
+book 52631 29.5%
+book 52631 35.4%
+book 52631 95.6%
+book 52949 16.7%
+book 52949 42.0%
+book 52949 42.4%
+book 52949 44.3%
+book 52949 79.5%
+book 52949 80.2%
+book 53007 36.1%
+book 53007 55.6%
+book 53007 55.8%
+book 53007 56.0%
+book 53007 56.2%
+book 53007 56.3%
+book 53007 57.4%
+book 53007 58.7%
+book 53007 59.4%
+book 53007 59.5%
+book 53007 59.7%
+book 53007 60.3%
+book 53007 61.1%
+book 53007 61.8%
+book 53007 62.3%
+book 53007 65.0%
+book 53007 66.1%
+book 53007 66.7%
+book 53007 68.9%
+book 53007 71.2%
+book 53007 99.0%
+book 5345 24.1%
+book 5345 53.1%
+book 5346 58.4%
+book 5346 74.3%
+book 53928 15.9%
+book 53928 16.7%
+book 53928 23.3%
+book 53928 57.3%
+book 53928 66.6%
+book 53928 66.8%
+book 53928 73.8%
+book 53928 74.1%
+book 53928 78.8%
+book 53928 84.5%
+book 54019 23.9%
+book 54019 36.7%
+book 54019 83.3%
+book 54019 89.5%
+book 54041 49.8%
+book 54041 96.4%
+book 54338 38.3%
+book 54441 33.0%
+book 54533 66.4%
+book 54533 86.6%
+book 54561 12.9%
+book 54561 51.4%
+book 54740 89.3%
+book 54951 30.8%
+book 54951 63.7%
+book 54977 34.8%
+book 55129 11.1%
+book 55129 25.3%
+book 55129 4.2%
+book 55129 63.4%
+book 55129 67.7%
+book 55129 88.4%
+book 55129 88.7%
+book 55129 97.1%
+book 55199 20.9%
+book 55336 17.2%
+book 55336 19.8%
+book 55336 29.3%
+book 55336 48.2%
+book 55336 51.0%
+book 55479 46.2%
+book 55479 9.0%
+book 56196 24.1%
+book 56196 74.3%
+book 56346 20.7%
+book 56346 3.6%
+book 56346 39.4%
+book 56596 12.7%
+book 56596 24.2%
+book 56732 10.8%
+book 56732 11.1%
+book 56732 16.8%
+book 56732 21.3%
+book 56732 27.0%
+book 56732 27.7%
+book 56732 28.0%
+book 56732 3.9%
+book 56732 35.2%
+book 56732 37.2%
+book 56732 45.4%
+book 56732 55.9%
+book 56732 60.3%
+book 56732 61.6%
+book 56732 65.7%
+book 56732 67.1%
+book 56732 84.0%
+book 56732 84.2%
+book 56732 86.3%
+book 56732 95.7%
+book 56778 21.3%
+book 56778 30.9%
+book 56778 67.4%
+book 56778 88.8%
+book 56778 92.9%
+book 56828 45.0%
+book 56828 50.8%
+book 56828 69.1%
+book 56828 86.8%
+book 5688 82.3%
+book 5689 80.1%
+book 5690 14.1%
+book 5690 33.1%
+book 5690 64.2%
+book 5690 65.5%
+book 5690 67.9%
+book 5690 88.4%
+book 5691 28.1%
+book 5691 30.4%
+book 5692 69.6%
+book 5693 66.8%
+book 5693 73.8%
+book 5693 85.2%
+book 57189 10.3%
+book 57304 16.6%
+book 57304 19.8%
+book 57304 36.4%
+book 57304 85.3%
+book 57452 16.4%
+book 57452 25.5%
+book 57452 27.6%
+book 57452 41.2%
+book 57452 66.0%
+book 57452 7.6%
+book 57502 16.5%
+book 57502 20.8%
+book 57517 32.3%
+book 57517 34.8%
+book 57517 6.8%
+book 57528 38.5%
+book 57756 5.0%
+book 57756 72.5%
+book 57771 41.5%
+book 57820 82.4%
+book 57903 19.9%
+book 57903 79.0%
+book 57903 8.7%
+book 58028 30.3%
+book 58028 71.4%
+book 58028 73.7%
+book 58028 74.1%
+book 58028 74.3%
+book 58028 79.8%
+book 58028 79.9%
+book 58028 83.3%
+book 58028 91.0%
+book 5808 28.0%
+book 5808 34.2%
+book 5808 41.6%
+book 5809 37.4%
+book 5809 37.8%
+book 5809 38.7%
+book 5809 42.3%
+book 5809 79.6%
+book 5810 62.8%
+book 5810 78.0%
+book 5811 44.4%
+book 5811 44.9%
+book 5812 24.2%
+book 5812 48.3%
+book 5812 50.4%
+book 5813 18.7%
+book 5813 31.7%
+book 5814 27.1%
+book 5814 6.8%
+book 5814 9.8%
+book 5816 4.7%
+book 5816 60.4%
+book 5816 87.0%
+book 58206 24.6%
+book 58274 14.2%
+book 58274 55.7%
+book 58274 59.8%
+book 58274 61.9%
+book 58281 11.9%
+book 58281 53.9%
+book 58281 67.6%
+book 58281 8.8%
+book 58281 85.2%
+book 58281 9.0%
+book 58364 34.6%
+book 58364 43.6%
+book 58364 62.0%
+book 58624 18.3%
+book 58624 32.7%
+book 58624 41.0%
+book 58624 41.8%
+book 58624 43.8%
+book 58624 55.9%
+book 58624 56.8%
+book 58624 60.3%
+book 58624 9.2%
+book 58624 90.6%
+book 58624 91.2%
+book 58624 91.5%
+book 58624 93.8%
+book 58814 18.8%
+book 58814 2.3%
+book 58814 25.0%
+book 58814 35.6%
+book 58814 41.4%
+book 58814 46.7%
+book 58814 62.2%
+book 58814 62.6%
+book 58814 70.3%
+book 58814 74.5%
+book 58814 78.3%
+book 58814 86.6%
+book 58814 9.5%
+book 59303 18.6%
+book 59303 28.7%
+book 59303 35.2%
+book 59303 43.7%
+book 59303 6.0%
+book 59303 65.2%
+book 59303 83.4%
+book 59303 85.9%
+book 59303 90.7%
+book 59303 93.2%
+book 59563 12.0%
+book 59563 65.1%
+book 59684 23.6%
+book 59684 33.3%
+book 59684 50.0%
+book 59684 66.7%
+book 59934 8.8%
+book 60060 1.9%
+book 60060 3.2%
+book 60060 39.3%
+book 60060 57.8%
+book 60060 84.6%
+book 60258 11.6%
+book 60258 33.5%
+book 60258 54.6%
+book 60258 75.4%
+book 60403 48.4%
+book 60403 51.8%
+book 60403 86.7%
+book 60959 36.9%
+book 60959 37.3%
+book 60959 40.5%
+book 60959 67.7%
+book 60959 86.3%
+book 60960 0.3%
+book 60960 0.8%
+book 60960 26.0%
+book 60960 45.5%
+book 60960 48.3%
+book 60960 48.9%
+book 60960 56.3%
+book 60960 56.7%
+book 60960 69.5%
+book 60960 99.2%
+book 61155 65.5%
+book 61207 28.3%
+book 61207 28.8%
+book 61207 88.4%
+book 61207 94.8%
+book 6137 23.0%
+book 6137 24.0%
+book 6137 39.1%
+book 61398 25.0%
+book 61398 31.3%
+book 61398 64.1%
+book 61398 70.2%
+book 61398 71.2%
+book 61398 73.8%
+book 61398 80.3%
+book 61398 88.1%
+book 61545 87.9%
+book 61931 34.8%
+book 61931 89.7%
+book 61931 90.2%
+book 62069 47.2%
+book 62069 55.0%
+book 62095 86.5%
+book 62355 62.0%
+book 62507 12.9%
+book 62507 15.3%
+book 62633 97.7%
+book 62659 59.0%
+book 6317 0.5%
+book 6317 14.3%
+book 6317 74.8%
+book 6322 29.3%
+book 6322 30.0%
+book 6322 31.9%
+book 6322 39.8%
+book 63273 16.3%
+book 63273 37.1%
+book 63273 46.5%
+book 63273 68.6%
+book 63273 79.7%
+book 63273 84.5%
+book 63273 91.6%
+book 63348 6.5%
+book 63405 17.8%
+book 63405 48.9%
+book 63405 61.2%
+book 6368 24.7%
+book 6368 68.5%
+book 6368 68.8%
+book 6368 72.8%
+book 63974 59.5%
+book 63974 59.7%
+book 63974 63.8%
+book 64060 16.6%
+book 64060 38.9%
+book 6411 5.2%
+book 6411 62.2%
+book 6411 74.2%
+book 64161 32.9%
+book 64161 33.9%
+book 64161 39.6%
+book 64161 54.3%
+book 64161 8.3%
+book 64161 8.4%
+book 64161 86.2%
+book 64171 25.2%
+book 64171 33.6%
+book 64171 40.4%
+book 64171 40.8%
+book 64171 8.3%
+book 64171 87.8%
+book 64171 88.3%
+book 64171 88.8%
+book 64196 71.3%
+book 64521 19.1%
+book 64521 24.6%
+book 64521 50.2%
+book 64521 54.5%
+book 64521 61.7%
+book 64521 64.3%
+book 64549 42.6%
+book 64549 51.3%
+book 64549 9.9%
+book 64896 12.2%
+book 64896 59.3%
+book 64954 17.5%
+book 64954 74.4%
+book 65106 34.7%
+book 65106 37.4%
+book 65106 42.3%
+book 65106 44.1%
+book 65106 44.2%
+book 65106 45.4%
+book 65106 47.8%
+book 65106 52.5%
+book 65106 6.7%
+book 65106 60.2%
+book 65106 82.0%
+book 65106 83.3%
+book 65193 32.3%
+book 65193 62.1%
+book 6594 1.4%
+book 6594 76.3%
+book 66063 12.1%
+book 66063 97.5%
+book 66299 30.6%
+book 66299 49.9%
+book 66922 13.0%
+book 67003 46.1%
+book 67003 72.3%
+book 6721 8.3%
+book 67446 36.0%
+book 67446 56.5%
+book 67446 56.6%
+book 67502 14.9%
+book 67536 62.0%
+book 6755 49.2%
+book 6755 53.8%
+book 6755 58.5%
+book 67584 19.0%
+book 67584 41.3%
+book 67584 58.5%
+book 67584 85.3%
+book 67766 38.2%
+book 67766 88.4%
+book 67973 16.5%
+book 68034 11.3%
+book 68034 17.5%
+book 68034 34.5%
+book 68034 34.9%
+book 68034 44.0%
+book 68034 73.1%
+book 68034 82.0%
+book 68034 87.9%
+book 68034 90.8%
+book 68034 93.8%
+book 68054 12.6%
+book 68054 13.4%
+book 68054 94.1%
+book 68103 62.8%
+book 68103 83.8%
+book 6825 65.7%
+book 6825 67.4%
+book 68454 34.5%
+book 68713 68.1%
+book 68906 34.5%
+book 68906 89.1%
+book 68958 26.4%
+book 68958 58.5%
+book 68958 64.6%
+book 68958 8.9%
+book 69090 10.9%
+book 69166 65.0%
+book 69178 54.2%
+book 69178 54.9%
+book 69184 25.7%
+book 69184 47.4%
+book 69184 78.4%
+book 69192 65.1%
+book 69192 78.4%
+book 69192 92.6%
+book 69295 1.8%
+book 69295 29.6%
+book 69295 3.4%
+book 69295 39.6%
+book 69295 53.1%
+book 69295 53.4%
+book 69295 80.7%
+book 69363 10.9%
+book 69363 20.5%
+book 69363 7.6%
+book 69363 73.2%
+book 69363 73.6%
+book 69363 73.7%
+book 69580 17.0%
+book 69580 42.7%
+book 69580 43.3%
+book 69580 44.0%
+book 69580 9.9%
+book 69580 95.7%
+book 6976 3.7%
+book 69807 13.8%
+book 69807 40.9%
+book 69807 59.1%
+book 69807 69.7%
+book 70022 1.7%
+book 70022 40.1%
+book 70022 43.6%
+book 70022 5.6%
+book 70022 52.2%
+book 70022 52.9%
+book 70022 6.9%
+book 70022 71.2%
+book 70022 76.1%
+book 70022 86.5%
+book 70022 88.1%
+book 70022 95.0%
+book 70022 95.1%
+book 7014 78.5%
+book 70180 22.8%
+book 70180 56.1%
+book 70180 70.9%
+book 70180 79.9%
+book 70180 81.0%
+book 70329 12.1%
+book 70329 28.9%
+book 70329 31.6%
+book 70329 57.6%
+book 70418 63.1%
+book 70418 64.4%
+book 70689 20.8%
+book 70689 33.9%
+book 70689 34.4%
+book 70689 40.8%
+book 70689 43.7%
+book 70689 47.7%
+book 70689 48.3%
+book 71021 32.9%
+book 71021 6.7%
+book 71021 61.5%
+book 71318 49.9%
+book 71392 11.0%
+book 71392 60.7%
+book 7163 20.5%
+book 7163 43.6%
+book 7163 6.1%
+book 7163 91.6%
+book 7181 17.2%
+book 7181 40.6%
+book 7181 5.7%
+book 7181 92.4%
+book 72045 5.0%
+book 72102 7.3%
+book 72123 20.3%
+book 72123 51.8%
+book 72123 73.3%
+book 72123 74.5%
+book 72123 9.1%
+book 72211 62.5%
+book 72211 66.0%
+book 72211 74.0%
+book 72211 74.5%
+book 72211 76.3%
+book 72211 78.6%
+book 72513 17.4%
+book 72716 28.6%
+book 72716 34.9%
+book 72716 35.7%
+book 72716 49.2%
+book 72716 49.5%
+book 72716 49.6%
+book 72716 58.3%
+book 72716 62.2%
+book 72716 83.3%
+book 72716 83.4%
+book 72716 92.4%
+book 72716 93.5%
+book 72716 93.9%
+book 72716 96.3%
+book 72960 5.7%
+book 72960 62.9%
+book 72974 0.9%
+book 72974 15.7%
+book 72974 23.0%
+book 72974 25.0%
+book 72974 31.6%
+book 72974 32.2%
+book 72974 32.3%
+book 72974 39.1%
+book 72974 39.8%
+book 72974 49.6%
+book 72974 5.8%
+book 72974 50.5%
+book 72974 54.1%
+book 72974 62.8%
+book 72974 68.5%
+book 72974 70.0%
+book 72974 77.7%
+book 72974 79.1%
+book 72974 81.6%
+book 72974 84.0%
+book 72974 89.2%
+book 72974 89.4%
+book 7304 59.8%
+book 7304 68.9%
+book 7304 75.2%
+book 73074 16.1%
+book 73074 16.5%
+book 73074 22.3%
+book 73074 69.8%
+book 73429 67.0%
+book 73464 84.7%
+book 73564 15.0%
+book 73564 67.7%
+book 73564 68.5%
+book 73564 75.3%
+book 73749 12.9%
+book 73749 15.8%
+book 73749 16.0%
+book 73749 16.7%
+book 73749 17.1%
+book 73749 26.4%
+book 73749 28.6%
+book 73749 3.1%
+book 73749 52.3%
+book 73749 58.7%
+book 73749 62.3%
+book 73749 72.7%
+book 73749 76.7%
+book 73749 77.5%
+book 73749 77.8%
+book 73749 78.0%
+book 73759 4.6%
+book 73759 87.8%
+book 73759 94.8%
+book 73759 95.1%
+book 73828 2.3%
+book 73828 49.9%
+book 73828 52.2%
+book 73828 53.5%
+book 73828 83.6%
+book 73828 96.5%
+book 73953 0.6%
+book 73953 10.5%
+book 73953 11.7%
+book 73953 13.6%
+book 73953 14.6%
+book 73953 15.0%
+book 73953 15.5%
+book 73953 15.7%
+book 73953 3.2%
+book 73953 3.8%
+book 73953 46.6%
+book 73953 5.3%
+book 73953 68.8%
+book 73953 72.0%
+book 73953 84.9%
+book 73953 92.2%
+book 73953 92.3%
+book 73953 92.4%
+book 73984 2.8%
+book 73984 40.6%
+book 73984 54.5%
+book 73984 63.7%
+book 73984 67.4%
+book 73984 73.2%
+book 74258 54.7%
+book 74466 76.2%
+book 74473 22.2%
+book 7450 24.8%
+book 7450 50.6%
+book 74535 55.7%
+book 74535 55.9%
+book 74558 46.3%
+book 74558 47.9%
+book 74558 48.0%
+book 74558 48.1%
+book 74558 56.2%
+book 74558 59.0%
+book 74558 60.5%
+book 74558 65.9%
+book 74558 68.8%
+book 74558 88.8%
+book 74558 97.2%
+book 74587 20.4%
+book 74587 53.4%
+book 74587 74.8%
+book 74622 40.8%
+book 74657 41.2%
+book 74657 62.1%
+book 74657 82.9%
+book 74661 23.1%
+book 74661 55.9%
+book 74723 10.5%
+book 74723 11.9%
+book 74723 93.6%
+book 74730 64.9%
+book 74730 70.5%
+book 74730 71.7%
+book 74730 73.3%
+book 74730 73.6%
+book 74730 73.9%
+book 74730 77.6%
+book 75021 17.9%
+book 75021 23.2%
+book 75021 36.0%
+book 75021 38.1%
+book 75021 41.4%
+book 75052 87.3%
+book 75052 95.4%
+book 75093 17.2%
+book 75093 41.7%
+book 75093 7.2%
+book 75093 72.2%
+book 75093 76.3%
+book 75093 79.4%
+book 75093 81.1%
+book 75093 87.0%
+book 75093 89.9%
+book 75093 93.5%
+book 75093 98.7%
+book 75292 31.6%
+book 75381 44.9%
+book 75381 58.8%
+book 75381 64.5%
+book 75381 71.7%
+book 75381 86.3%
+book 75616 30.8%
+book 75616 44.0%
+book 75710 35.3%
+book 75710 37.4%
+book 75710 46.6%
+book 75710 55.6%
+book 75710 64.7%
+book 75710 76.8%
+book 75710 99.6%
+book 75766 58.2%
+book 75766 66.6%
+book 75826 0.9%
+book 75826 50.4%
+book 75826 51.8%
+book 75826 63.9%
+book 75826 66.9%
+book 75826 68.3%
+book 75826 74.1%
+book 75851 1.6%
+book 75851 42.7%
+book 75851 52.0%
+book 75851 64.2%
+book 75851 7.7%
+book 75851 75.9%
+book 75851 76.1%
+book 76209 11.7%
+book 76209 3.2%
+book 76209 32.1%
+book 76209 6.9%
+book 76209 61.7%
+book 76209 7.2%
+book 76383 18.9%
+book 76744 49.2%
+book 76788 55.3%
+book 76788 7.2%
+book 76808 30.6%
+book 76809 22.2%
+book 76809 27.1%
+book 76809 27.3%
+book 76809 49.9%
+book 76809 90.9%
+book 76810 50.9%
+book 77109 53.5%
+book 77109 83.2%
+book 77109 97.3%
+book 77109 97.5%
+book 77171 29.1%
+book 77294 29.0%
+book 77294 29.1%
+book 77294 34.9%
+book 77294 35.3%
+book 77294 4.3%
+book 77294 92.5%
+book 77294 93.2%
+book 77294 93.8%
+book 77313 86.5%
+book 77313 93.3%
+book 77313 96.5%
+book 77511 37.3%
+book 77511 54.3%
+book 77511 87.8%
+book 77511 90.1%
+book 77511 96.1%
+book 77511 99.3%
+book 7777 44.6%
+book 7777 45.5%
+book 7777 52.6%
+book 7777 97.3%
+book 77795 14.7%
+book 77795 19.0%
+book 77795 2.9%
+book 77795 53.3%
+book 77795 78.9%
+book 77795 93.7%
+book 77820 16.5%
+book 77886 16.5%
+book 77886 20.9%
+book 78004 38.8%
+book 78004 87.2%
+book 78019 24.1%
+book 78019 27.5%
+book 781 13.6%
+book 781 17.8%
+book 781 19.7%
+book 781 38.5%
+book 781 42.3%
+book 781 78.3%
+book 78104 19.4%
+book 782 50.4%
+book 78425 1.1%
+book 78425 18.7%
+book 78425 19.9%
+book 78425 21.5%
+book 78425 24.1%
+book 78425 24.7%
+book 78425 34.9%
+book 78425 37.2%
+book 78425 38.4%
+book 78425 39.1%
+book 78425 47.9%
+book 78425 48.3%
+book 78425 53.9%
+book 78425 60.6%
+book 78425 65.4%
+book 78425 68.5%
+book 78425 8.7%
+book 78425 81.1%
+book 78443 27.1%
+book 78443 71.8%
+book 78537 29.8%
+book 78537 33.4%
+book 78537 40.4%
+book 78537 40.9%
+book 78537 49.9%
+book 78537 68.4%
+book 78537 68.5%
+book 78537 70.8%
+book 78537 71.7%
+book 78537 76.7%
+book 78537 88.5%
+book 78537 91.6%
+book 78537 97.1%
+book 78731 66.9%
+book 78731 99.1%
+book 78974 99.8%
+book 7900 2.9%
+book 7900 87.6%
+book 79162 0.8%
+book 79162 29.9%
+book 79162 35.2%
+book 79162 8.2%
+book 79444 19.3%
+book 79444 20.0%
+book 79444 46.8%
+book 79444 46.9%
+book 79444 67.3%
+book 79444 69.9%
+book 79444 70.8%
+book 79444 71.4%
+book 79444 80.4%
+book 79486 22.8%
+book 79486 77.9%
+book 79628 50.0%
+book 79628 58.5%
+book 79717 58.1%
+book 79896 5.3%
+book 79991 26.1%
+book 8000 33.6%
+book 8082 67.8%
+book 8106 7.1%
+book 8107 12.6%
+book 8519 15.0%
+book 8519 23.7%
+book 8519 27.3%
+book 8519 32.2%
+book 8519 32.8%
+book 8519 35.1%
+book 8519 38.7%
+book 8519 44.6%
+book 8519 85.5%
+book 8564 77.7%
+book 8564 81.9%
+book 8564 82.1%
+book 8564 82.8%
+book 8564 95.5%
+book 8638 10.1%
+book 8638 18.8%
+book 8638 27.8%
+book 8638 31.5%
+book 8638 51.8%
+book 8638 56.4%
+book 8638 65.0%
+book 8638 78.0%
+book 8638 78.4%
+book 8638 80.4%
+book 8638 88.4%
+book 8638 9.5%
+book 8638 9.6%
+book 8814 23.6%
+book 8814 26.5%
+book 8814 27.5%
+book 8814 60.9%
+book 8814 61.5%
+book 8814 66.0%
+book 8814 78.3%
+book 8911 12.4%
+book 8911 13.1%
+book 8911 41.4%
+book 8911 44.4%
+book 9148 85.5%
+book 9294 71.0%
+book 9294 72.0%
+book 9294 93.4%
+book 944 51.5%
+book 944 60.3%
+book 944 68.9%
+book 9788 55.3%
+book 9788 68.2%
+book 9788 87.2%
+book 9857 44.7%
+book 9857 81.3%
+book 9857 82.5%
+book 9943 7.9%
+book anarrativevoyag00delagoog 21.4%
+book anarrativevoyag00delagoog 22.4%
+book anarrativevoyag00delagoog 26.9%
+book anarrativevoyag00delagoog 3.4%
+book anarrativevoyag00delagoog 33.5%
+book arcticexperience00blakrich 12.1%
+book arcticexperience00blakrich 12.2%
+book arcticexperience00blakrich 20.3%
+book arcticexperience00blakrich 28.9%
+book arcticexperience00blakrich 53.9%
+book arcticexperience00blakrich 93.1%
+book arcticexploratio01kaneuoft 16.0%
+book arcticexploratio01kaneuoft 30.9%
+book arcticexploratio01kaneuoft 39.3%
+book arcticexploratio01kaneuoft 39.4%
+book arcticexploratio01kaneuoft 45.7%
+book arcticexploratio01kaneuoft 75.0%
+book arcticexploratio02kaneuoft 47.3%
+book arcticexploratio02kaneuoft 66.7%
+book arcticexploratio02kaneuoft 8.0%
+book b21516698_0001 23.1%
+book b21516698_0001 28.4%
+book b21516698_0001 31.9%
+book b21516698_0001 44.4%
+book b21516698_0001 55.2%
+book b21516698_0001 60.1%
+book b21516698_0001 62.6%
+book b21516698_0001 62.7%
+book b21516698_0001 62.8%
+book b21516698_0001 63.4%
+book b21516698_0001 63.5%
+book b21516698_0001 75.2%
+book b21516698_0002 32.8%
+book b21516698_0002 33.6%
+book b21516698_0002 50.3%
+book b21516698_0002 66.0%
+book b21516698_0002 66.2%
+book b21516698_0002 9.1%
+book b21516698_0002 90.7%
+book b21516698_0003 29.3%
+book b21516698_0003 3.9%
+book b21516698_0003 30.7%
+book b21516698_0003 31.4%
+book b21516698_0003 35.4%
+book b21516698_0003 44.1%
+book b21516698_0003 44.4%
+book b21516698_0003 46.5%
+book b21516698_0003 6.2%
+book b21516698_0003 6.4%
+book b21516698_0003 74.2%
+book b21516698_0003 75.6%
+book b30454700_0001 11.4%
+book b30454700_0001 13.2%
+book b30454700_0001 13.7%
+book b30454700_0001 14.5%
+book b30454700_0001 16.3%
+book b30454700_0001 17.7%
+book b30454700_0001 18.6%
+book b30454700_0001 18.9%
+book b30454700_0001 20.1%
+book b30454700_0001 20.5%
+book b30454700_0001 21.9%
+book b30454700_0001 24.3%
+book b30454700_0001 24.5%
+book b30454700_0001 25.6%
+book b30454700_0001 28.1%
+book b30454700_0001 29.3%
+book b30454700_0001 29.4%
+book b30454700_0001 33.6%
+book b30454700_0001 35.4%
+book b30454700_0001 37.5%
+book b30454700_0001 38.1%
+book b30454700_0001 39.1%
+book b30454700_0001 42.0%
+book b30454700_0001 43.8%
+book b30454700_0001 45.6%
+book b30454700_0001 47.6%
+book b30454700_0001 47.7%
+book b30454700_0001 49.6%
+book b30454700_0001 49.7%
+book b30454700_0001 51.7%
+book b30454700_0001 53.8%
+book b30454700_0001 53.9%
+book b30454700_0001 56.1%
+book b30454700_0001 60.1%
+book b30454700_0001 60.2%
+book b30454700_0001 62.8%
+book b30454700_0001 64.8%
+book b30454700_0001 65.4%
+book b30454700_0001 68.8%
+book b30454700_0001 69.3%
+book b30454700_0001 70.7%
+book b30454700_0001 72.8%
+book b30454700_0001 74.7%
+book b30454700_0001 77.1%
+book b30454700_0001 81.6%
+book b30454700_0001 81.8%
+book b30454700_0001 84.0%
+book b30454700_0001 84.1%
+book b30454700_0001 86.5%
+book b30454700_0001 86.6%
+book b30454700_0001 86.7%
+book b30454700_0001 9.4%
+book b30454700_0001 9.6%
+book b30454700_0001 92.3%
+book b30454700_0001 92.4%
+book b30454700_0001 92.5%
+book b30454700_0001 95.5%
+book b30454700_0001 98.5%
+book b30454700_0001 98.7%
+book b30454700_0002 11.2%
+book b30454700_0002 12.8%
+book b30454700_0002 14.2%
+book b30454700_0002 15.5%
+book b30454700_0002 17.8%
+book b30454700_0002 20.4%
+book b30454700_0002 22.7%
+book b30454700_0002 24.8%
+book b30454700_0002 25.8%
+book b30454700_0002 27.9%
+book b30454700_0002 29.7%
+book b30454700_0002 31.1%
+book b30454700_0002 32.7%
+book b30454700_0002 34.3%
+book b30454700_0002 35.8%
+book b30454700_0002 36.4%
+book b30454700_0002 37.1%
+book b30454700_0002 39.7%
+book b30454700_0002 42.9%
+book b30454700_0002 43.7%
+book b30454700_0002 44.6%
+book b30454700_0002 45.7%
+book b30454700_0002 46.6%
+book b30454700_0002 49.6%
+book b30454700_0002 49.9%
+book b30454700_0002 53.0%
+book b30454700_0002 55.8%
+book b30454700_0002 58.4%
+book b30454700_0002 6.3%
+book b30454700_0002 61.2%
+book b30454700_0002 63.8%
+book b30454700_0002 66.3%
+book b30454700_0002 69.7%
+book b30454700_0002 73.0%
+book b30454700_0002 75.8%
+book b30454700_0002 8.2%
+book b30454700_0002 80.2%
+book b30454700_0002 80.3%
+book b30454700_0002 85.0%
+book b30454700_0002 88.7%
+book b30454700_0002 88.8%
+book b30454700_0002 9.9%
+book b30454700_0002 92.1%
+book b30454700_0002 95.2%
+book b30454700_0002 95.4%
+book b30454700_0002 98.4%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 19.0%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 19.5%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 2.8%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 47.5%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 65.4%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 66.4%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 66.8%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 70.4%
+book bim_eighteenth-century_observations-on-the-dise_gillespie-leonard_1800 90.1%
+book cihm_33016 34.2%
+book cihm_33016 55.0%
+book cihm_36858 11.7%
+book cihm_50179 81.8%
+book cihm_50179 82.2%
+book cihm_50179 96.2%
+book convictshipande00browgoog 17.7%
+book convictshipande00browgoog 23.9%
+book convictshipande00browgoog 28.2%
+book convictshipande00browgoog 58.6%
+book germanarcticexpe00kold 0.4%
+book germanarcticexpe00kold 0.5%
+book inthelenadelta002487mbp 29.6%
+book inthelenadelta002487mbp 35.0%
+book inthelenadelta002487mbp 46.8%
+book inthelenadelta002487mbp 47.1%
+book inthelenadelta002487mbp 51.5%
+book inthelenadelta002487mbp 51.7%
+book inthelenadelta002487mbp 55.1%
+book inthelenadelta002487mbp 55.9%
+book inthelenadelta002487mbp 88.5%
+book lastofarcticvoya01belc 42.5%
+book lastofarcticvoya01belc 77.4%
+book lastvoyageofkarl00bartuoft 40.3%
+book narrativeofsecon02ross 46.3%
+book narrativeofsecon02ross 46.5%
+book narrativeofsecon12ross 46.7%
+book narrativeofsecon12ross 47.0%
+book narrativeofsecon12ross 50.5%
+book narrativeofvoyag01nareuoft 29.9%
+book narrativeofvoyag01nareuoft 48.6%
+book narrnorthpolar00davirich 22.6%
+book narrnorthpolar00davirich 23.6%
+book narrnorthpolar00davirich 23.8%
+book narrnorthpolar00davirich 29.4%
+book narrnorthpolar00davirich 73.3%
+book narrnorthpolar00davirich 80.6%
+book nimrodofseaorame00davirich 15.7%
+book nimrodofseaorame00davirich 54.8%
+book nimrodofseaorame00davirich 58.1%
+book nimrodofseaorame00davirich 67.1%
+book nimrodofseaorame00davirich 67.2%
+book nimrodofseaorame00davirich 7.4%
+book nimrodofseaorame00davirich 81.0%
+book nootkasoundcontr00mann 29.4%
+book observationsondi1789blan 34.9%
+book observationsondi1789blan 61.8%
+book observationsondi1789blan 62.0%
+book observationsondi1789blan 65.0%
+book observationsondi1789blan 66.2%
+book observationsondi1789blan 66.4%
+book observationsondi1789blan 67.1%
+book observationsondi1789blan 68.0%
+book observationsondi1789blan 68.9%
+book observationsondi1789blan 69.3%
+book observationsondi1789blan 70.2%
+book observationsondi1789blan 72.5%
+book observationsondi1789blan 73.4%
+book observationsondi1789blan 76.0%
+book observationsonsc00trot 15.4%
+book observationsonsc00trot 20.1%
+book ourlostexplorers00blis 35.0%
+book ourlostexplorers00blis 53.7%
+book outlinesnavalhy01macdgoog 86.3%
+book proceedingsofnav00mackrich 19.0%
+book proceedingsofnav00mackrich 25.7%
+book proceedingsofnav00mackrich 28.5%
+book proceedingsofnav00mackrich 30.7%
+book proceedingsofnav00mackrich 31.1%
+book proceedingsofnav00mackrich 31.6%
+book proceedingsofnav00mackrich 31.8%
+book proceedingsofnav00mackrich 43.7%
+book proceedingsofnav00mackrich 46.6%
+book proceedingsofnav00mackrich 50.9%
+book proceedingsofnav00mackrich 52.9%
+book proceedingsofnav00mackrich 56.9%
+book proceedingsofnav00mackrich 64.0%
+book proceedingsofnav00mackrich 65.7%
+book proceedingsofnav00mackrich 8.9%
+book proceedingsofnav00mackrich 92.2%
+book proceedingsofnav00mackrich 99.4%
+book threeyearsofarct02gree 32.0%
+book threeyearsofarct02gree 40.0%
+book threeyearsofarct02gree 57.7%
+book threeyearsofarct02gree 61.3%
+book threeyearsofarct02gree 63.8%
+book threeyearsofarct02gree 66.8%
+book threeyearsofarct02gree 68.7%
+book threeyearsofarct02gree 97.9%
+book throughfirstan00cook 63.0%
+book throughfirstan00cook 66.5%
+book throughfirstan00cook 74.5%
+book throughfirstan00cook 75.0%
+book throughfirstan00cook 76.8%
+book throughfirstan00cook 79.1%
+book voyageofjeannett01delo 1.3%
+book voyageofjeannett01delo 12.7%
+book voyageofjeannett01delo 3.1%
+book voyageofjeannett01delo 83.7%
+book voyageofjeannett01delo 84.3%
+book voyageofjeannett01delo 84.5%
+book voyageofjeannett02delo 34.8%
+book voyageofjeannett02delo 70.4%
+book voyageofjeannett02delo 84.0%
+book voyageofjeannett02delo 95.2%
+book voyageofjeannett02delo 97.8%
+book whalehiscaptorso00cheerich 25.7%
+book whalehiscaptorso00cheerich 62.3%
+book whalehiscaptorso00cheerich 88.4%
+book whalehiscaptorso00cheerich 93.3%
+book whalehiscaptorso00cheerich 98.6%
+book whalingcruise00browrich 14.9%
+book whalingcruise00browrich 15.3%
+book whalingcruise00browrich 15.4%
+book whalingcruise00browrich 23.2%
+book whalingcruise00browrich 23.9%
+book whalingcruise00browrich 24.9%
+book whalingcruise00browrich 28.7%
+book whalingcruise00browrich 31.0%
+book whalingcruise00browrich 32.2%
+book whalingcruise00browrich 42.4%
+book whalingcruise00browrich 43.0%
+book whalingcruise00browrich 43.1%
+book whalingcruise00browrich 46.7%
+book whalingcruise00browrich 48.2%
+book whalingcruise00browrich 48.3%
+book whalingcruise00browrich 67.4%
+book whalingcruise00browrich 7.6%

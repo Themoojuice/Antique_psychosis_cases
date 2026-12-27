@@ -1204,7 +1204,7 @@ ADM 101/81/5C#8	X							rule
 ADM 101/81/6A/1#1	0	epilepsy or seizures				-		rule
 ADM 101/81/6A/1#15	0	epilepsy or seizures				-		rule
 ADM 101/81/6A/1#18	0	epilepsy or seizures				-		rule
-ADM 101/82/2/3#12	1	delirium		went over the side in delirium	fever on the River Niger	died	On the 1841 Niger expedition he went over the side at night in delirium. Two of the African crew jumped in and saved him; he died a month later.	read
+ADM 101/82/2/3#12	1	delirium		left the ship in delirium	fever on the River Niger	died	On the 1841 Niger expedition he left the ship at night in delirium. Two of the African crew went in after him and saved him; he died a month later.	read
 ADM 101/82/2/4#0	1	alcohol		persecutory beliefs;suspicious;violence	drink, soon after fever	died	Just over two months of river fever on the Niger Expedition, he came back from shore drunk, sure that the sappers were plotting against him, and attacked one. Died of a head injury from the fight.	read
 ADM 101/82/2/6#5	X							read
 ADM 101/82/2/8#6	X							read
@@ -1826,12 +1826,12 @@ ADM 101/195/1#18	X							read
 ADM 101/196/2#7	1	alcohol		incoherent;convulsions	drink	died		read
 ADM 101/197/1#1	X							read
 ADM 101/197/1#6	3	epilepsy with psychosis	RF	seizures;delusions	old head injury	invalided	After five hours of convulsions he believed he was riding a steeplechase, then that he was drowning. Thrown from a horse six years before; a brother also had fits.	read
-ADM 101/197/1#7	3	psychosis or mania				died	A distressed British subject in acute mania, who died in a Singapore gaol cell.	read
+ADM 101/197/1#7	2	psychosis or mania				died	A distressed British subject in acute mania, who died in a Singapore gaol cell.	read
 ADM 101/197/2#20	0	heat				-		rule
 ADM 101/198/5#3	0	heat				-		rule
 ADM 101/198/5#14	0	heat				-		rule
 ADM 101/199#11	0	epilepsy or seizures				-		rule
-ADM 101/204/1#2	1	alcohol	P	went overboard in delirium	drink	landed to hospital		read
+ADM 101/204/1#2	1	alcohol	P	left the ship in delirium	drink	landed to hospital		read
 ADM 101/204/1#9	0	epilepsy or seizures				-		rule
 ADM 101/204/1#24	1	alcohol		hallucinations;excitement	drink	sent to hospital	The chief engineer, in delirium tremens with hallucinations and "high nervous excitement".	read
 ADM 101/204/3#27	1	alcohol				sent to hospital		read

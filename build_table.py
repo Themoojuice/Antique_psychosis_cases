@@ -7,7 +7,7 @@ Build data/cases.csv: one row per person per ship, merged from every source.
 Reads   data/catalogue_entries.csv   National Archives text of every entry kept (Open Government Licence v3.0)
         data/voyages.csv             every surgeon's journal, with sailing date and convict numbers where known
         coding/*                     reading notes: how each entry was scored, and a summary in our own words
-Writes  data/cases.csv, data/clusters.csv, coding/read_already.txt
+Writes  data/cases.csv, data/clusters.csv, data/followup.csv, the case counts in data/voyages.csv, coding/read_already.txt
 """
 import csv, importlib.util, re, sys
 from collections import Counter, defaultdict
@@ -120,6 +120,7 @@ def main():
                    treatment=r.get('treatment', ''), outcome=r.get('outcome', ''), followup=r.get('followup', ''), detail=r.get('detail', 'C'), summary=r.get('summary', ''), lat=r.get('lat', ''), lon=r.get('lon', ''),
                    people=r.get('n', 1), sources=source, url=url, place=r.get('place', ''))
         if len(got['onset']) == 10: got['year'] = got['onset'][:4]
+        if got['age'] is None: got['age'] = ''
         if not re.match(r'^[\d.]*$', str(got['age'])): got['features'] = ';'.join(x for x in (got['features'], str(got['age'])) if x); got['age'] = ''
         for k in ('restraint', 'self_harm'):
             if r.get(k): got[k] = 1
@@ -215,6 +216,12 @@ def main():
     for i, c in enumerate(cases, 1): c['case_id'] = f'AP{i:04d}'
     with (DATA / 'cases.csv').open('w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, COLS, extrasaction='ignore'); w.writeheader(); w.writerows(cases)
+    # ------------------------------------------------------------------ cases per voyage, so that every voyage has a numerator and a denominator
+    per = Counter(c['voyage'] for c in cases if c['voyage']); mad = Counter(c['voyage'] for c in cases if c['voyage'] and int(c['psychosis']) >= 2)
+    for v in voyages.values(): v['cases'] = per[v['ref']]; v['psychosis_2_or_3'] = mad[v['ref']]
+    cols = [k for k in next(iter(voyages.values())) if k != 'url'] + ['url']
+    with (DATA / 'voyages.csv').open('w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, cols); w.writeheader(); w.writerows(voyages.values())
     with (DATA / 'followup.csv').open('w', newline='', encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(['case_id', 'name', 'ship', 'year', 'diagnosis', 'psychosis', 'status', 'followup', 'source', 'url'])
         for l in sorted((l for l in fu if l['case']), key=lambda l: l['year']): c = l['case']; w.writerow([c['case_id'], c['name'], c['ship'], c['year'], c['diagnosis'], c['psychosis'], l['status'], l['followup'], l['source'], l['url']])
