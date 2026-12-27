@@ -2,7 +2,7 @@
 
 People who went mad at sea between 1503 and 1922, read out of naval surgeons' journals, ships' logs, letters to the Admiralty, discharge papers and old voyage books.
 
-**1,920 people. 573 of them probably or clearly psychotic.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
+**1,919 people. 573 of them probably or clearly psychotic.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Themoojuice/Antique_psychosis_cases/blob/main/ships_log_scraper.ipynb)
 
@@ -29,7 +29,7 @@ First looks, not results.
 - **The Navy counted its own.** From 1830 to 1836 it recorded 87 cases of madness in 157,807 man-years: 55 per 100,000 men a year (95% CI 44 to 68). The modern pooled figure for all psychotic disorders is 27 ([Jongsma and others, 2019](https://doi.org/10.1016/S2468-2667(19)30056-8)), and higher in young men, which is who was aboard.
 - **West Africa stands out.** 142 per 100,000 on the Cape and West Africa station, against 49 everywhere else: 15 cases where about 6 were expected (p about 0.001, before allowing for the seven stations compared). Fever is the first suspect.
 - **It isn't the first week.** Of 39 psychoses that can be placed on a convict voyage, 6 began in the first month and 25 in the second or third.
-- **The moon did nothing.** 1,058 illnesses have a start date. 241 fell within three and a half days of a full moon; chance alone gives 251.
+- **The moon did nothing.** 1,059 illnesses have a start date. 241 fell within three and a half days of a full moon; chance alone gives 251.
 - **Solitary, then company.** Convicts who came straight from separate confinement went into fits as they boarded, up to nine at a time on the *Hashemy*. Boys on the same ship who had worked together in prison had none.
 - **The catalogue misses about a quarter.** Where a journal could be read in full, the National Archives' summary had 20 of the 26 people with probable or clear psychosis.
 

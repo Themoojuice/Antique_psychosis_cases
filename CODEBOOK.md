@@ -12,7 +12,7 @@ Who gets in: anyone recorded aboard a ship, landed from one, or on an expedition
 | `year` | Year the person fell ill, or the year of the document if that is all there is. |
 | `onset`, `onset_basis` | First date on record, and what kind of date it is: a sick list, a log, a letter. A letter's date is later than the illness it describes. |
 | `day_of_voyage` | Days between the ship's departure and `onset`. Only for transports from England that match the convict registers. |
-| `days_ill` | Days between going on and coming off the sick list. |
+| `days_ill` | Days between going on and coming off the sick list. Blank if there was more than one spell. |
 | `voyage` | The surgeon's journal, as listed in `data/voyages.csv`. |
 | `service` | What kind of ship. `navy, ship not named` and `marine service record` come from letters and discharge papers. `shore` is a port, hospital or island. |
 | `diagnosis` | The surgeon's or writer's own words, shortened. |
@@ -45,6 +45,10 @@ Delirium follows its own rule: 2 if visions or persecutory beliefs are described
 `psychosis or mania`, `melancholia`, `puerperal`, `nostalgia`, `alcohol` (delirium tremens and drink-related madness), `delirium` (fever, head injury), `epilepsy or seizures`, `epilepsy with psychosis`, `hysteria or functional`, `feigned or doubted`, `intellectual disability or dementia`, `nervous debility`, `heat`, `other neurological`, `infant convulsions`, `unclear`.
 
 These sort nineteenth-century labels. They are not modern diagnoses. In 1830 "mania" meant any excited insanity, "melancholia" could include delusions, and "hysteria" covered anything from panic to epilepsy.
+
+## Corrections
+
+Three dates in the catalogue are a year out, judging by the voyage, and are put right here: Margaret Hogan (*Elizabeth*, January 1828), William Roebuck (*Katherine Stewart Forbes*, December 1829) and William Brown (*Termagant*, December 1855). Sarah Evans (*Asia*, 1847) is printed as 89 years old, so her age is left blank.
 
 ## The voyage table
 

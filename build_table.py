@@ -106,7 +106,7 @@ def main():
                         year=y.group() if y else '', onset=e['on_list'], onset_basis='put on sick list' if e['on_list'] else 'dates of the journal', ill_until=e['off_list'], place=place.group(1).strip(' []') if place else '',
                         diagnosis=e['diagnosis'], group=c['group'], psychosis=int(c['psychosis'] or 0), features=c['features'], cause=c['cause'], summary=c['summary'],
                         outcome=c['outcome'] if c['outcome'] not in ('', '-') else outcome_of(e['text'], e['off_text']), detail='B' if len(e['text']) > 330 else 'C', sources=f"{e['ref']} f.{e['folio']}", url=e['url'],
-                        coded_by=c['coded_by'], people=19 if 'nineteen' in c['summary'].lower() else 1, **flags(c['flags'])))
+                        coded_by=c['coded_by'], people='several' if 'C' in c['flags'] else 1, **flags(c['flags'].replace('C', ''))))
     for e in tsv(CODING / 'catalogue_extra.tsv'):
         j = journal_of(e['entry']); v = voyages.get(j, {}); y = v.get('year', '')
         rows.append(row(key=e['entry'], name=e['name'], sex=e['sex'], age=e['age'], role=role_of(e['role']) or e['role'], ship=v.get('ship', ''), service=v.get('service', ''), journal=j, year=y, onset_basis='dates of the journal', diagnosis=e['diagnosis'],
@@ -196,7 +196,8 @@ def main():
             c['voyage'] = v['ref']; s, o = day(v['departed']), day(c['onset'])
             if s and o and 0 <= (o - s).days <= 330: c['day_of_voyage'] = (o - s).days
         a, b = day(c['onset']), day(c['ill_until'])
-        if a and b and 0 <= (b - a).days <= 400: c['days_ill'] = (b - a).days
+        if c.get('spells'): c['days_ill'] = ''
+        elif a and b and 0 <= (b - a).days <= 400: c['days_ill'] = (b - a).days
         elif b and a and (b - a).days < 0: c['ill_until'] = ''
     for c in cases:
         if not c['ship'] and c['service'] == 'naval ship': c['service'] = 'navy, ship not named'
@@ -212,6 +213,11 @@ def main():
         else: print('no case found for follow-up:', l['name'], l['ship'])
     for c in cases:
         if c['group'] in ('', '-'): c['group'] = 'unclear'
+    for c in cases: c['outcome'] = SAME_OUTCOME.get(c['outcome'], c['outcome'])
+    for c in cases:                                               # people nobody named go in square brackets
+        n = c['name']
+        if n and not n.startswith('[') and (re.match(r"(?:[a-z]|\d|The Revd$)", n) and not re.match(r'(?:de|van|von|private) ', n)): c['name'] = f'[{n}]'
+        elif n.startswith('private '): c['name'] = 'P' + n[1:]
     cases.sort(key=lambda c: (c['year'][:4] or '9999', c['onset'] or '9', c['ship'], c['name']))
     for i, c in enumerate(cases, 1): c['case_id'] = f'AP{i:04d}'
     with (DATA / 'cases.csv').open('w', newline='', encoding='utf-8') as f:
@@ -248,6 +254,9 @@ def letter_day(s):
     try: return date(int(y), k.index(mo[:3].lower()) + 1, int(d)).isoformat()
     except ValueError: return ''
 
+SAME_OUTCOME = {'sent to hospital': 'landed to hospital', 'landed to asylum': 'asylum', 'sent to Bedlam': 'asylum', 'Bethlem': 'asylum', 'died in asylum care': 'died', 'went home': 'sent home', 'sent to his mother': 'sent home',
+                'sent home under arrest': 'sent home', 'put ashore': 'sent ashore', 'set ashore': 'sent ashore', 'landed': 'sent ashore', 'moved ashore': 'sent ashore', 'landed at Tahiti': 'sent ashore', 'left at Bermuda': 'sent ashore',
+                'almost recovered': 'improved', 'returned to duty': 'recovered', 'returned to ship': 'recovered', 'relieved of command': 'replaced', 'asked to be replaced': 'replaced', 'marked as a deserter': 'deserted'}
 ORDER = {'died': 0, 'asylum': 1, 'invalided': 2, 'landed to hospital': 3, 'sent home': 4}
 def merge(g):
     if len(g) == 1: return g[0]
@@ -272,6 +281,10 @@ def merge(g):
     on = sorted(r['onset'] for r in g if len(r['onset']) == 10); off = sorted(r['ill_until'] for r in g if len(r['ill_until']) == 10)
     if on: c['onset'] = on[0]; c['onset_basis'] = next(r['onset_basis'] for r in g if r['onset'] == on[0])
     if off: c['ill_until'] = off[-1]
+    end = None                                                    # separate spells: a fresh start more than two weeks after the last date on record
+    for r in sorted((r for r in g if len(r['onset']) == 10), key=lambda r: r['onset']):
+        if end and (day(r['onset']) - end).days > 14: c['spells'] = 2
+        end = max(x for x in (end, day(r['onset']), day(r['ill_until'])) if x)
     outs = [r['outcome'] for r in g if r['outcome']]
     if outs: c['outcome'] = c['outcome'] if c['coded_by'] == 'read' and c['outcome'] and not ('died' in outs) else min(outs, key=lambda o: ORDER.get(o, 9))
     c['detail'] = min(r['detail'] or 'C' for r in g); c['coded_by'] = 'read' if any(r['coded_by'] == 'read' for r in g) else 'rule'
