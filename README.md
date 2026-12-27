@@ -17,7 +17,7 @@ People who went mad at sea between 1503 and 1922, read out of naval surgeons' jo
 | [`data/navy_1830s.csv`](data/navy_1830s.csv) | Every case of "mental disease" the Navy counted in 1830 to 1836, by station. Ship by ship in `navy_1830s_by_ship.csv`. |
 | [`data/clusters.csv`](data/clusters.csv) | Fifteen outbreaks. |
 | [`data/followup.csv`](data/followup.csv) | What became of the people we could trace. |
-| [`data/catalogue_entries.csv`](data/catalogue_entries.csv) | The original text of 1,389 sick-list entries. |
+| [`data/catalogue_entries.csv`](data/catalogue_entries.csv) | The original text of 1,388 sick-list entries. |
 | [`data/sources.csv`](data/sources.csv) | Every source, what was searched, and where to dig next. |
 | [`CODEBOOK.md`](CODEBOOK.md) | What the columns and scores mean, and the known biases. |
 | `coding/` | Every decision, one line per entry, including what was read and left out. |
