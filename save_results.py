@@ -54,15 +54,33 @@ def join_list(mine, theirs):
                 if v and not o.get(c): o[c] = v                    # a volume read in this session is marked off in the project's list
     with theirs.open('w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, list(b[0]), extrasaction='ignore', restval='', lineterminator='\n'); w.writeheader(); w.writerows(b)
 
+def hold_back(folder):
+    """If step 5 was skipped or stopped half-way, some flagged passages never became rows. Their volumes stay on the list, so that the next session reads them again."""
+    from read_handwriting import gather
+    keys = [r['key'] for r in gather(quiet=True)]; logs = {k.split(' ')[1] for k in keys if k.startswith('log ')}; volumes = {k.split(' ')[1] for k in keys if k.startswith('ftp ')}; refs = {k.split('#')[0] for k in keys if k.startswith('ADM ')}
+    for name, bad in ((LISTS[0], logs), (LISTS[1], refs)):
+        p = folder / name
+        if not bad or not p.exists(): continue
+        with p.open(encoding='utf-8', newline='') as f: rows = list(csv.DictReader(f))
+        cols = list(rows[0]); rows = [r for r in rows if r.get('ref') not in bad] if name == LISTS[1] else [dict(r, read_on='', flagged='') if r['id'] in bad else r for r in rows]
+        with p.open('w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, cols, lineterminator='\n'); w.writeheader(); w.writerows(rows)
+    p = folder / LISTS[2]
+    if volumes and p.exists(): p.write_text('\n'.join(x for x in lines(p) if x and x not in volumes) + '\n', encoding='utf-8')
+    if keys: print(f'{len(keys)} flagged passages have not been turned into rows yet, so what they come from stays on the list and will be read again. To keep them, run step 5 and then this one.', flush=True)
+
 def main():
     key = os.environ.get('GITHUB_TOKEN', '').strip(); mine = [p for p in ROWS + LISTS if (HERE / p).exists()]
     if not key:
-        with zipfile.ZipFile(HERE / 'new_rows.zip', 'w', zipfile.ZIP_DEFLATED) as z:
-            for p in mine + BUILT: z.write(HERE / p, p) if (HERE / p).exists() else None
+        with tempfile.TemporaryDirectory() as t, zipfile.ZipFile(HERE / 'new_rows.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+            for p in mine: (Path(t) / p).parent.mkdir(parents=True, exist_ok=True); shutil.copy(HERE / p, Path(t) / p)
+            hold_back(Path(t))
+            for p in mine: z.write(Path(t) / p, p)
+            for p in BUILT: z.write(HERE / p, p) if (HERE / p).exists() else None
         print('Not saved to GitHub: there is no key called GITHUB_TOKEN yet (the notes above this step say how to make one).\nThe same files are in new_rows.zip. Download it from the folder icon on the left before you close this page, or the new rows are lost.'); return
     url = f'https://x-access-token:{key}@github.com/{REPO}.git'
     with tempfile.TemporaryDirectory() as t:
         for p in mine: (Path(t) / p).parent.mkdir(parents=True, exist_ok=True); shutil.copy(HERE / p, Path(t) / p)
+        hold_back(Path(t))
         git('fetch', '-q', '--depth', '1', url, 'main'); git('reset', '-q', '--hard', 'FETCH_HEAD')
         for p in mine:
             if p in ROWS: join_rows(Path(t) / p, HERE / p)
