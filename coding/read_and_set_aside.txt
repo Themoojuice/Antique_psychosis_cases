@@ -5786,6 +5786,9 @@ log KWM-762 n3
 log NBW-1344 n17
 log NBW-1344 n19
 log NBW-1344 n20
+log ODHS-1145 n23
+log ODHS-1145 n32
+log ODHS-1145 n33
 log abbiebradfordsch00abbi_0 n74
 log adelinegibbsbark00adel_1 n81
 log adelinegibbsbark00adel_1 n91
@@ -5871,6 +5874,10 @@ log palmettobarkofne00palm_0 n159
 log palmettobarkofne00palm_0 n163
 log palmettobarkofne00palm_0 n169
 log palmettobarkofne00palm_0 n18
+log palmettobarkofne00palm_0 n273
+log palmettobarkofne00palm_0 n274
+log palmettobarkofne00palm_0 n298
+log palmettobarkofne00palm_0 n352
 log palmettobarkofne00palm_0 n42
 log pioneerbarkofnew00pion_0 n65
 log pioneerbarkofnew00pion_0 n70
