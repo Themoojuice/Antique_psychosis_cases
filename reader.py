@@ -1,7 +1,7 @@
 # keeps a handwriting model loaded and reads whatever pages are asked for in /content/jobs/*.json ([[volume, leaf], ...]); images are fetched ahead of time
 import sys,json,re,time,base64,io,pathlib,threading,glob,os,requests,queue
 from concurrent.futures import ThreadPoolExecutor
-W=int(os.environ.get('RW','1100')); MODEL=os.environ.get('RM','lightonai/LightOnOCR-3-4B'); BATCH=96
+W=int(os.environ.get('RW','1100')); MODEL=os.environ.get('RM','lightonai/LightOnOCR-3-4B'); BATCH=240
 R=pathlib.Path('/content/read'); R.mkdir(exist_ok=True); pathlib.Path('/content/jobs').mkdir(exist_ok=True)
 S=requests.Session(); S.headers['User-Agent']='Antique-psychosis-cases research script (non-commercial history of psychiatry; github.com/Themoojuice/Antique_psychosis_cases)'
 S.mount('https://',requests.adapters.HTTPAdapter(pool_connections=16,pool_maxsize=16))
@@ -30,7 +30,7 @@ def prep(a):
         if im.height>1800: im=im.resize((int(im.width*1800/im.height),1800),Image.LANCZOS)
         o=io.BytesIO(); im.save(o,'JPEG',quality=88); return a,'data:image/jpeg;base64,'+base64.b64encode(o.getvalue()).decode()
     except Exception: return a,None
-Q=queue.Queue(maxsize=260); busy=set()
+Q=queue.Queue(maxsize=560); busy=set()
 def feeder():
     ex=ThreadPoolExecutor(14)
     while True:
@@ -40,15 +40,15 @@ def feeder():
             except Exception: continue
             for v,n in J:
                 if (v,n) not in busy and not (R/v/f'{n:04d}.txt').exists(): todo.append((v,n))
-                if len(todo)>=200: break
-            if len(todo)>=200: break
+                if len(todo)>=320: break
+            if len(todo)>=320: break
         if not todo: time.sleep(4); continue
         busy.update(todo)
         for r in ex.map(prep,todo): Q.put(r)
 def main():
     threading.Thread(target=feeder,daemon=True).start()
     from vllm import LLM,SamplingParams
-    llm=LLM(model=MODEL,max_model_len=8192,gpu_memory_utilization=0.90,limit_mm_per_prompt={'image':1},trust_remote_code=True,max_num_seqs=24)
+    llm=LLM(model=MODEL,max_model_len=6144,gpu_memory_utilization=0.90,limit_mm_per_prompt={'image':1},trust_remote_code=True,max_num_seqs=40)
     sp=SamplingParams(temperature=0.0,max_tokens=1300,repetition_penalty=1.05)
     n0=0; t0=time.time(); print('READY',flush=True)
     while True:
