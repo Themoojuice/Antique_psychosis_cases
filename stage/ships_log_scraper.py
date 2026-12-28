@@ -631,20 +631,18 @@ WEST = {'1.05.01.01': 'first West India Company', '1.05.01.02': 'second West Ind
 def harvest_west():
     import zipfile
     from collections import Counter
-    words = re.compile('|'.join(DUTCH).replace('lunat', r'\blunati[ceq]').replace('[iyj]{0,2}lhoof', r'[iy]j?l ?hoof'), re.I); years = re.compile(r'\b1[67]\d\d\b|\b180\d\b'); out = []; total = 0
+    words = re.compile('|'.join(DUTCH).replace('lunat', r'\blunati[ceq]').replace('[iyj]{0,2}lhoof', r'[iy]j?l ?hoof'), re.I); years = re.compile(r'\b1[67]\d\d\b|\b180\d\b'); out = []; total = 0; (HARVEST / 'west').mkdir(parents=True, exist_ok=True)
     for a, what in WEST.items():
-        d = HARVEST / 'west' / a
-        if not d.exists():
+        z = HARVEST / 'west' / f'{a}.zip'
+        if not z.exists():
             if out_of_time(): break
-            print(f'{what}: downloading ...', flush=True); z = HARVEST / f'{a}.zip'; z.write_bytes(get(f'https://zenodo.org/api/records/11209325/files/HTR%20results%20{a}%20TXT.zip/content', headers=SCRIPT, timeout=900).content)
-            with zipfile.ZipFile(z) as f: f.extractall(d)
-            z.unlink()
-        pages = {}
-        for p in d.rglob('*.txt'):
-            m = re.search(r'NL-HaNA_[\d.]+_(.+?)_(\d{4})\.txt$', p.name.replace('\\', '/'))
-            if m: pages[(m[1], int(m[2]))] = p
-        text = {k: re.sub(r'\s+', ' ', p.read_text(encoding='utf-8', errors='replace').replace('„', '').replace('¬', '').replace('&amp;', '&')) for k, p in pages.items()}; total += len(text)
-        print(f'   {what}: {len(text)} pages', flush=True)
+            print(f'{what}: downloading ...', flush=True); got = get(f'https://zenodo.org/api/records/11209325/files/HTR%20results%20{a}%20TXT.zip/content', headers=SCRIPT, timeout=900).content; z.write_bytes(got)
+        with zipfile.ZipFile(z) as f:                                # read straight from the zip: unpacking 600,000 little files takes far longer
+            text = {}
+            for n in f.namelist():
+                m = re.search(r'NL-HaNA_[\d.]+_(.+?)_(\d{4})\.txt$', n)
+                if m: text[(m[1], int(m[2]))] = re.sub(r'\s+', ' ', f.read(n).decode('utf-8', 'replace').replace('„', '').replace('¬', '').replace('&amp;', '&'))
+        total += len(text); print(f'   {what}: {len(text)} pages', flush=True)
         for (inv, n), t in sorted(text.items()):
             if not DUTCH_HINT.search(t.lower()): continue
             m = next((m for m in words.finditer(t) if not re.search(r'[ao]lhoof|xhoof', t[max(0, m.start() - 1):m.end()], re.I)), None)
