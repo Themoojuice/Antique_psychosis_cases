@@ -6,10 +6,12 @@ Searches open collections of ships' records for madness, fits, melancholy and de
 
 Still growing, so searched every time (new material only):
     volunteers  FromThePage: logs, sea diaries and colonial letters that volunteers are typing up (16,500 volumes and letters so far)
+    diaries     State Library of South Australia: emigrants' diaries, a whaling log and company letters, with typed transcripts
     catalogue   UK National Archives: naval surgeons' journals, Admiralty letters and marine records added since December 2026
 
 Read from end to end in December 2026, so skipped unless you ask (--everything, or --only and its name):
     voc         Dutch East India Company, 1602-1799: 4.8 million scans of handwriting, read by machine by the GLOBALISE project (6.3 GB)
+    west        Dutch West India Company, Suriname, Berbice and Guiana, 1621-1806: handwriting read by machine by the Dutch National Archives (0.9 GB)
     hospital    Dreadnought Seamen's Hospital, London: 200,000 admissions, 1826-1930, typed up by volunteers
     nznews      New Zealand newspapers, 1839-1922 (Papers Past)
     typed       Female Convicts Research Centre: typed transcripts of surgeons' journals on convict ships
@@ -46,8 +48,7 @@ except ImportError:
     import requests
     from bs4 import BeautifulSoup
 
-HARVEST, FOUND = Path('harvest'), Path('found')
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent; HARVEST, FOUND = HERE / 'harvest', HERE / 'found'
 SEARCH_AGAIN = True                              # look for material added since the last time
 EVERYTHING = False                               # set by --everything
 HEADERS = {'User-Agent': 'Mozilla/5.0 (research; ships log psychosis project; github.com/Themoojuice/Antique_psychosis_cases)'}

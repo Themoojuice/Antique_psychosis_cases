@@ -5,15 +5,11 @@ shutil.copy('/content/wb/stage/read_already.txt',P2+'/coding/'); sys.path.insert
 spec=importlib.util.spec_from_file_location('prod',P2+'/ships_log_scraper.py'); M=importlib.util.module_from_spec(spec); spec.loader.exec_module(M)
 def ship(n,o):
     b=base64.b64encode(gzip.compress(json.dumps(o,ensure_ascii=False).encode())).decode(); print(f'<<{n}|{len(b)}|{b}>>')
-print(subprocess.run('du -shL /content/zn/* /content/znx/*',shell=True,capture_output=True,text=True).stdout)
-for a in M.WEST:
-    q=f'{P2}/harvest/west/{a}'
-    if not os.path.exists(q): os.symlink(f'/content/znx/{a}',q)
-# rglob does not follow links: hand over real paths
 import pathlib
 for a in M.WEST:
-    q=pathlib.Path(f'{P2}/harvest/west/{a}')
-    if q.is_symlink(): q.unlink(); shutil.move(f'/content/znx/{a}',str(q))
+    q=pathlib.Path(f'{P2}/harvest/west/{a}'); o=pathlib.Path(f'/content/znx/{a}')
+    if o.exists() and not q.exists(): shutil.move(str(o),str(q))
+os.chdir(P2); print(M.HARVEST,[a for a in M.WEST if (M.HARVEST/'west'/a).exists()])
 t=time.time(); W=M.harvest_west(); print(round(time.time()-t),'s'); ship('westkeys',[[r['key'],r['date'],r['diagnosis']] for r in W])
 t=time.time(); D=M.harvest_diaries(); print(round(time.time()-t),'s'); ship('slsakeys',[[r['key'],r['ref'],r['date'],r['diagnosis'],r['text'][500:900],r['url']] for r in D])
 # longer texts of the stories picked out by hand

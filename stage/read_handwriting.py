@@ -65,6 +65,10 @@ def tools():
     os.environ['READING_TOOLS'] = 'yes'; os.environ.setdefault('VLLM_LOGGING_LEVEL', 'ERROR'); os.environ.setdefault('HF_HUB_DISABLE_PROGRESS_BARS', '1')
     sys.exit(subprocess.run([str(py), *sys.argv]).returncode)
 
+def finish():
+    """Ends the reading model's helper processes as well, so that the next step finds the graphics card empty."""
+    sys.stdout.flush(); subprocess.run(['pkill', '-9', '-P', str(os.getpid())]); os._exit(0)
+
 def volumes():
     with LIST.open(encoding='utf-8', newline='') as f: return list(csv.DictReader(f))
 def save_list(rows):
@@ -171,6 +175,6 @@ def main():
         if images: print(f'      {done} pages so far, {done / (time.time() - t0) * 60:.0f} a minute', flush=True)
     part.write_text(json.dumps({v: p for v, p in texts.items() if p}, ensure_ascii=False), encoding='utf-8')
     gather()
-    print(f'Done for now: {finished} logbooks finished, {done} pages, {flagged} pages to look at.' + (' The volume it was in the middle of carries on next time.' if not over else ''), flush=True); os._exit(0)
+    print(f'Done for now: {finished} logbooks finished, {done} pages, {flagged} pages to look at.' + (' The volume it was in the middle of carries on next time.' if not over else ''), flush=True); finish()
 
 if __name__ == '__main__': main()
