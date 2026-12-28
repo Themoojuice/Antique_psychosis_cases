@@ -1,4 +1,9 @@
-import json,gzip,re
-P=json.loads(gzip.open('/content/shiptest/harvest/logbooks/KWM-378.json.gz').read()); print(type(P),list(P)[:5] if isinstance(P,dict) else P[:1])
-Q=P if isinstance(P,dict) else dict(enumerate(P)); Q=Q.get('pages',Q) if isinstance(Q,dict) else Q; Q=Q if isinstance(Q,dict) else dict(enumerate(Q))
-for k in list(Q)[:4]+list(Q)[60:62]: print(k,'|',str(Q[k])[:500])
+import json,subprocess,os,glob,collections,csv
+sh=lambda c:subprocess.run(c,shell=True,capture_output=True,text=True).stdout
+J=json.load(open('/content/jobs/005_trouble.json')); print(type(J),len(J),J[0] if isinstance(J,list) else list(J.items())[:1])
+V=collections.OrderedDict()
+for j in J:
+    v,n=(j[0],j[1]) if isinstance(j,(list,tuple)) else (j.get('v'),j.get('n')); V.setdefault(v,[]).append(n)
+done={v:len(glob.glob(f'/content/read/{v}/*.txt')) for v in V}
+print(len(V)); print([(v,len(p),done[v]) for v,p in V.items()])
+print(sh('tail -n 2 /content/reader.log | cut -c1-200; find /content/read -name "*.txt" | wc -l; grep -n "jobs\|glob" /content/wb/reader.py | head -20'))
