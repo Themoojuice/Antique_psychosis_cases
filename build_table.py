@@ -7,6 +7,8 @@ Build data/cases.csv: one row per person per ship, merged from every source.
 Reads   data/catalogue_entries.csv   National Archives text of every entry kept (Open Government Licence v3.0)
         data/voyages.csv             every surgeon's journal, with sailing date and convict numbers where known
         coding/*                     reading notes: how each entry was scored, and a summary in our own words
+        coding/added_*.tsv           cases added since, one file per source; the scraper appends to added_by_machine.tsv
+        coding/case_ids.tsv          which case has which number, so that a case keeps its number as the table grows
 Writes  data/cases.csv, data/clusters.csv, data/followup.csv, the case counts in data/voyages.csv, coding/read_already.txt
 """
 import csv, importlib.util, re, sys
@@ -51,8 +53,10 @@ ROLES = [('child', r"child|infant|\bson of|daughter|baby|'s son"), ('family of t
          ('guard', r'private|soldier|sergeant|serjeant|corporal|drummer|guard|regiment|regt|\bfoot\b|fusilier|bandsman'),
          ('officer', r'lieut|captain|commander|admiral|\bmaster\b(?!.?s mate| at arms)|paymaster|purser|surgeon|midshipman|engineer|chaplain|clerk|officer|naval cadet|navigat|instructor|overseer|consul|governor|attorney'),
          ('crew', r"seaman|landsman|landman|seamen|sailor|boatswain|bosun|quarter.?master|carpenter|cook|steward|stoker|sail.?maker|gunner|\bboy\b|captain of|coxswain|cooper|rope|shipwright|armourer|caulker|painter|yeoman|petty|mate|krooman|kroo|seedie|leading|ordinary|able|supernumerary|crew|blacksmith|barber|butcher|tailor|musician|bugler|rating|boatsteerer|harpooner|greenhand|blacksmith|plumber|ship.s police|master at arms|signalman|fireman")]
+PLAIN = {'crew', 'officer', 'soldier', 'passenger', 'emigrant', 'convict', 'slave', 'indentured labourer', 'labourer', 'marine', 'guard', 'child', 'company official', 'civilian', 'dockyard worker', 'clergyman', 'shipowner'}
 def role_of(text, service=''):
     t = (text or '').lower()
+    if t in PLAIN: return t
     for r, p in ROLES:
         if re.search(p, t): return r
     return ''
@@ -116,9 +120,9 @@ def main():
     # --- the other hand-read sources
     def add(r, service, source, url):
         got = dict(name=r.get('name', ''), sex=r.get('sex', ''), age=r.get('age', r.get('age_text', '')), role=role_of(r.get('role', '')) or r.get('role', ''), ship=re.sub(r'^HMS ', '', r.get('ship', '')), service=service, year=str(r.get('year', '')),
-                   onset=r.get('onset', ''), onset_basis=r.get('onset_basis', ''), ill_until=r.get('ill_to', ''), diagnosis=r.get('dx', ''), group=r.get('group', ''), psychosis=int(r.get('psychosis', 0)), features=r.get('features', ''), cause=r.get('cause', ''),
-                   treatment=r.get('treatment', ''), outcome=r.get('outcome', ''), followup=r.get('followup', ''), detail=r.get('detail', 'C'), summary=r.get('summary', ''), lat=r.get('lat', ''), lon=r.get('lon', ''),
-                   people=r.get('n', 1), sources=source, url=url, place=r.get('place', ''))
+                   onset=r.get('onset', ''), onset_basis=r.get('onset_basis', ''), ill_until=r.get('ill_to', ''), diagnosis=r.get('dx', ''), group=r.get('group', ''), psychosis=int(r.get('psychosis') or 0), features=r.get('features', ''), cause=r.get('cause', ''),
+                   treatment=r.get('treatment', ''), outcome=r.get('outcome', ''), followup=r.get('followup', ''), detail=r.get('detail') or 'C', summary=r.get('summary', ''), lat=r.get('lat', ''), lon=r.get('lon', ''),
+                   people=r.get('n') or 1, sources=source, url=url, place=r.get('place', ''), coded_by=r.get('coded_by') or 'read')
         if len(got['onset']) == 10: got['year'] = got['onset'][:4]
         if got['age'] is None: got['age'] = ''
         if not re.match(r'^[\d.]*$', str(got['age'])): got['features'] = ';'.join(x for x in (got['features'], str(got['age'])) if x); got['age'] = ''
@@ -128,7 +132,7 @@ def main():
         if r.get('doubted'): got['doubted'] = 1
         if r.get('prior'): got['earlier_episode'] = 1
         if r.get('group') == 'feigned or doubted': got['doubted'] = 1
-        got['key'] = f"{r.get('ship', '')}|{r.get('name', '')}"; got['extra_role'] = r.get('role', ''); got['cluster'] = r.get('cluster', ''); got['prior_text'] = r.get('prior', '') if isinstance(r.get('prior'), str) else ''
+        got['key'] = r.get('key') or f"{r.get('ship', '')}|{r.get('name', '')}"; got['extra_role'] = r.get('role', ''); got['cluster'] = r.get('cluster', ''); got['prior_text'] = r.get('prior', '') if isinstance(r.get('prior'), str) else ''
         rows.append(row(**got))
     FC = 'https://femaleconvicts.org.au/convict-ships/convict-ship-records'
     for r in module(CODING / 'rows_typed_journals.py').ROWS + module(CODING / 'rows_typed_second.py').ROWS: add(r, 'female convict ship', f"typed journal {r['pdf']} p.{r['page']}", r.get('url', FC))
@@ -143,6 +147,11 @@ def main():
         rows.append(row(key=l['key'], name=l['name'], sex=l['sex'], age=l['age'], role=role_of(r) if role_of(r) else r, extra_role=r, ship=l['ship'], service='shore' if r in ('dockyard', 'civilian', 'detained civilian', 'volunteer') or re.search(r'Fencibles|Rendezvous|Signal|Impress|press gang|garrison', l['ship']) else 'naval ship',
                         year=y, onset=letter_day(l['date']), onset_basis='date of the letter', diagnosis=l['diagnosis'], group=l['group'], psychosis=int(l['psychosis']), features=l['features'], cause=l['cause'], outcome=l['outcome'].strip('-'),
                         summary=l['summary'], detail='C', people='several' if collective else 1, sources=l['ref'], url=l['url'], **flags(l['flags'].replace('C', ''))))
+    added = [(p.name, r) for p in sorted(CODING.glob('added_*.tsv')) for r in tsv(p)]
+    times = Counter()
+    for _, r in added:
+        add(r, r['service'], r['source'], r['url'])
+        if r.get('key'): times[r['key']] += 1; rows[-1]['entry'] = r['key'] + (f" #{times[r['key']]}" if times[r['key']] > 1 else '')      # so that correcting a name or a date does not change the case number
     seen = {}
     for m in tsv(CODING / 'marines.tsv'):
         k = (surname(m['name']), m['joined'], m['discharged'])
@@ -186,7 +195,8 @@ def main():
         for i in g[1:]: parent[find(i)] = find(g[0])
     groups = defaultdict(list)
     for i in range(len(rows)): groups[find(i)].append(rows[i])
-    cases = [merge(g) for g in groups.values()]
+    cases = []
+    for g in groups.values(): c = merge(g); c['from'] = [r.get('entry') or f"{r['sources']}|{r['name']}|{r['onset'] or r['year']}" for r in g]; cases.append(c)
     # ------------------------------------------------------------------ voyage details
     for c in cases:
         v = voyages.get(c['journal'], {}); c['voyage'] = ''
@@ -219,7 +229,7 @@ def main():
         if n and not n.startswith('[') and (re.match(r"(?:[a-z]|\d|The Revd$)", n) and not re.match(r'(?:de|van|von|private) ', n)): c['name'] = f'[{n}]'
         elif n.startswith('private '): c['name'] = 'P' + n[1:]
     cases.sort(key=lambda c: (c['year'][:4] or '9999', c['onset'] or '9', c['ship'], c['name']))
-    for i, c in enumerate(cases, 1): c['case_id'] = f'AP{i:04d}'
+    number_cases(cases)
     with (DATA / 'cases.csv').open('w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, COLS, extrasaction='ignore'); w.writeheader(); w.writerows(cases)
     # ------------------------------------------------------------------ cases per voyage, so that every voyage has a numerator and a denominator
@@ -237,11 +247,23 @@ def main():
     cl = module(CODING / 'clusters.py').CLUSTERS
     with (DATA / 'clusters.csv').open('w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, list(cl[0])); w.writeheader(); w.writerows(cl)
-    read = {c['entry'] for c in codes.values()} | {l['ref'] for l in tsv(CODING / 'letters.tsv')} | {m['ref'] for m in tsv(CODING / 'marines.tsv')}
+    read = {c['entry'] for c in codes.values()} | {k for _, r in added for k in (r.get('key') or '').split(' + ')} | {l['ref'] for l in tsv(CODING / 'letters.tsv')} | {m['ref'] for m in tsv(CODING / 'marines.tsv')}
     if (CODING / 'read_and_set_aside.txt').exists(): read |= set((CODING / 'read_and_set_aside.txt').read_text(encoding='utf-8').split('\n'))
     (CODING / 'read_already.txt').write_text('\n'.join(sorted(x for x in read if x)) + '\n', encoding='utf-8')
     report(cases, len(rows))
     return cases
+
+def number_cases(cases):
+    """a case keeps the number it was first given; new cases take the next free ones; a number is never used twice"""
+    p = CODING / 'case_ids.tsv'; old = {l['entry']: int(l['case_id'][2:]) for l in tsv(p)} if p.exists() else {}; top = max(old.values(), default=0); taken = set()
+    for c in cases:
+        mine = sorted({old[k] for k in c['from'] if k in old} - taken)
+        if mine: c['case_id'] = f'AP{mine[0]:04d}'; taken.add(mine[0])
+        else: c['case_id'] = ''
+    for c in cases:
+        if not c['case_id']: top += 1; c['case_id'] = f'AP{top:04d}'
+        for k in c['from']: old[k] = int(c['case_id'][2:])
+    p.write_text('case_id\tentry\n' + ''.join(f'AP{v:04d}\t{k}\n' for k, v in sorted(old.items(), key=lambda x: (x[1], x[0]))), encoding='utf-8')
 
 def letter_day(s):
     m = re.search(r'(\d{4})\s+([A-Z][a-z]{2,8})\.?\s+(\d{1,2})', s) or None
@@ -260,6 +282,9 @@ SAME_OUTCOME = {'sent to hospital': 'landed to hospital', 'landed to asylum': 'a
 ORDER = {'died': 0, 'asylum': 1, 'invalided': 2, 'landed to hospital': 3, 'sent home': 4}
 def merge(g):
     if len(g) == 1: return g[0]
+    human = [r for r in g if r['coded_by'] != 'machine']
+    if human and len(human) < len(g):                             # a machine draft about somebody already in the table adds its source and changes nothing else
+        c = dict(merge(human)); c['n_entries'] = sum(r['n_entries'] for r in g); c['sources'] = '; '.join(dict.fromkeys(x for r in [c] + [r for r in g if r['coded_by'] == 'machine'] for x in r['sources'].split('; ') if x)); return c
     typed = [r for r in g if r['sources'].startswith('typed')]
     g = sorted(g, key=lambda r: (r['service'] == 'marine service record', not r['sources'].startswith('typed'), -int(r['psychosis']), CLINICAL.get(r['group'], 16), r['coded_by'] != 'read', -len(r['summary'])))
     c = dict(g[0])
@@ -287,7 +312,7 @@ def merge(g):
         end = max(x for x in (end, day(r['onset']), day(r['ill_until'])) if x)
     outs = [r['outcome'] for r in g if r['outcome']]
     if outs: c['outcome'] = c['outcome'] if c['coded_by'] == 'read' and c['outcome'] and not ('died' in outs) else min(outs, key=lambda o: ORDER.get(o, 9))
-    c['detail'] = min(r['detail'] or 'C' for r in g); c['coded_by'] = 'read' if any(r['coded_by'] == 'read' for r in g) else 'rule'
+    c['detail'] = min(r['detail'] or 'C' for r in g); c['coded_by'] = next(k for k in ('checked', 'read', 'rule', 'machine') if any(r['coded_by'] == k for r in g))
     c['n_entries'] = sum(r['n_entries'] for r in g); src = []
     for r in g:
         for s in r['sources'].split('; '):

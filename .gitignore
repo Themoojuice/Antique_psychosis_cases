@@ -1,4 +1,6 @@
 __pycache__/
 harvest/
 found/
+reading_tools/
+reading_log.txt
 *.zip
