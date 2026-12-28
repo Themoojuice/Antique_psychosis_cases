@@ -14,3 +14,7 @@ ship('prodflags2',out); ship('readcounts2',cnt); print(len(out),'flagged,',len(n
 if seen:
     for o in new: print('*',o[0],'<',o[1],'>',re.sub(r'\s+',' ',o[2])[:560])
 print(sh('tail -n 1 /content/reader.log | cut -c1-250; find /content/read -name "*.txt" | wc -l; ls /content/jobs; date'))
+
+import csv
+S={r['id']:[int(r['flagged'] or 0),r['pages'],r['title'][:60]] for r in csv.DictReader(open('/content/shiptest/data/logbooks.csv',encoding='utf-8')) if r['read_on']}
+print('READ IN THE TEST',json.dumps(S))
