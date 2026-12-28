@@ -2,7 +2,7 @@
 
 People who went mad at sea, or at the far end of a sea voyage, between 1503 and 1922. They come out of naval surgeons' journals, ships' logs, hospital registers, newspapers, and the papers of the Dutch East and West India Companies.
 
-**4,196 cases. 1,313 of them probable or clear psychosis.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
+**4,198 cases. 1,313 of them probable or clear psychosis.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Themoojuice/Antique_psychosis_cases/blob/main/ships_log_scraper.ipynb)
 
@@ -15,10 +15,10 @@ People who went mad at sea, or at the far end of a sea voyage, between 1503 and 
 | File | What it holds |
 |---|---|
 | [`FINDS.md`](FINDS.md) | The best cases, one paragraph each, with links to the original pages. |
-| [`data/cases.csv`](data/cases.csv) | The master table. One row is one person on one ship or at one post. About 60 rows are groups. |
+| [`data/cases.csv`](data/cases.csv) | The master table. One row is one person on one ship or at one post. About 70 rows are groups. |
 | [`CODEBOOK.md`](CODEBOOK.md) | What the columns and scores mean, how the cases were found, and the known biases. |
 | [`data/sources.csv`](data/sources.csv) | Every source: what was searched, what is still shut, and where to dig next. |
-| [`data/logbooks.csv`](data/logbooks.csv) | 4,434 logbooks scanned on the Internet Archive that nobody has typed up. 36 have been read. The notebook works down this list. |
+| [`data/logbooks.csv`](data/logbooks.csv) | 4,434 logbooks scanned on the Internet Archive that nobody has typed up. 37 have been read. The notebook works down this list. |
 | [`data/voyages.csv`](data/voyages.csv) | 1,241 naval surgeons' journals: ship, dates, surgeon, convicts aboard, sick-list entries, cases. These are the denominators. |
 | [`data/seamens_hospital_by_year.csv`](data/seamens_hospital_by_year.csv) | Admissions to the Dreadnought Seamen's Hospital, 1826 to 1922, with the number for each kind of case. |
 | [`data/navy_1830s.csv`](data/navy_1830s.csv) | Every case of "mental disease" the Navy counted in 1830 to 1836, by station. Ship by ship in `navy_1830s_by_ship.csv`. |
@@ -39,7 +39,7 @@ People who went mad at sea, or at the far end of a sea voyage, between 1503 and 
 | Royal Marines discharge papers | 186 | 160 | catalogue descriptions |
 | New Zealand newspapers | 178 | 92 | shipping news and court reports |
 | Typed journals of female convict ships | 106 | 26 | read in full |
-| Scanned whaling and naval logbooks | 31 | 21 | 36 volumes read by machine so far |
+| Scanned whaling and naval logbooks | 33 | 21 | 37 volumes read by machine so far |
 | Emigrant diaries and letters | 22 | 4 | typed up by libraries and volunteers |
 | Everything else | 218 | 93 | voyage books, naval logs, typed whaling logs, court martials |
 
@@ -52,7 +52,7 @@ First looks, not results.
 - **The Navy counted its own.** From 1830 to 1836 it recorded 87 cases of madness in 157,807 man-years: 55 per 100,000 men a year (95% CI 44 to 68). The modern pooled figure for all psychotic disorders is 27 ([Jongsma and others, 2019](https://doi.org/10.1016/S2468-2667(19)30056-8)), and higher in young men, which is who was aboard.
 - **West Africa stands out.** 142 per 100,000 on the Cape and West Africa station, against 49 everywhere else: 15 cases where about 6 were expected (p about 0.001, before allowing for the seven stations compared). Fever is the first suspect.
 - **It isn't the first week.** Of 39 psychoses that can be placed on a convict voyage, 6 began in the first month and 25 in the second or third.
-- **The moon did nothing.** 1,087 illnesses have a start date. 248 fell within three and a half days of a full moon; chance alone gives 258.
+- **The moon did nothing.** 1,088 illnesses have a start date. 248 fell within three and a half days of a full moon; chance alone gives 258.
 - **Solitary, then company.** Convicts who came straight from separate confinement went into fits as they boarded, up to nine at a time on the *Hashemy*. Boys on the same ship who had worked together in prison had none.
 - **Drink rose and fell.** Admissions to the Dreadnought for drink went from 11 per 10,000 in the 1820s to 89 in the 1870s, and were back to 24 in the 1880s.
 - **Logbooks are thin.** In 3,165 pages picked at random from the scanned logbooks, one was a true case. That suggests a few hundred more in the other 800,000 pages, though anything from a handful to 1,400 would fit.
