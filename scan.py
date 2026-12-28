@@ -5,6 +5,7 @@ SEEN=pathlib.Path('/content/scan_seen.json')
 def scan(vols=None,again=False,w=130,lex=LEX,cap=400):
     seen=set(json.loads(SEEN.read_text())) if SEEN.exists() and not again else set()
     out=[]; new=0
+    NAVY=re.compile(r'^(mhm_|\d\dfinal|\d\d-final|File22|LogBookOfTheUss)')
     for f in sorted(glob.glob('/content/read/*/*.txt')):
         v,n=f[14:-4].split('/'); k=v+'/'+n
         if vols and v not in vols: continue
@@ -12,6 +13,8 @@ def scan(vols=None,again=False,w=130,lex=LEX,cap=400):
         x=re.sub(r'\s+',' ',open(f).read()); new+=1; last=-999
         for m in lex.finditer(x):
             if m.start()-last<w: continue
+            if re.match(r'over ?board|over board',m[0],re.I) and re.search(r'(threw|thrown|throw|hove|fell|washed|knocked|got|lost|heave|hoist\w*|put|case|hold|clear\w*)\W+(\w+\W+){0,3}$',x[max(0,m.start()-40):m.start()],re.I): continue
+            if NAVY.match(v) and re.match(r'confin|in irons|over ?board|over board',m[0],re.I): continue
             last=m.start(); out.append(f'{v[:14]} {int(n)}: '+x[max(0,m.start()-w):m.end()+w])
         seen.add(k)
     if not vols: SEEN.write_text(json.dumps(sorted(seen)))
