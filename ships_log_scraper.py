@@ -690,10 +690,13 @@ def harvest_diaries():
 # ----------------------------------------------------------------------------------------------------------------------
 # 13. Old Bailey Proceedings, 1674-1913: the project's own open dataset (University of Sheffield, CC BY-NC 4.0)
 # ----------------------------------------------------------------------------------------------------------------------
-TRIAL_MAD = re.compile(r"\b(insan\w*|lunat\w*|lunac\w*|derang\w*|(?:of )?unsound mind|madness|mad ?man|(?:gone|went|was|quite|raving|like|completely|thought him) mad|out of his (?:mind|senses|head)|not in his (?:right )?(?:mind|senses)|delusions?|hallucinat\w*|melanchol\w*|deliri\w*|(?:mono)?mania\w*|"
-                       r"asylum|epilep\w*|raving|imbecil\w*|strange in his \w+|wrong in his (?:mind|head)|bewitch\w*)\b", re.I)
+TRIAL_MAD = re.compile(r"\b(insan\w*|lunat\w*|lunac\w*|derang\w*|(?:of )?unsound mind|madness|mad ?man|(?:gone|went|was|quite|raving|like|completely|thought him) mad|out of his (?:mind|senses|head)|not in his (?:right )?(?:mind|senses)|delusions?|hallucinat\w*|deliri\w*|(?:mono)?mania\w*|"
+                       r"epilep\w*|raving|imbecil\w*|strange in his \w+|wrong in his (?:mind|head)|bewitch\w*|bedlam|bethlem|asylum|right mind|right senses|crazy|crazed)\b", re.I)
 TRIAL_SEA = re.compile(r"\b(ship|vessel|barque|bark|brig|schooner|steamer|steamship|ss\.|chief mate|second mate|first mate|seam[ae]n|sailors?|voyage|on board|aboard|crew|forecastle|mariner|boatswain|high seas|at sea|bound for|bound to|bunk|sailed|lascars?|man-of-war|marines?|stoker|royal navy)\b", re.I)
-TRIAL_HINT = ('insan', 'lunat', 'lunac', 'derang', 'unsound', 'madness', 'madman', ' mad ', ' mad,', 'delusion', 'hallucin', 'melanchol', 'deliri', 'mania', 'asylum', 'epilep', 'raving', 'of his mind', 'of his senses', 'bewitch')
+SEAFARER = re.compile(r"\b(seam[ae]n|sailors?|mariners?|master of (?:a|the) (?:ship|vessel|brig|barque|schooner)|captain in the merchant|merchant service|ship'?s (?:cook|steward|fireman|carpenter|surgeon|captain|doctor)|shipmaster|(?:chief|second|first|third) mate|boatswain|lascar|man-of-war|royal navy|h\.?m\.?s\.?|marine)\b", re.I)
+AFLOAT = re.compile(r"\b(?:to|at|from) sea\b|\bvoyages?\b|\bpaid off\b|\bon board\b|\baboard\b", re.I)
+SIGNS = re.compile(r"\b(?:(?:talk|laugh|speak|mutter|sing)(?:ed|ing) to himself|hear(?:d|ing)? (?:\w+ )?voices?|(?:going|wanted|wished|tried|trying|meant) to (?:poison|kill|murder|smother|drown) him|poison(?:ed|ing)? (?:\w+ )?(?:his|my|the) (?:food|coffee|tea|soup|water)|(?:people|crew|men|they|all hands) (?:were|was|are) (?:all )?(?:after|following|against) (?:him|me)|"      # signs that nobody in court called madness
+                   r"devil (?:told|tempted|was in|had)|(?:God|Almighty|Lord) (?:told|sent|commanded)|vacant stare|wild(?:ly)? (?:look|expression|eyes?|stare)|looked (?:very )?wild|strange manner|acted strange\w*|sun ?-?stroke|brain fever|visions|ghosts?|apparitions?|haunted)\b", re.I)
 def _trials_in(job):
     path, name = job; import zipfile
     out = []; x = zipfile.ZipFile(path).read(name).decode('utf-8', 'replace')
@@ -701,15 +704,16 @@ def _trials_in(job):
         head, _, body = d.partition('>')
         if 'trialAccount' not in head: continue
         low = body.lower(); found = 'noncomposmentis' in low or 'value="insan' in low
-        if not found and not any(h in low for h in TRIAL_HINT): continue
-        i = re.search(r'id="([^"]+)"', head)[1]; t = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', ' ', body))).strip(); mad = list(TRIAL_MAD.finditer(t)); sea = [m.group(0).lower() for m in TRIAL_SEA.finditer(t)]
-        if not (found and len(sea) >= 3 or len(mad) >= 2 and len(sea) >= 8 and len(set(sea)) >= 4 and TRIAL_SEA.search(t[:1500])): continue
+        t = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', ' ', body))).strip()
+        mad = list(TRIAL_MAD.finditer(t)); sea = [m.group(0).lower() for m in TRIAL_SEA.finditer(t)]; at_sea = len(sea) >= 8 and len(set(sea)) >= 4; men = len(SEAFARER.findall(t))
+        if not (found and (men or len(sea) >= 3) or men and (len(mad) >= 2 or mad and men + len(AFLOAT.findall(t)) >= 3) or at_sea and (len(mad) >= 2 or SIGNS.search(t))): continue
         spans = [[0, 260]]
-        for m in mad:
+        for m in sorted(mad + list(SIGNS.finditer(t)), key=lambda m: m.start()):
             a, b = max(0, m.start() - 160), m.end() + 240
             if a <= spans[-1][1] + 40: spans[-1][1] = max(spans[-1][1], b)
             else: spans.append([a, b])
-        out.append(dict(collection='trials', key='ob ' + i, ref='Old Bailey Proceedings', date=f'{i[1:5]}-{i[5:7]}-{i[7:9]}', where='', name='', age='', group='trial', diagnosis=mad[0].group(0) if mad else 'insane (verdict)', text=' ... '.join(t[a:b] for a, b in spans)[:2700] + ' ... ' + t[-260:], url='https://www.oldbaileyonline.org/record/' + i))
+        i = re.search(r'id="([^"]+)"', head)[1]
+        out.append(dict(collection='trials', key='ob ' + i, ref='Old Bailey Proceedings', date=f'{i[1:5]}-{i[5:7]}-{i[7:9]}', where='', name='', age='', group='trial', diagnosis=mad[0].group(0) if mad else 'insane (verdict)' if found else 'signs only', text=' ... '.join(t[a:b] for a, b in spans)[:2700] + ' ... ' + t[-260:], url='https://www.oldbaileyonline.org/record/' + i))
     return out
 def harvest_trials():
     import zipfile
