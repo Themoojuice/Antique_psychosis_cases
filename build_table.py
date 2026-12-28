@@ -223,7 +223,7 @@ def main():
         else: print('no case found for follow-up:', l['name'], l['ship'])
     for c in cases:
         if c['group'] in ('', '-'): c['group'] = 'unclear'
-    for c in cases: c['outcome'] = SAME_OUTCOME.get(c['outcome'], c['outcome'])
+    for c in cases: c['outcome'] = SAME_OUTCOME.get(c['outcome'], c['outcome']); c['role'] = plain_role(c['role'], c['service'])
     for c in cases:                                               # people nobody named go in square brackets
         n = c['name']
         if n and not n.startswith('[') and (re.match(r"(?:[a-z]|\d|The Revd$)", n) and not re.match(r'(?:de|van|von|private) ', n)): c['name'] = f'[{n}]'
@@ -279,6 +279,17 @@ def letter_day(s):
 SAME_OUTCOME = {'sent to hospital': 'landed to hospital', 'landed to asylum': 'asylum', 'sent to Bedlam': 'asylum', 'Bethlem': 'asylum', 'died in asylum care': 'died', 'went home': 'sent home', 'sent to his mother': 'sent home',
                 'sent home under arrest': 'sent home', 'put ashore': 'sent ashore', 'set ashore': 'sent ashore', 'landed': 'sent ashore', 'moved ashore': 'sent ashore', 'landed at Tahiti': 'sent ashore', 'left at Bermuda': 'sent ashore',
                 'almost recovered': 'improved', 'returned to duty': 'recovered', 'returned to ship': 'recovered', 'relieved of command': 'replaced', 'asked to be replaced': 'replaced', 'marked as a deserter': 'deserted'}
+PLAIN_ROLES = {'crew', 'officer', 'soldier', 'marine', 'guard', 'convict', 'convict (assumed)', 'child', 'passenger', 'emigrant', 'enslaved', 'company official', 'clergyman', 'civilian', 'dock worker', 'impressed man', 'family of the guard', 'stowaway', 'prisoner', 'expedition member', 'airman', 'naval pensioner', 'labourer', 'other', ''}
+SAME_ROLE = {'slave': 'enslaved', 'enslaved african': 'enslaved', 'enslaved africans': 'enslaved', 'assisted immigrant': 'emigrant', 'dockyard worker': 'dock worker', 'dockyard': 'dock worker', 'ballast heaver': 'dock worker', 'coal heaver': 'dock worker', 'dock hand': 'dock worker', 'porter': 'dock worker', 'foreman': 'dock worker',
+             'pressed waterman': 'impressed man', 'trooper': 'soldier', 'farrier': 'soldier', 'royal naval pensioner': 'naval pensioner', 'royal navy pensioner': 'naval pensioner', "ship's doctor": 'officer', 'chief factor of the fort': 'company official', 'suspected deserter': 'prisoner', 'prisoner of war': 'prisoner', 'detained civilian': 'prisoner',
+             'pilot': 'crew', 'logkeeper': 'crew', 'leader of the mutiny': 'crew', 'apprentice': 'crew', 'wireless operator': 'crew', 'anthropologist': 'expedition member', 'landscape artist': 'expedition member', 'interpreter and dog driver': 'expedition member', 'greenlandic hunter': 'expedition member', "the writer's companion on the expedition": 'expedition member'}
+def plain_role(r, service):
+    k = r.strip().lower()
+    if k in PLAIN_ROLES: return k
+    if k in SAME_ROLE: return SAME_ROLE[k]
+    if k == 'volunteer': return 'crew' if 'ship' in service else 'civilian'
+    if re.search(r'air ?mechanic|airman|air service', k): return 'airman'
+    return 'crew' if service == "seamen's hospital" and k not in ('other', 'female', 'miner') else 'other'      # stokers, trimmers, fishermen and the rest
 ORDER = {'died': 0, 'asylum': 1, 'invalided': 2, 'landed to hospital': 3, 'sent home': 4}
 def merge(g):
     if len(g) == 1: return g[0]

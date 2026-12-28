@@ -103,7 +103,7 @@ def main():
     print(f'{len(finds)} new passages. Loading the model (three or four minutes) ...', flush=True)
     import torch
     old_card = torch.cuda.get_device_capability()[0] < 8
-    model = LLM(model=MODEL, max_model_len=3584, gpu_memory_utilization=0.90, max_num_seqs=8 if old_card else 32, limit_mm_per_prompt={'image': 0, 'audio': 0, 'video': 0}, **({'dtype': 'float16'} if old_card else {})); how = SamplingParams(temperature=0, max_tokens=520, structured_outputs=StructuredOutputsParams(json=SCHEMA)); yes = no = 0; t0 = time.time()
+    model = LLM(model=MODEL, max_model_len=3584, gpu_memory_utilization=0.90, max_num_seqs=8 if old_card else 32, limit_mm_per_prompt={'image': 0, 'audio': 0, 'video': 0}, **({'dtype': 'float16', 'enforce_eager': True} if old_card else {})); how = SamplingParams(temperature=0, max_tokens=520, structured_outputs=StructuredOutputsParams(json=SCHEMA)); yes = no = 0; t0 = time.time()
     for k in range(0, len(finds), 160):
         part = finds[k:k + 160]; rows, nays = [], []
         ask = [[{'role': 'user', 'content': f"{RULES}\n\nSOURCE: {ABOUT.get(f['collection'], 'ship record')}. {f['ref']}, {f['date']}\nFLAGGED WORD: {f['diagnosis']}\n\nPASSAGE:\n{f['text'][:3800]}\n\nFill in the row as JSON."}] for f in part]

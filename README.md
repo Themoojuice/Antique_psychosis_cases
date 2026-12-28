@@ -36,7 +36,7 @@ People who went mad at sea, or at the far end of a sea voyage, between 1503 and 
 | Royal Navy surgeons' journals, 1785 to 1880 | 1,131 | 134 | summaries by the National Archives in Kew |
 | Dutch East India Company, 1610 to 1796 | 508 | 410 | 4.8 million pages of handwriting, read by machine |
 | Letters to the Admiralty and Navy Board | 274 | 155 | catalogue descriptions |
-| Dutch West India Company, Guinea and the Guianas, 1624 to 1809 | 214 | 164 | 1 million pages of handwriting, read by machine |
+| Dutch West India Company: Guinea, the Guianas and the islands, 1621 to 1806 | 214 | 164 | 1 million pages of handwriting, read by machine |
 | Royal Marines discharge papers | 186 | 160 | catalogue descriptions |
 | New Zealand newspapers | 178 | 92 | shipping news and court reports |
 | Typed journals of female convict ships | 106 | 26 | read in full |
@@ -64,7 +64,7 @@ The notebook looks for madness, drafts a row for each find, and adds it to the m
 
 ## What isn't covered
 
-- **Most of the scanned logbooks.** Reading all of them would take about 240 hours on a Colab L4 graphics card.
+- **Most of the scanned logbooks.** Reading all of them would take about 260 hours on a Colab L4 graphics card, or some 750 Colab units.
 - **Asylum case books.** New Norfolk in Tasmania, Woogaroo in Queensland and others are scanned online, but those sites refuse automated reading. They would show what happened after the ship.
 - **Trove.** It needs a free key from the National Library of Australia, so Australian newspapers are missing.
 - **The naval asylums.** The Haslar and Hoxton musters would show how most of the naval cases ended. They haven't been transcribed.
@@ -75,7 +75,7 @@ The notebook looks for madness, drafts a row for each find, and adds it to the m
 
 ## Run it
 
-Press the Colab button, then **Runtime > Run all**. It takes about an hour and a half with the settings as they are and uses about 2 Colab units an hour. To let it save to this page you need to make one key, once: the notebook says how.
+Press the Colab button, then **Runtime > Run all**. It takes about an hour and a half with the settings as they are and uses about 3 Colab units an hour. To let it save to this page you need to make one key, once: the notebook says how.
 
 Or on your own computer, without the handwriting:
 

@@ -21,7 +21,7 @@ Ordinary fevers with a line about delirium are left out.
 | `days_ill` | Days between going on and coming off the sick list. Blank if there was more than one spell. |
 | `voyage` | The surgeon's journal, as listed in `data/voyages.csv`. |
 | `service` | What kind of ship. `navy, ship not named` and `marine service record` come from letters and discharge papers. `shore` is a port, hospital or island. `seamen's hospital` is the Dreadnought at Greenwich. `Dutch East India Company` and `Dutch West India Company` cover their ships and their posts ashore, and the second also covers the Guiana colonies run by its sister companies. |
-| `role` | What they were: crew, officer, soldier, convict, passenger, `company official`, enslaved and so on. `other` is mostly local people and townsfolk at the Dutch posts. |
+| `role` | One of: crew, officer, soldier, marine, guard, convict, passenger, emigrant, child, enslaved, `company official` (clerks and traders of the Dutch companies), clergyman, `dock worker`, `impressed man`, `expedition member`, airman, prisoner, stowaway, and a few more. `civilian` is mostly townsfolk and local people at the Dutch posts. `convict (assumed)` is a woman on a convict ship whom the source doesn't place. |
 | `diagnosis` | The surgeon's or writer's own words, shortened. Dutch is quoted from machine-read text that has been tidied by eye, so check the scan before you print it. |
 | `group` | Our grouping. See below. |
 | `psychosis` | How sure we are that this was psychosis. See below. |
