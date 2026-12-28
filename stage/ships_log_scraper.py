@@ -583,15 +583,18 @@ def harvest_voc():
             if not s: continue
             last = o; i = bisect.bisect_right(pos, o) - 1; page = marks[i][1] if i >= 0 else Path(f).stem; wide = b[max(0, o - 14000):o + 14000].decode('utf-8', 'replace'); y = Counter(years.findall(wide)).most_common(1)
             y = y[0][0] if y and y[0][1] >= 2 else (all_years.most_common(1)[0][0] if all_years else ''); head = DUTCH_HEAD.findall(wide[:14600])
-            found.append((2 * s + a, page, w, y, head[-1][0] if head else '', clean(b[max(0, o - 750):o + 850].decode('utf-8', 'replace')), _dutch_words(clean(near)), signature(clean(b[o:o + 400].decode('utf-8', 'replace')), 0)))
+            found.append((2 * s + a, page, w, y, head[-1][0] if head else '', clean(b[max(0, o - 750):o + 850].decode('utf-8', 'replace')), _dutch_words(clean(near))))
     found.sort(key=lambda r: (-r[0], r[1])); keep = []; index = defaultdict(set)          # the same letter was copied out for several chambers of the company: keep one
     for r in found:
         c = Counter(j for g in r[6] for j in index[g]); twin = next((j for j, n in c.most_common(6) if n / max(1, len(keep[j][0][6] | r[6])) > 0.42), None)
         if twin is not None: keep[twin][1].append(r[1]); continue
         keep.append((r, []))
         for g in r[6]: index[g].add(len(keep) - 1)
-    out = [dict(collection='voc', key=f'voc {r[1]} {r[7]}', ref=f"company papers{', from ' + r[4] if r[4] else ''}", date=r[3], where=r[1] + (f' (and {len(c)} copies)' if c else ''), name='', age='', group='company papers, in Dutch', diagnosis=r[2], text=r[5],
-                url=f'https://transcriptions.globalise.huygens.knaw.nl/detail/urn:globalise:{r[1]}') for r, c in keep]
+    read = already_read(); out = []
+    for r, copies in keep:
+        page = next((p for p in [r[1]] + copies if f'voc {p}' in read), r[1]); inv = re.search(r'1\.04\.02_(\w+?)_\d{4}$', page)      # if any copy has been read, the story has been read
+        out.append(dict(collection='voc', key=f'voc {page}', ref=f"company papers{', from ' + r[4] if r[4] else ''}", date=r[3], where=page + (f' (and {len(copies)} copies)' if copies else ''), name='', age='', group='company papers, in Dutch', diagnosis=r[2], text=r[5],
+                        url=f'https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/{inv[1]}/file/{page}' if inv else 'https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02'))
     print(f'Dutch East India Company: {len(found)} passages with a ship or sailor near by, {len(out)} separate stories'); return out
 
 # ----------------------------------------------------------------------------------------------------------------------
