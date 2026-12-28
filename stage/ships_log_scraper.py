@@ -628,8 +628,15 @@ def harvest_voc():
 # ----------------------------------------------------------------------------------------------------------------------
 WEST = {'1.05.01.01': 'first West India Company', '1.05.01.02': 'second West India Company', '1.05.02': 'Council of the Colonies', '1.05.03': 'Society of Suriname', '1.05.05': 'Society of Berbice', '1.05.06': 'scattered West Indian papers',
         '1.05.21': 'Essequibo, Demerara and Berbice (originals in Georgetown)', '2.01.28.01': 'committee for the colonies in Guinea and America', '2.01.28.02': 'council for the American possessions'}
+def zipped_texts(z):
+    """each text file in a zip, and in the zips inside it, without unpacking hundreds of thousands of little files"""
+    import io, zipfile
+    with zipfile.ZipFile(z) as f:
+        for n in f.namelist():
+            if n.lower().endswith('.zip'): yield from zipped_texts(io.BytesIO(f.read(n)))
+            elif n.lower().endswith('.txt'): yield n, f.read(n)
+
 def harvest_west():
-    import zipfile
     from collections import Counter
     words = re.compile('|'.join(DUTCH).replace('lunat', r'\blunati[ceq]').replace('[iyj]{0,2}lhoof', r'[iy]j?l ?hoof'), re.I); years = re.compile(r'\b1[67]\d\d\b|\b180\d\b'); out = []; total = 0; (HARVEST / 'west').mkdir(parents=True, exist_ok=True)
     for a, what in WEST.items():
@@ -637,11 +644,11 @@ def harvest_west():
         if not z.exists():
             if out_of_time(): break
             print(f'{what}: downloading ...', flush=True); got = get(f'https://zenodo.org/api/records/11209325/files/HTR%20results%20{a}%20TXT.zip/content', headers=SCRIPT, timeout=900).content; z.write_bytes(got)
-        with zipfile.ZipFile(z) as f:                                # read straight from the zip: unpacking 600,000 little files takes far longer
-            text = {}
-            for n in f.namelist():
-                m = re.search(r'NL-HaNA_[\d.]+_(.+?)_(\d{4})\.txt$', n)
-                if m: text[(m[1], int(m[2]))] = re.sub(r'\s+', ' ', f.read(n).decode('utf-8', 'replace').replace('„', '').replace('¬', '').replace('&amp;', '&'))
+        text = {}
+        for n, raw in zipped_texts(z):
+            m = re.search(r'NL-HaNA_[\d.]+_([^/\\]+?)_(\d{4})\.txt$', n)
+            if m: text[(m[1], int(m[2]))] = re.sub(r'\s+', ' ', raw.decode('utf-8', 'replace').replace('„', '').replace('¬', '').replace('&amp;', '&'))
+        if not text: print(f'   {what}: no pages in the download. The archive may have changed how it packs them: look at {z}', flush=True); continue
         total += len(text); print(f'   {what}: {len(text)} pages', flush=True)
         for (inv, n), t in sorted(text.items()):
             if not DUTCH_HINT.search(t.lower()): continue
