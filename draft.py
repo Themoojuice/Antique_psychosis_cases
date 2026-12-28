@@ -1,6 +1,6 @@
 # an open language model reads each flagged passage and drafts a row for the table; run on a machine with a graphics card
 import json,re,os,time,sys,pathlib,collections
-MODEL=os.environ.get('DM','Qwen/Qwen3.5-27B-GPTQ-Int4')
+MODEL=os.environ.get('DM','google/gemma-4-12B-it-qat-w4a16-ct')
 GROUPS=['psychosis or mania','melancholia','puerperal','nostalgia','alcohol','delirium','epilepsy or seizures','epilepsy with psychosis','hysteria or functional','feigned or doubted','intellectual disability or dementia','nervous debility','heat','other neurological','unclear']
 RULES='''You help a psychiatrist who collects cases of madness from old ships' records (1600-1922). You read one passage and decide whether it records a case for his table. The text was read by a machine from handwriting or old print, so spelling is rough. Some passages are in old Dutch.
 
@@ -14,7 +14,7 @@ SCHEMA={'type':'object','properties':{'case':{'type':'boolean'},'name':{'type':'
  'required':['case','name','role','rank','ship','place','date','age','words_used','group','psychosis','restraint','self_harm','outcome','summary','sure'],'additionalProperties':False}
 def load(model=MODEL,maxlen=3072):
     from vllm import LLM
-    return LLM(model=model,max_model_len=maxlen,gpu_memory_utilization=0.94,trust_remote_code=True,max_num_seqs=16,limit_mm_per_prompt={'image':0,'video':0},enforce_eager=False)
+    return LLM(model=model,max_model_len=maxlen,gpu_memory_utilization=0.90,max_num_seqs=32,limit_mm_per_prompt={'image':0,'audio':0,'video':0})
 def params():
     from vllm import SamplingParams
     try:
