@@ -71,6 +71,8 @@ def hold_back(folder):
 def main():
     key = os.environ.get('GITHUB_TOKEN', '').strip(); mine = [p for p in ROWS + LISTS if (HERE / p).exists()]
     if not key:
+        failed, changed = git('status', '--porcelain', '--', *mine, *BUILT, quiet=True)
+        if not failed and not changed: print('Nothing new to save.'); return
         with tempfile.TemporaryDirectory() as t, zipfile.ZipFile(HERE / 'new_rows.zip', 'w', zipfile.ZIP_DEFLATED) as z:
             for p in mine: (Path(t) / p).parent.mkdir(parents=True, exist_ok=True); shutil.copy(HERE / p, Path(t) / p)
             hold_back(Path(t))

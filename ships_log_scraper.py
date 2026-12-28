@@ -532,13 +532,17 @@ FTP_OTHER = ['travel-diaries-and-journals', 'william-morley-punshon-travel-diari
 DIARY_WORDS = re.compile(r"\b(?:insan\w*|lunat\w*|lunac\w*|mad(?:ness|man)?\b(?!\s*(?:-|e\b|\[))|craz[ey]\w*|derang\w*|lo?u+ne?y\b|out of (?:his|her|their) (?:mind|head|senses)|(?:lost|deprived of|bereft of) (?:his |her )?(?:reason|senses)|melanchol\w*|deliri\w*|epilep\w*|convuls\w*|fits\b|a fit\b|"
                          r"strai(?:t|ght)[ -]?(?:jacket|waistcoat)|asylum|raving|dement\w*|hallucinat\w*|unsound mind|idiot\w*|imbecil\w*|mental\w*|monoman\w*|mania\w*|hypoc\w*|the horrors|bewitch\w*)\b", re.I)
 def harvest_volunteers():
-    folder = HARVEST / 'volunteers'; folder.mkdir(parents=True, exist_ok=True); works = {}
+    folder = HARVEST / 'volunteers'; folder.mkdir(parents=True, exist_ok=True); works = {}; refused = []
     for c in FTP_LOGS + FTP_OTHER:
         try: j = get('https://fromthepage.com/iiif/collection/' + c, headers=SCRIPT).json()
-        except RuntimeError as e: print('   skipped', c, '-', e); continue
+        except RuntimeError as e:
+            if 'HTTP 403' not in str(e): print('   skipped', c, '-', e); continue
+            refused.append(c)
+            if len(refused) == 3 and not works: print('Volunteers: FromThePage is turning this computer away today. Nothing lost: everything that was there in December 2026 has been read for the case table.'); return []
+            continue
         for m in j.get('manifests') or [m for m in j.get('members', []) if m.get('@type') == 'sc:Manifest']: works[re.search(r'/iiif/(\d+)/', m['@id']).group(1)] = (c, m.get('label'))
     known = HERE / 'data' / 'volunteer_volumes.txt'; listed = set(known.read_text().split()) if known.exists() else set(); seen = set() if EVERYTHING else set(listed)
-    print(f'Volunteers: {len(works)} volumes and letters listed, {sum(1 for w in works if w not in seen)} of them new', flush=True); n = [0]
+    print(f'Volunteers: {len(works)} volumes and letters listed, {sum(1 for w in works if w not in seen)} of them new' + (f'. FromThePage refused {len(refused)} of the {len(FTP_LOGS + FTP_OTHER)} collections' if refused else ''), flush=True); n = [0]
     works = {i: w for i, w in works.items() if i not in seen or w[0] in FTP_LOGS}                       # logbooks are looked at again, because more pages get typed up
     def one(w):
         i, (c, label) = w; f = folder / f'{i}.txt'
