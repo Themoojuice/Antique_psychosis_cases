@@ -1,4 +1,3 @@
-exec(open('/content/wb/dnzpick.py').read())
+exec(open('/content/wb/lib.py').read())
 import subprocess
-ship('dnzkeep',[(o['d'],o['t'],o['u'],o['w'],len(o.get('dup',[])),o['m']) for o in keep])
-P(subprocess.run('tail -c 3000 /content/globs.log; echo; tail -12 /content/ftp.log',shell=True,capture_output=True,text=True).stdout); P('DNZPEND')
+P(subprocess.run('grep -v HEAD /content/globs.log | tail -c 7000; echo; grep COL /content/ftp.log; tail -3 /content/ftp.log; ps aux | grep -E "globs|ftp.py" | grep -v grep | wc -l',shell=True,capture_output=True,text=True).stdout); P('CHKEND')
