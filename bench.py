@@ -27,7 +27,7 @@ sp=SamplingParams(temperature=0.0,max_tokens=3000,repetition_penalty=1.03)
 t=time.time(); o=llm.chat(ms,sp,**({'chat_template_kwargs':ctk} if ctk else {})); dt=time.time()-t
 from rapidfuzz.distance import Levenshtein as L
 def cl(s):
-    s=re.sub(r'<[^>]+>',' ',s); s=re.sub(r'[*_#|`]',' ',s).lower().replace('&','and'); s=re.sub(r"[^a-z0-9 ]",' ',s.replace('\n',' ')); return re.sub(r'\s+',' ',s).strip()
+    s=re.sub(r'\[[^\]a-z]{2,60}\]',' ',s); s=re.sub(r'<[^>]+>',' ',s); s=re.sub(r'[*_#|`]',' ',s).lower().replace('&','and'); s=re.sub(r"[^a-z0-9 ]",' ',s.replace('\n',' ')); return re.sub(r'\s+',' ',s).strip()
 R=[]; ne=nc=we=wc=hit=tot=0; ntok=0
 import collections
 for p,x in zip(P,o):
