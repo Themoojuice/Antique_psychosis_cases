@@ -12,4 +12,6 @@ if not os.path.exists('/content/hold') and not sh("pgrep -f 'python /content/wb/
 print(sh('date; grep -h -E "Error|failed|concurrency|KV cache" /content/reader.log | tail -4 | cut -c1-300; tail -n 2 /content/reader.log | cut -c1-250; nvidia-smi | grep "MiB /"; ls /content/read | wc -l; find /content/read -name "*.txt" | wc -l')[-3000:])
 exec(open("/content/wb/scan.py").read())
 scan()
-if os.path.exists('/content/wb/extra.py'): exec(open('/content/wb/extra.py').read())
+try: exec(open('/content/wb/extra.py').read())
+except Exception:
+    import traceback; print(traceback.format_exc()[-700:])
