@@ -1,16 +1,25 @@
-exec(open('/content/wb/lib.py').read())
-import pathlib, csv, subprocess
-csv.field_size_limit(10**9); H=pathlib.Path('/content/h')
-if not os.path.exists('/content/glob.log'): subprocess.Popen('nohup python /content/wb/glob_dl.py > /content/glob.log 2>&1 &',shell=True)
-z=zipfile.ZipFile(H/'HMS_NHS.zip'); P(z.read('HMS_NHS_data/README.txt').decode()[:6800])
-for n in ('HMS_NHS','HMS_NHS_2'):
-    z=zipfile.ZipFile(H/(n+'.zip')); c=collections.Counter(); ex={}; subj=set()
-    with z.open('HMS_NHS_data/classifications.csv') as fh:
-        for row in csv.DictReader(io.TextIOWrapper(fh,'utf-8',errors='replace')):
-            w=row['workflow_name']; c[w]+=1
-            if w not in ex or (c[w]==40): ex[w]=(row['subject_ids'],row['subj.filename'],row['annotations'][:700])
-            subj.add(row['subject_ids'])
-    P('=====',n,'subjects',len(subj)); 
-    for w,k in c.most_common(): P(w,k,ex[w])
-P(subprocess.run('tail -2 /content/glob.log',shell=True,capture_output=True,text=True).stdout)
-P('PROBE5END')
+exec(open('/content/wb/hms.py').read())
+import pickle,subprocess
+if not os.path.exists('/content/h/hms.pkl'):
+    rows,meta=run(); pickle.dump((rows,meta),open('/content/h/hms.pkl','wb'))
+rows,meta=pickle.load(open('/content/h/hms.pkl','rb'))
+n=0; T=[]
+for f,p in rows.items():
+    for i,cs in p.items():
+        d={c:best(v) for c,v in cs.items() if v}
+        T.append((f,i,d))
+P('pages',len(rows),'rows',len(T),'with complaint',sum('complaint' in d for _,_,d in T),'with name',sum('name' in d for _,_,d in T))
+pickle.dump(T,open('/content/h/hms_T.pkl','wb'))
+cc=collections.Counter(c for _,_,d in T for c in d); P(cc)
+y=collections.Counter()
+for f,i,d in T:
+    if 'complaint' in d and 'entry' in d: y[(yr(d['entry'][0]) or 0)//10*10]+=1
+P('by decade',sorted(y.items()))
+W=re.compile(r"insan|mani[ac]|\bmania|lunac|lunat|\bmad|melanch|melenc|deliri|\bd\.?\s?t\.?s?\b|dement|mental|hypochon|epilep|hyster|\bfits?\b|convuls|nerv|soften|general paral|g\.?p\.?i|suicid|throat|alcohol|inebri|drunk|imbec|idiot|catalep|hallucin|delusion|brain|cerebr|neurasth|shell|nostalg|home\s?sick|sun\s?stroke|chorea|temulen|excite|depress|hysteric|trance|stupor|catat|paranoi|wander|intemper",re.I)
+cp=collections.Counter()
+for f,i,d in T:
+    if 'complaint' in d and W.search(d['complaint'][0]): cp[d['complaint'][0].lower()]+=1
+P('distinct psych-like complaints',len(cp),'total',sum(cp.values()))
+P(cp.most_common(400))
+P(subprocess.run('tail -1 /content/glob.log; du -sh /content/glob',shell=True,capture_output=True,text=True).stdout)
+P('HMSEND')

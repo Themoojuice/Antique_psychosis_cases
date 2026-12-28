@@ -17,3 +17,7 @@ def tx(r,n=300):
     return f"{r.status_code} {ct[:30]} len {len(r.content)} | "+re.sub(r'\s+',' ',re.sub(r'<(script|style)[^>]*>.*?</\1>','',b,flags=re.S))[:n]
 def done(name): 
     print(name+' END',flush=True)
+import gzip,base64
+def ship(name,obj):
+    s=base64.b64encode(gzip.compress(json.dumps(obj,ensure_ascii=False).encode())).decode()
+    print(f'<<{name}|{len(s)}|{s}>>',flush=True)
