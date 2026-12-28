@@ -1,20 +1,22 @@
-# which scanned handwritten volumes there are, by collection, with page counts and dates
-ALL=json.load(open('/content/h/ia_logs.json'))
-HW={'newbedfordwhalingmuseumlogbooksandjournals','providencepublicnicholson','newbedfordfreemaritimelogbooksandjournals','nantucket-historical-association','pemlogbooks','marthasvineyardmuseum','essexlogbook','mmmlibrary','newbedfordwhalingmuseummanuscripts','ussconstitutionmuseum'}
-MAD=re.compile(r"insan|lunat|derang|craz|madness|\bmad\b|mental|deliri|hallucin|maniac|raving|melanch|\bfits?\b|epilep|suicid|straight jacket|strait",re.I)
-SICK=re.compile(r"sick|died|death|irons|flogg|mutin|overboard|fight|desert|drunk|scurvy",re.I)
-H=[]
-for k,x in ALL.items():
-    c=x.get('collection'); c=[c] if isinstance(c,str) else (c or [])
-    h=[z for z in c if z in HW]
-    if not h: continue
-    d=x.get('description') or ''; d=' '.join(d) if isinstance(d,list) else d; d=re.sub(r'<[^>]+>',' ',d)
-    t=str(x.get('title')); y=re.findall(r'\b1[6-9]\d\d\b',t+' '+str(x.get('date'))+' '+str(x.get('year')))
-    H.append(dict(id=k,title=t,col=h[0],pages=int(x.get('imagecount') or 0),y0=min(y) if y else '',y1=max(z for z in y if z<'1930') if [z for z in y if z<'1930'] else '',note=len(d),mad=bool(MAD.search(d)),sick=len(SICK.findall(d)),d=d))
-json.dump(H,open('/content/h/hw.json','w'))
-P('handwritten volumes',len(H),'pages',sum(h['pages'] for h in H),'no page count',sum(1 for h in H if not h['pages']))
-P(collections.Counter(h['col'] for h in H)); P('decade',sorted(collections.Counter(h['y0'][:3]+'0' for h in H).items()))
-P('note length 0-50, 50-300, 300-1000, 1000+',[sum(1 for h in H if a<=h['note']<b) for a,b in ((0,50),(50,300),(300,1000),(1000,10**9))],'mad in note',sum(h['mad'] for h in H))
-for col in HW:
-    z=[h for h in H if h['col']==col][:3]
-    for h in z: P(col[:18],'|',h['id'],'|',h['title'][:110],'|',h['pages'],'|',h['y0'],'|',re.sub(r'\s+',' ',h['d'])[:160])
+# picks logbooks that nobody has flagged: 34 at random (honest yield) and 20 whose notes mention trouble but not madness
+import random
+H=json.load(open('/content/h/hw.json'))
+def leaves(k):
+    try:
+        m=G(f'https://archive.org/metadata/{k}',timeout=60)[0].json(); sv,di=m['server'],m['dir']
+        r=G(f'https://{sv}/BookReader/BookReaderJSIA.php',params={'id':k,'itemPath':di,'server':sv,'format':'json'},timeout=60)[0].json()
+        D=r['data']['brOptions']['data']; n=sum(len(x) for x in D); return n
+    except Exception as e: return int((m.get('metadata') or {}).get('imagecount') or 0) if 'm' in dir() else 0
+bad=re.compile(r'account ?book|financial|receipt|\bledger|invoice|letter ?book|acount|bills|papers|records|crew list|autobiograph|correspondence|yacht|port of|scrapbook|recipe|account of|accounts',re.I)
+E=[h for h in H if not h['mad'] and '1780'<=h['y0']<='1925' and not bad.search(h['title']) and h['col']!='essexlogbook']
+P('eligible',len(E)); rnd=random.Random(28122026); R1=rnd.sample(E,34); ids={h['id'] for h in R1}
+tr=re.compile(r"irons|flogg|mutin|overboard|\bfight|drunk|refus\w+ duty|sick\w*|\bill\b|died|death|punish|strange|quarrel|knife|attack",re.I)
+E2=sorted([h for h in E if h['id'] not in ids],key=lambda h:-len({m.lower() for m in tr.findall(h['d'])})); R2=E2[:20]
+with ThreadPoolExecutor(8) as ex: N=dict(zip([h['id'] for h in R1+R2],ex.map(leaves,[h['id'] for h in R1+R2])))
+for tag,R_,fn in (('random',R1,'030_random.json'),('trouble',R2,'031_trouble.json')):
+    J=[]
+    for h in R_:
+        n=N[h['id']] or h['pages'] or 0; J+=[[h['id'],k] for k in range(2,min(n,520))]
+        P(tag,'|',h['id'],'|',re.sub(r'[\[\]]','',h['title'])[:90],'|',h['y0'],'|',n,'|',sorted({m.lower() for m in tr.findall(h['d'])})[:8] if tag=='trouble' else '')
+    pathlib.Path('/content/jobs/'+fn).write_text(json.dumps(J)); P(tag,'pages',len(J))
+json.dump(dict(random=[h['id'] for h in R1],trouble=[h['id'] for h in R2],pages=N),open('/content/h/blind.json','w'))
