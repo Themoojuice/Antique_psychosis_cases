@@ -450,6 +450,7 @@ def _register_answers(steps):
             m = re.findall(r'#\s*(\d+)', label); n = int(m[-1]) if m else n + 1
             if v not in (None, ''): out[n] = str(v).strip()
     walk(steps); return out
+SHORTHAND = re.compile(r"\bd\.? ?t\.?'?s?\b|\bg\.? ?p\.? ?[it]\b|\bmental|softening|hypochond|nervous debility|neurasth|shell ?shock|psychos|psycho-|general par[ae]|homesick|incoher", re.I)      # how the ward clerks wrote it
 def harvest_hospital():
     import zipfile
     csv.field_size_limit(10 ** 9); pages = {}; links = {}
@@ -472,7 +473,7 @@ def harvest_hospital():
     for page, lines in pages.items():
         for i, cols in lines.items():
             n += 1; e = {k: best(v) for k, v in cols.items()}; what, how = e.get('complaint', ''), e.get('how disposed of', '')
-            if not (PSY_ANY.search(what) or SENT_ON.search(how)): continue
+            if not (PSY_ANY.search(what) or SHORTHAND.search(what) or SENT_ON.search(how)): continue
             y = re.search(r'1[89]\d\d', e.get('date', '') or page)
             out.append(dict(collection='hospital', key=f'dreadnought {page} {i}', ref=e.get('ship', ''), date=y.group() if y else '', where=f'line {i}', name=e.get('name', ''), age=e.get('age', ''), group=next((g for g, p in LEX if p.search(what)), 'psychosis or mania'),
                             diagnosis=what or how, text='; '.join(f'{k}: {v}' for k, v in e.items()), url=f'https://www.zooniverse.org/projects/msalmon/hms-nhs-the-nautical-health-service/talk/subjects/{links[page]}'))
@@ -637,8 +638,10 @@ def harvest_west():
             with zipfile.ZipFile(z) as f: f.extractall(d)
             z.unlink()
         pages = {}
-        for p in d.rglob('*.txt'): m = re.search(r'NL-HaNA_[\d.]+_(.+?)_(\d{4})\.txt$', p.name.replace('\\', '/')); pages[(m[1], int(m[2]))] = p if m else None
-        text = {k: re.sub(r'\s+', ' ', p.read_text(encoding='utf-8', errors='replace').replace('„', '').replace('¬', '')) for k, p in pages.items() if p}; total += len(text)
+        for p in d.rglob('*.txt'):
+            m = re.search(r'NL-HaNA_[\d.]+_(.+?)_(\d{4})\.txt$', p.name.replace('\\', '/'))
+            if m: pages[(m[1], int(m[2]))] = p
+        text = {k: re.sub(r'\s+', ' ', p.read_text(encoding='utf-8', errors='replace').replace('„', '').replace('¬', '').replace('&amp;', '&')) for k, p in pages.items()}; total += len(text)
         for (inv, n), t in sorted(text.items()):
             m = next((m for m in words.finditer(t) if not re.search(r'[ao]lhoof|xhoof', t[max(0, m.start() - 1):m.end()], re.I)), None)
             if not m: continue
