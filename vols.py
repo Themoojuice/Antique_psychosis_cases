@@ -1,0 +1,12 @@
+# scanned logbooks whose catalogue note mentions someone's madness: (volume, what to look for, when, voyage start)
+V=[('journalofandrewh00andr','Captain Hicks insane 22 May-12 Dec 1877','1877-05','1876-10'),('andrewhicksbarko00andr_0','Captain Hicks, May-June 1877','1877-05','1876-10'),
+('stellabarkofnewb00stel_0','two insane seamen taken aboard 6 March 1866','1866-03','1864-08'),('richmondbarkofne00rich','James Fairbanks temporarily insane 28 Jan 1858; tremors 8 May 1858','1858-01','1857-10'),
+('benjamincummings00benj_0','man in irons insane 3 Jan 1872; another overboard 12 Aug 1872','1872-01','1871-06'),('lancerbarkofnewb00lanc','fourth mate fits Sept 1883; Chilean seaman insane 6 Nov 1883','1883-11','1882-06'),
+('fenelonshipofnew00fene','William Mullen cooper died insane 19 Sept 1848','1848-09','1847'),('35final','USS Essex mess attendant insane April 1895','1895-04','1895-02'),('mhm_maritimeheritagemn_31','USS Essex Daniel Parker to asylum July-Aug 1892','1892-08','1892-05'),
+('KWM-542','China: first mate insanity','1833','1833-07'),('ODHS-877','Telegraph/Uncas: insanity','1868','1860'),('lottiebeardschoo00lott','keeper\'s husband April-July 1885','1885-05','1885-01'),
+('logbookofabigail1831abig','crazy man flogged, bled','1832','1831-11'),('falconbarkofnewb00falc','crazy boatsteerer June-July 1876','1876-06','1875'),('helenmarbarkofne00hele_2','Charles Allen crazy 1876-77','1877','1876-07'),
+('atlasshipofnewyo00atla','mate crazy 24 Dec 1828','1828-12','1825-07'),('abbiebradfordsch00abbi_0','steward crazy drunk','','1880'),('pioneerbarkofnew00pion_0','Tom Dorry crazy, irons 21 Feb 1870','1870-02','1869-08'),
+('vcharleswmorgans00char','man gone crazy Nov 1856','1856-11','1856-09'),('odhs-97','Captain Clothier Pierce','','1863'),('KWM-741','crazy from coconut','','1836-06'),('williambayliesst00will_6','crew member crazy, irons','','1890-03'),
+('KWM-762','crewman deranged','','1842-02'),('unionbarkofnewbe00unio','overboard in fit of derangement','','1855-08'),('logbookofosceola1863osce','Charles Frances fitting mad','1863','1863-05'),
+('logbookofkathlee1871kath','man asks for protection','1874-10','1871-10'),('journalofadeline1875adel','Annabon natives Oct 1876-79','1876-10','1870-07'),('presidentbarkofn00pres','captain delirious July 1876','1876-07','1875-04'),
+('adelinegibbsbark00adel_1','man delirious 24 Sept 1876','1876-09','1875-08'),('palmettobarkofne00palm_0','captain nervous prostration 1886-88','1888-06','1886')]
