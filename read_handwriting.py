@@ -148,7 +148,7 @@ def main():
     threading.Thread(target=feed, daemon=True).start()
     from vllm import LLM, SamplingParams
     import torch
-    old_card = not torch.cuda.is_bf16_supported()
+    old_card = torch.cuda.get_device_capability()[0] < 8           # a T4, which Colab hands out when it has no L4 free
     model = LLM(model=MODEL, max_model_len=6144, gpu_memory_utilization=0.90, limit_mm_per_prompt={'image': 1}, max_num_seqs=40, **({'dtype': 'float16'} if old_card else {}))
     how = SamplingParams(temperature=0, max_tokens=1300, repetition_penalty=1.05); texts = half; done = 0; flagged = 0; t0 = time.time(); finished = 0; over = False
     print('Reading.', flush=True); FOUND.mkdir(exist_ok=True); path = FOUND / 'flagged_logbooks.csv'; old = []
