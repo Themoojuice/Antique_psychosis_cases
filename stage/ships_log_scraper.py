@@ -40,6 +40,7 @@ HARVEST, FOUND = Path('harvest'), Path('found')
 HERE = Path(__file__).resolve().parent
 SEARCH_AGAIN = False                             # set by --search-again
 HEADERS = {'User-Agent': 'Mozilla/5.0 (research; ships log psychosis project; github.com/Themoojuice/Antique_psychosis_cases)'}
+SCRIPT = {'User-Agent': 'Antique-psychosis-cases research script (non-commercial history of psychiatry; github.com/Themoojuice/Antique_psychosis_cases)'}   # for services meant for programs
 DEADLINE = None                                  # set by --minutes
 
 def out_of_time(): return DEADLINE is not None and time.time() > DEADLINE
@@ -434,7 +435,7 @@ def harvest_hospital():
     csv.field_size_limit(10 ** 9); pages = {}; links = {}
     for name in ('HMS_NHS', 'HMS_NHS_2'):
         f = HARVEST / f'{name}.zip'; HARVEST.mkdir(exist_ok=True)
-        if not f.exists(): f.write_bytes(get(DSH + name + '.zip').content)
+        if not f.exists(): f.write_bytes(get(DSH + name + '.zip', headers=SCRIPT).content)
         with zipfile.ZipFile(f) as z, z.open('HMS_NHS_data/classifications.csv') as fh:
             for r in csv.DictReader(io.TextIOWrapper(fh, 'utf-8', errors='replace')):
                 col = DSH_COLUMNS.get(r['workflow_name'][:3])
@@ -479,7 +480,7 @@ def harvest_nznews():
         got = {}
         for page in range(1, 7):
             if out_of_time(): return q, None
-            j = get('https://api.digitalnz.org/records.json', params={'text': q, 'page': page, 'per_page': 100, 'and[primary_collection][]': 'Papers Past', 'fields': 'id,title,fulltext,date,landing_url'}).json()['search']
+            j = get('https://api.digitalnz.org/records.json', params={'text': q, 'page': page, 'per_page': 100, 'and[primary_collection][]': 'Papers Past', 'fields': 'id,title,fulltext,date,landing_url'}, headers=SCRIPT).json()['search']
             for x in j['results']: got[str(x['id'])] = dict(title=x.get('title'), text=re.sub(r'\s+', ' ', x.get('fulltext') or ''), date=str((x.get('date') or [''])[0])[:10], url=x.get('landing_url'))
             if page * 100 >= j['result_count']: break
         return q, got
@@ -509,7 +510,7 @@ DIARY_WORDS = re.compile(r"\b(?:insan\w*|lunat\w*|lunac\w*|mad(?:ness|man)?\b(?!
 def harvest_volunteers():
     folder = HARVEST / 'volunteers'; folder.mkdir(parents=True, exist_ok=True); works = {}
     for c in FTP_LOGS + FTP_OTHER:
-        try: j = get('https://fromthepage.com/iiif/collection/' + c).json()
+        try: j = get('https://fromthepage.com/iiif/collection/' + c, headers=SCRIPT).json()
         except RuntimeError as e: print('   skipped', c, '-', e); continue
         for m in j.get('manifests') or [m for m in j.get('members', []) if m.get('@type') == 'sc:Manifest']: works[re.search(r'/iiif/(\d+)/', m['@id']).group(1)] = (c, m.get('label'))
     print(f'Volunteers: {len(works)} volumes and letters listed', flush=True); n = [0]
@@ -517,7 +518,7 @@ def harvest_volunteers():
         i, (c, label) = w; f = folder / f'{i}.txt'
         if not f.exists() or (SEARCH_AGAIN and c in FTP_LOGS):
             if out_of_time(): return []
-            try: f.write_text(get(f'https://fromthepage.com/iiif/{i}/export/plaintext/verbatim').text, encoding='utf-8')
+            try: f.write_text(get(f'https://fromthepage.com/iiif/{i}/export/plaintext/verbatim', headers=SCRIPT).text, encoding='utf-8')
             except RuntimeError as e:
                 if '404' in str(e): f.write_text('', encoding='utf-8')
                 return []
@@ -555,11 +556,11 @@ def harvest_voc():
     import bisect
     from collections import Counter, defaultdict
     folder = HARVEST / 'voc'; folder.mkdir(parents=True, exist_ok=True)
-    files = [x['dataFile'] for x in get('https://dataverse.nl/api/datasets/:persistentId/', params={'persistentId': 'doi:10.34894/50ZYWS'}).json()['data']['latestVersion']['files'] if x['dataFile']['filename'].endswith('.txt')]
+    files = [x['dataFile'] for x in get('https://dataverse.nl/api/datasets/:persistentId/', params={'persistentId': 'doi:10.34894/50ZYWS'}, headers=SCRIPT).json()['data']['latestVersion']['files'] if x['dataFile']['filename'].endswith('.txt')]
     print(f"Dutch East India Company: {len(files)} files, {sum(x['filesize'] for x in files) / 1e9:.1f} GB. The first run downloads them all", flush=True)
     def fetch(x):
         p = folder / x['filename']
-        if not out_of_time() and not (p.exists() and p.stat().st_size): p.write_bytes(get(f"https://dataverse.nl/api/access/datafile/{x['id']}").content)
+        if not out_of_time() and not (p.exists() and p.stat().st_size): p.write_bytes(get(f"https://dataverse.nl/api/access/datafile/{x['id']}", headers=SCRIPT).content)
         return []
     with ThreadPoolExecutor(8) as ex: list(ex.map(lambda x: _safe(fetch, x), files))
     if subprocess.run('which rg', shell=True, capture_output=True).returncode: subprocess.run('apt-get -qq install -y ripgrep', shell=True, capture_output=True)   # a fast text searcher
