@@ -27,7 +27,7 @@ def prep(v,n):
     o=io.BytesIO(); im.save(o,'JPEG',quality=88); return 'data:image/jpeg;base64,'+base64.b64encode(o.getvalue()).decode()
 def main():
     from vllm import LLM,SamplingParams
-    llm=LLM(model=MODEL,max_model_len=8192,gpu_memory_utilization=0.90,limit_mm_per_prompt={'image':1},trust_remote_code=True,max_num_seqs=24)
+    llm=LLM(model=MODEL,max_model_len=8192,gpu_memory_utilization=0.88,limit_mm_per_prompt={'image':1},trust_remote_code=True,max_num_seqs=16)
     sp=SamplingParams(temperature=0.0,max_tokens=1400,repetition_penalty=1.05)
     ex=ThreadPoolExecutor(12); n0=0; t0=time.time(); print('READY',flush=True)
     while True:
