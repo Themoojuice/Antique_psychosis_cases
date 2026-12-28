@@ -1,15 +1,7 @@
-import json,gzip,base64,re,os,sys,subprocess,importlib.util
-def ship(n,o):
-    b=base64.b64encode(gzip.compress(json.dumps(o,ensure_ascii=False).encode())).decode(); print(f'<<{n}|{len(b)}|{b}>>',flush=True)
-sh=lambda c:subprocess.run(c,shell=True,capture_output=True,text=True).stdout
-os.chdir('/content/shiptest'); sys.path.insert(0,'/content/shiptest')
-import ships_log_scraper as S
-S.SEARCH_AGAIN=False; S.EVERYTHING=False; S.DEADLINE=None
-import csv
-known={r['id'] for r in csv.DictReader(open('/content/shiptest/data/catalogue_records.csv',encoding='utf-8'))}
-recs=S.harvest_catalogue(); new=[r for r in recs if r['id'] not in known]; print(len(recs),'records,',len(new),'not in the list before')
-F=S.flag_catalogue(recs); ship('newcat',dict(new=new,flag=F))
-for r in new: print(r['ref'],'|',r['date'],'|',' '.join(r['paras'])[:260].replace('\n',' '))
-print('FLAGGED',len(F))
-for f in F: print('*',f['key'],'|',f['date'],'|',f['diagnosis'],'|',f['text'][:300])
-print(sh('tail -n 2 /content/reader.log | cut -c1-250; find /content/read -name "*.txt" | wc -l'))
+import glob,re,os
+V=[d for d in glob.glob('/content/shiptest/harvest/**/journalofadeline1875adel*',recursive=True)+glob.glob('/content/read/journalofadeline1875adel')+glob.glob('/content/read/adelinegibbsbark00adel_1')+glob.glob('/content/shiptest/harvest/**/adelinegibbsbark00adel_1*',recursive=True)]; print(V)
+for d in V:
+    fs=sorted(glob.glob(d+'/*.txt')) if os.path.isdir(d) else [d]; print(d,len(fs))
+    for f in fs:
+        t=open(f,encoding='utf-8',errors='replace').read()
+        for m in re.finditer(r'G[oa]m[eo][zs]|4th mate|fourth mate|4 mate|Annab|May 2[5-9]',t,re.I): print('  ',os.path.basename(f)[-9:],'|',re.sub(r'\s+',' ',t[max(0,m.start()-160):m.end()+240]))
