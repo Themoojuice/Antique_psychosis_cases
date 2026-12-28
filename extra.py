@@ -1,4 +1,6 @@
-import re,glob,json,os,pathlib
+import re,glob,json,os,pathlib,base64,gzip
+def ship(n,o):
+    b=base64.b64encode(gzip.compress(json.dumps(o,ensure_ascii=False).encode())).decode(); print(f'<<{n}|{len(b)}|{b}>>',flush=True)
 def grep(v,pat,w=200,a=0,b=9999,cap=60):
     n=0
     for f in sorted(glob.glob(f'/content/read/{v}/*.txt')):
@@ -9,14 +11,9 @@ def grep(v,pat,w=200,a=0,b=9999,cap=60):
             if m.start()-last<w: continue
             last=m.start(); n+=1
             if n<=cap: print(f'{v[:16]} n{k}: ...'+x[max(0,m.start()-w):m.end()+w])
-def index(v,a,b,s=1,c=110):
-    for k in range(a,b,s):
-        p=pathlib.Path(f'/content/read/{v}/{k:04d}.txt')
-        if p.exists(): print(v[:12],k,'|',re.sub(r'\s+',' ',p.read_text())[:c])
-def full(v,a,b):
-    for k in range(a,b):
-        p=pathlib.Path(f'/content/read/{v}/{k:04d}.txt')
-        if p.exists(): print(f'## {v[:12]} {k}: '+re.sub(r'<[^>]+>|\s+',' ',p.read_text()))
-J=json.load(open('/content/jobs/030_random.json')); RV=sorted({v for v,n in J}); print('random volumes',len(RV),'pages',len(J),'read',sum(1 for v,n in J if os.path.exists(f'/content/read/{v}/{n:04d}.txt')))
-print('=== kathleen after'); print([int(f[-8:-4]) for f in sorted(glob.glob('/content/read/logbookofkathlee1871kath/*.txt')) if int(f[-8:-4])>240][-40:]); grep('logbookofkathlee1871kath',r'\bJohn\b|Suer|Surm|Suar|Serm|confine|crazy|insane',110,241,300)
-P=sorted(int(f[-8:-4]) for f in glob.glob('/content/read/odhs-97/*.txt')); print('=== peirce',len(P),P[-1])
+for q in sorted(glob.glob('/content/jobs/*.json')):
+    J=json.load(open(q)); print(os.path.basename(q),len(J),'pages,',sum(1 for v,n in J if os.path.exists(f'/content/read/{v}/{int(n):04d}.txt')),'read')
+print('=== kathleen after'); print([int(f[-8:-4]) for f in sorted(glob.glob('/content/read/logbookofkathlee1871kath/*.txt')) if int(f[-8:-4])>255])
+grep('logbookofkathlee1871kath',r'Sue?r|Suar|Serm|Shurm|Surem|confine|crazy|insane|sick man|off duty|out of his',130,232,400)
+ship('peirce',{f[-8:-4]:open(f).read() for f in sorted(glob.glob('/content/read/odhs-97/*.txt'))})
+ship('kathleen',{f[-8:-4]:open(f).read() for f in sorted(glob.glob('/content/read/logbookofkathlee1871kath/*.txt')) if int(f[-8:-4])>222})
