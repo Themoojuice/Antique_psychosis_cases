@@ -1,28 +1,21 @@
-# every scanned logbook and sea journal on the Internet Archive, with its page count and what the cataloguer said
-exec(open('/content/wb/lib.py').read())
-F='identifier,title,creator,year,date,description,collection,imagecount,subject,language'
-def scrape(q):
-    cur=None; D=[]
-    while True:
-        p={'q':q,'fields':F,'count':5000}
-        if cur: p['cursor']=cur
-        r,t=G('https://archive.org/services/search/v1/scrape',params=p,timeout=120)
-        if isinstance(r,Exception) or r.status_code!=200: P('fail',tx(r)); break
-        d=r.json(); D+=d['items']; cur=d.get('cursor')
-        if not cur: break
-    return D
-Q={'logs':'mediatype:texts AND (title:(logbook OR logbooks OR "log book" OR "log of" OR journal OR diary OR journals) OR subject:(logbooks OR "Ships\' logs" OR "Logbooks" OR "whaling logbooks" OR "ship logs")) AND (subject:(whaling OR whalers OR "Seafaring life" OR "Whaling ships" OR "ship logs" OR logbooks OR "Ocean travel" OR "voyages" OR ships) OR title:(whaling OR whaleship OR "bark" OR "brig" OR "schooner" OR "ship" OR voyage OR "U.S.S." OR "USS" OR "H.M.S." OR HMS OR sloop OR frigate))',
-'essex':'mediatype:texts AND (identifier:mhm_maritimeheritagemn* OR title:("USS Essex") OR title:("U.S.S. Essex"))'}
-ALL={}
-for n,q in Q.items():
-    d=scrape(q); P(n,len(d))
-    for x in d: ALL.setdefault(x['identifier'],x)
-json.dump(ALL,open('/content/h/ia_logs.json','w'))
-C=collections.Counter()
-for x in ALL.values():
-    c=x.get('collection'); c=[c] if isinstance(c,str) else (c or [])
-    for k in c: C[k]+=1
-P(C.most_common(60))
-P('essex:'); 
-for k,x in sorted(ALL.items()):
-    if 'essex' in str(x.get('title')).lower() or 'maritimeheritagemn' in k: P(k,'|',str(x.get('title'))[:110],'|',x.get('imagecount'),'|',str(x.get('date'))[:10])
+# typed-up logbooks of USS Essex, plus every other sea item whose own text can be searched already
+ALL=json.load(open('/content/h/ia_logs.json'))
+T=[k for k,x in ALL.items() if 'ranscription' in str(x.get('title')) and 'ssex' in str(x.get('title'))]
+def text(k):
+    r,s=G(f'https://archive.org/metadata/{k}/files',timeout=60)
+    try: F=[f['name'] for f in r.json()['result']]
+    except Exception as e: return k,None,str(e)[:80]
+    t=[f for f in F if f.endswith('_djvu.txt')] or [f for f in F if f.endswith('.txt')]
+    if not t: return k,None,str(F)[:200]
+    r,s=G(f'https://archive.org/download/{k}/'+requests.utils.quote(t[0]),timeout=120)
+    return k,(r.text if not isinstance(r,Exception) else None),t[0]
+exec(open('/content/wb/scan.py').read())
+os.makedirs('/content/essex_txt',exist_ok=True)
+with ThreadPoolExecutor(5) as ex:
+    for k,t,n in ex.map(text,T):
+        if not t: P('no text',k,n); continue
+        open(f'/content/essex_txt/{k}.txt','w').write(t); x=re.sub(r'\s+',' ',t); P('==',k,len(x)); last=-999
+        for m in LEX.finditer(x):
+            if m.start()-last<150: continue
+            if re.fullmatch(r'over ?board|in irons|confin|spirits? (of|appear)|jump(ed|t)? over',m[0],re.I): continue
+            last=m.start(); P('  ',x[max(0,m.start()-150):m.end()+170])
