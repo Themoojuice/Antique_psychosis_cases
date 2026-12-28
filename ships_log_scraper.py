@@ -18,6 +18,7 @@ Read from end to end in December 2026, so skipped unless you ask (--everything, 
     navy        naval-history.net: Royal Navy logs, 1914-22
     whaling     whalinghistory.org: 35 whaling logbooks and the Dennis Wood shipping ledgers
     books       about 900 out-of-copyright voyage books from Project Gutenberg and the Internet Archive (data/books.csv)
+    trials      Old Bailey, London, 1674-1913: every trial, typed up in full. Sailors who went mad, sworn to by their shipmates (0.3 GB)
     voyages     State Library of Queensland: every convict on every transport from England (for the denominators)
 
 Scanned handwriting that nobody has typed up is the other half of the work: see read_handwriting.py.
@@ -687,8 +688,42 @@ def harvest_diaries():
     print(f'South Australian diaries: {len(out)} passages flagged'); return out
 
 # ----------------------------------------------------------------------------------------------------------------------
+# 13. Old Bailey Proceedings, 1674-1913: the project's own open dataset (University of Sheffield, CC BY-NC 4.0)
+# ----------------------------------------------------------------------------------------------------------------------
+TRIAL_MAD = re.compile(r"\b(insan\w*|lunat\w*|lunac\w*|derang\w*|(?:of )?unsound mind|madness|mad ?man|(?:gone|went|was|quite|raving|like|completely|thought him) mad|out of his (?:mind|senses|head)|not in his (?:right )?(?:mind|senses)|delusions?|hallucinat\w*|melanchol\w*|deliri\w*|(?:mono)?mania\w*|"
+                       r"asylum|epilep\w*|raving|imbecil\w*|strange in his \w+|wrong in his (?:mind|head)|bewitch\w*)\b", re.I)
+TRIAL_SEA = re.compile(r"\b(ship|vessel|barque|bark|brig|schooner|steamer|steamship|ss\.|chief mate|second mate|first mate|seam[ae]n|sailors?|voyage|on board|aboard|crew|forecastle|mariner|boatswain|high seas|at sea|bound for|bound to|bunk|sailed|lascars?|man-of-war|marines?|stoker|royal navy)\b", re.I)
+TRIAL_HINT = ('insan', 'lunat', 'lunac', 'derang', 'unsound', 'madness', 'madman', ' mad ', ' mad,', 'delusion', 'hallucin', 'melanchol', 'deliri', 'mania', 'asylum', 'epilep', 'raving', 'of his mind', 'of his senses', 'bewitch')
+def _trials_in(job):
+    path, name = job; import zipfile
+    out = []; x = zipfile.ZipFile(path).read(name).decode('utf-8', 'replace')
+    for d in x.split('<div1 ')[1:]:
+        head, _, body = d.partition('>')
+        if 'trialAccount' not in head: continue
+        low = body.lower(); found = 'noncomposmentis' in low or 'value="insan' in low
+        if not found and not any(h in low for h in TRIAL_HINT): continue
+        i = re.search(r'id="([^"]+)"', head)[1]; t = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', ' ', body))).strip(); mad = list(TRIAL_MAD.finditer(t)); sea = [m.group(0).lower() for m in TRIAL_SEA.finditer(t)]
+        if not (found and len(sea) >= 3 or len(mad) >= 2 and len(sea) >= 8 and len(set(sea)) >= 4 and TRIAL_SEA.search(t[:1500])): continue
+        spans = [[0, 260]]
+        for m in mad:
+            a, b = max(0, m.start() - 160), m.end() + 240
+            if a <= spans[-1][1] + 40: spans[-1][1] = max(spans[-1][1], b)
+            else: spans.append([a, b])
+        out.append(dict(collection='trials', key='ob ' + i, ref='Old Bailey Proceedings', date=f'{i[1:5]}-{i[5:7]}-{i[7:9]}', where='', name='', age='', group='trial', diagnosis=mad[0].group(0) if mad else 'insane (verdict)', text=' ... '.join(t[a:b] for a, b in spans)[:2700] + ' ... ' + t[-260:], url='https://www.oldbaileyonline.org/record/' + i))
+    return out
+def harvest_trials():
+    import zipfile
+    from multiprocessing import Pool
+    HARVEST.mkdir(exist_ok=True); z = HARVEST / 'oldbailey.zip'
+    if not z.exists():
+        print('Old Bailey: downloading 0.3 GB', flush=True); z.write_bytes(get('https://ndownloader.figshare.com/files/7979134', headers=SCRIPT, timeout=600).content)
+    names = [n for n in zipfile.ZipFile(z).namelist() if n.endswith('.xml') and 'sessionsPapers' in n]
+    with Pool() as pool: out = [x for r in pool.imap(_trials_in, [(z, n) for n in names], chunksize=16) for x in r]
+    print(f'Old Bailey: {len(names)} sessions, {len(out)} trials flagged'); return out
+
+# ----------------------------------------------------------------------------------------------------------------------
 JOBS = {'whaling': harvest_whaling, 'voyages': harvest_voyages, 'typed': harvest_typed, 'navy': harvest_navy, 'books': harvest_books, 'volunteers': harvest_volunteers, 'nznews': harvest_nznews,
-        'hospital': harvest_hospital, 'diaries': harvest_diaries, 'catalogue': lambda: flag_catalogue(harvest_catalogue()), 'voc': harvest_voc, 'west': harvest_west}
+        'hospital': harvest_hospital, 'diaries': harvest_diaries, 'catalogue': lambda: flag_catalogue(harvest_catalogue()), 'voc': harvest_voc, 'west': harvest_west, 'trials': harvest_trials}
 FIELDS = ['collection', 'key', 'ref', 'date', 'where', 'name', 'age', 'group', 'diagnosis', 'text', 'url', 'lat', 'lon']
 
 def save(path, rows):

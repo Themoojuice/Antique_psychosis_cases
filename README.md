@@ -1,8 +1,8 @@
 # Antique psychosis cases
 
-People who went mad at sea, or at the far end of a sea voyage, between 1503 and 1922. They come out of naval surgeons' journals, ships' logs, hospital registers, newspapers, and the papers of the Dutch East and West India Companies.
+People who went mad at sea, or at the far end of a sea voyage, between 1503 and 1922. They come out of naval surgeons' journals, ships' logs, hospital registers, trials, newspapers, and the papers of the Dutch East and West India Companies.
 
-**4,199 cases. 1,313 of them probable or clear psychosis.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
+**4,220 cases. 1,328 of them probable or clear psychosis.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Themoojuice/Antique_psychosis_cases/blob/main/ships_log_scraper.ipynb)
 
@@ -42,6 +42,7 @@ People who went mad at sea, or at the far end of a sea voyage, between 1503 and 
 | Typed journals of female convict ships | 106 | 26 | read in full |
 | Scanned whaling and naval logbooks | 34 | 21 | 37 volumes read by machine so far |
 | Emigrant diaries and letters | 22 | 4 | typed up by libraries and volunteers |
+| Trials at the Old Bailey, 1674 to 1913 | 21 | 15 | sworn evidence, typed up in full |
 | Everything else | 218 | 93 | voyage books, naval logs, typed whaling logs, court martials |
 
 As far as Claude can find, nobody has searched the Dutch papers for madness before.
@@ -93,6 +94,7 @@ To search more books, add a line to `data/books.csv`. To read more logbooks, add
 - Dutch East India Company: [GLOBALISE](https://doi.org/10.34894/50ZYWS), machine transcriptions, CC0. Dutch West India Company, Guinea, Suriname, Berbice, Demerara, Essequibo and the islands: [Liesbeth Keijser and the National Archives of the Netherlands](https://zenodo.org/records/11209325), CC BY 4.0.
 - Scanned logbooks: [Internet Archive](https://archive.org/), from the New Bedford Whaling Museum, the Providence and New Bedford public libraries, the Nantucket Historical Association, the Phillips Library, the Maine Maritime Museum and others.
 - New Zealand newspapers: [Papers Past](https://paperspast.natlib.govt.nz/), National Library of New Zealand.
+- Trials: Old Bailey Online XML Data, [University of Sheffield](https://orda.shef.ac.uk/articles/dataset/Old_Bailey_Online_XML_Data/4775434), CC BY-NC 4.0: for non-commercial use only.
 - Emigrant diaries: [State Library of South Australia](https://www.slsa.sa.gov.au/). Other diaries, logs and letters: volunteers on [FromThePage](https://fromthepage.com/).
 - [Female Convicts Research Centre](https://femaleconvicts.org.au/convict-ships/convict-ship-records): typed transcripts by its volunteers, for educational or non-commercial use. They were read in full and none of their text is copied here. Please keep the same terms for anything built on those cases.
 - British Convict Transportation Registers, State Library of Queensland, and the names index of Libraries Tasmania, both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -32,7 +32,7 @@ Ordinary fevers with a line about delirium are left out.
 | `followup` | What became of them afterwards. Full list with sources in `data/followup.csv`. |
 | `detail` | How much the source gives. A: daily notes. B: a paragraph. C: a line or two. |
 | `coded_by` | `read`: Claude read the entry and scored it. `rule`: scored automatically from the diagnosis alone (plain epilepsy, hysteria, drink, fever and marine discharge entries). `machine`: drafted by the small language model in the Colab notebook, and seen by nobody. `checked`: a machine row that somebody has marked as right. No human has checked the first two kinds yet either. |
-| `sources`, `url` | National Archives reference and folio, transcript and page, or log and date. The Dutch papers give the archive, the inventory number and the scan. `book:` marks a published memoir or history, often written years later: weaker evidence than a surgeon's journal. `second-hand:` and `LEAD, unchecked:` are weaker still. |
+| `sources`, `url` | National Archives reference and folio, transcript and page, or log and date. The Dutch papers give the archive, the inventory number and the scan. `book:` marks a published memoir or history, often written years later: weaker evidence than a surgeon's journal. `second-hand:` and `LEAD, unchecked:` are weaker still. `trial:` is sworn evidence at the Old Bailey. |
 
 ## Psychosis score
 
@@ -83,6 +83,8 @@ Methods are not recorded anywhere. In `data/catalogue_entries.csv`, 30 entries h
 
 **Dutch company papers.** The handwriting had already been read by machine: by the GLOBALISE project for the East India Company (4.8 million pages) and by the National Archives of the Netherlands for the West India Company (1 million). Claude searched every page for old Dutch words for madness in their many spellings (*krankzinnig, uitzinnig, dol, razend, ijlhoofdig, zinneloos, van zijn zinnen beroofd* and so on), read what turned up, and followed names through neighbouring pages and years. Some of the best pages were also read by eye from the scans. Most cases rest on the machine's text.
 
+**Trials.** Every trial at the Old Bailey from 1674 to 1913, in the project's own open dataset. The ones with a word for madness and several for ships were looked at. Sailors who fell ill ashore were left out.
+
 **Seamen's hospital registers.** All 200,751 admissions were sorted by diagnosis and by how the patient left. Fits, drink and delirium were coded by rule. Everything that mentions insanity, an asylum or a strange state of mind was read.
 
 **Scanned logbooks.** A reading model ([LightOnOCR](https://huggingface.co/lightonai/LightOnOCR-3-4B)) turns the page into text and gets about four long words in five right. That is good enough to find a page and not good enough to quote from. Every page that it flagged was read, and the strongest cases were also compared with the scan by eye.
@@ -103,4 +105,5 @@ Methods are not recorded anywhere. In `data/catalogue_entries.csv`, 30 entries h
 - **The scanned logbooks read so far were picked because their catalogue entries mention trouble.** Don't work out a rate from them. The random sample (one case in 3,165 pages) is the honest number.
 - **Convict numbers cover sailings from England only.** Irish sailings are in the journals but not in those registers.
 - **Books remember the dramatic ones.** Leave them out of any rate.
+- **A trial needs a crime.** The Old Bailey cases are nearly all violent, and people with psychosis mostly aren't. They are the best told cases here and the least typical.
 - **Women's journals were read in full and men's mostly were not**, so don't compare the sexes without allowing for it.
