@@ -19,6 +19,6 @@ def full(v,a,b):
         if p.exists(): print(f'## {v[:12]} {k}: '+re.sub(r'<[^>]+>|\s+',' ',p.read_text()))
 print('=== 877'); full('ODHS-877',187,189)
 D=json.load(open('/content/h/ia_logs.json')); D=D if isinstance(D,dict) else {x['identifier']:x for x in D}
-for v in ('atlasshipofnewyo00atla','fenelonshipofnew00fene','ODHS-877','palmettobarkofne00palm_0','odhs-97'):
+for v in [k for k in ('atlasshipofnewyo00atla','fenelonshipofnew00fene','ODHS-877','palmettobarkofne00palm_0','odhs-97') if k in D or print('not listed',k)]:
     d=D[v].get('description'); d=' '.join(d) if isinstance(d,list) else str(d); print('##',v,D[v].get('imagecount'),re.sub(r'\s+',' ',d))
 print([ (k,x.get('title')) for k,x in D.items() if 'solomon saltus' in str(x).lower() or ('louisa' in str(x.get('title')).lower() and '1828' in str(x))])
