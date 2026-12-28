@@ -2,11 +2,18 @@
 import random
 H=json.load(open('/content/h/hw.json'))
 def leaves(k):
+    n=0
     try:
-        m=G(f'https://archive.org/metadata/{k}',timeout=60)[0].json(); sv,di=m['server'],m['dir']
-        r=G(f'https://{sv}/BookReader/BookReaderJSIA.php',params={'id':k,'itemPath':di,'server':sv,'format':'json'},timeout=60)[0].json()
-        D=r['data']['brOptions']['data']; n=sum(len(x) for x in D); return n
-    except Exception as e: return int((m.get('metadata') or {}).get('imagecount') or 0) if 'm' in dir() else 0
+        d=G(f'https://iiif.archive.org/iiif/{k}/manifest.json',timeout=90)[0].json(); n=len(d.get('items') or (d.get('sequences') or [{}])[0].get('canvases') or [])
+    except Exception as e: pass
+    if not n:
+        try:
+            m=G(f'https://archive.org/metadata/{k}',timeout=60)[0].json(); n=int(m['metadata'].get('imagecount') or 0)
+            if not n:
+                sd=[f['name'] for f in m['files'] if f['name'].endswith('_scandata.xml') or f['name']=='scandata.xml']
+                if sd: x=G(f'https://archive.org/download/{k}/'+requests.utils.quote(sd[0]),timeout=60)[0].text; n=len(re.findall('<page ',x))
+        except Exception as e: pass
+    return n
 bad=re.compile(r'account ?book|financial|receipt|\bledger|invoice|letter ?book|acount|bills|papers|records|crew list|autobiograph|correspondence|yacht|port of|scrapbook|recipe|account of|accounts',re.I)
 E=[h for h in H if not h['mad'] and '1780'<=h['y0']<='1925' and not bad.search(h['title']) and h['col']!='essexlogbook']
 P('eligible',len(E)); rnd=random.Random(28122026); R1=rnd.sample(E,34); ids={h['id'] for h in R1}
