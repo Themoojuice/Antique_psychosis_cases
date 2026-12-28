@@ -2,22 +2,32 @@
 """
 SHIPS' LOG PSYCHOSIS SCRAPER
 ============================
-Searches six open collections of ships' records for madness, fits, melancholy and delirium, and lists what it finds.
+Searches open collections of ships' records for madness, fits, melancholy and delirium, and lists whatever nobody has read yet.
 
-    catalogue   UK National Archives: every naval surgeon's journal, plus Admiralty letters and marine records
+Still growing, so searched every time (new material only):
+    volunteers  FromThePage: logs, sea diaries and colonial letters that volunteers are typing up (16,500 volumes and letters so far)
+    catalogue   UK National Archives: naval surgeons' journals, Admiralty letters and marine records added since December 2026
+
+Read from end to end in December 2026, so skipped unless you ask (--everything, or --only and its name):
+    voc         Dutch East India Company, 1602-1799: 4.8 million scans of handwriting, read by machine by the GLOBALISE project (6.3 GB)
+    hospital    Dreadnought Seamen's Hospital, London: 200,000 admissions, 1826-1930, typed up by volunteers
+    nznews      New Zealand newspapers, 1839-1922 (Papers Past)
     typed       Female Convicts Research Centre: typed transcripts of surgeons' journals on convict ships
     navy        naval-history.net: Royal Navy logs, 1914-22
     whaling     whalinghistory.org: 35 whaling logbooks and the Dennis Wood shipping ledgers
     books       about 900 out-of-copyright voyage books from Project Gutenberg and the Internet Archive (data/books.csv)
     voyages     State Library of Queensland: every convict on every transport from England (for the denominators)
 
+Scanned handwriting that nobody has typed up is the other half of the work: see read_handwriting.py.
+
 In Google Colab:
-    !python ships_log_scraper.py                    # everything. Allow about two hours
-    !python ships_log_scraper.py --minutes 20       # stop after 20 minutes
-    !python ships_log_scraper.py --only whaling     # just one collection
+    !python ships_log_scraper.py                    # what is new. A few minutes
+    !python ships_log_scraper.py --only whaling     # one collection, from the beginning
+    !python ships_log_scraper.py --everything       # all of it again, as a check. Allow three hours
 
 You can stop it and start it again: it remembers what it has already downloaded (folder "harvest").
 Results go in the folder "found". The one to open first is found/new_finds.csv: passages that nobody has read yet.
+Then draft_rows.py turns them into rows of the master table.
 
 The typed transcripts belong to the Female Convicts Research Centre and are for educational or non-commercial use.
 Keep their text in your own session: do not upload it to a public place.
@@ -38,7 +48,8 @@ except ImportError:
 
 HARVEST, FOUND = Path('harvest'), Path('found')
 HERE = Path(__file__).resolve().parent
-SEARCH_AGAIN = False                             # set by --search-again
+SEARCH_AGAIN = True                              # look for material added since the last time
+EVERYTHING = False                               # set by --everything
 HEADERS = {'User-Agent': 'Mozilla/5.0 (research; ships log psychosis project; github.com/Themoojuice/Antique_psychosis_cases)'}
 SCRIPT = {'User-Agent': 'Antique-psychosis-cases research script (non-commercial history of psychiatry; github.com/Themoojuice/Antique_psychosis_cases)'}   # for services meant for programs
 DEADLINE = None                                  # set by --minutes
@@ -54,7 +65,7 @@ def get(url, tries=4, **kw):
     err = None
     for k in range(tries):
         try:
-            r = s.get(url, timeout=60, **kw)
+            r = s.get(url, **{'timeout': 60, **kw})
             if r.status_code == 200: time.sleep(0.25); return r
             err = f'HTTP {r.status_code}'
             if r.status_code in (403, 404): break
@@ -238,8 +249,11 @@ def harvest_catalogue(workers=5):
     idx['done'] = sorted(done, key=str); index_path.write_text(json.dumps(idx))
     for e in errors[:3]: print('   problem:', e)
     recs = Records(HARVEST / 'catalogue_records.jsonl')
-    todo = [h for i, h in idx['hits'].items() if i not in recs.d]
-    print(f"Catalogue: {len(idx['hits'])} records listed, {len(todo)} still to download", flush=True)
+    seen = set()
+    if known.exists() and not EVERYTHING:
+        with known.open(encoding='utf-8', newline='') as f: seen = {r['id'] for r in csv.DictReader(f)}
+    todo = [h for i, h in idx['hits'].items() if i not in recs.d and i not in seen]
+    print(f"Catalogue: {len(idx['hits'])} records listed, {len(seen)} of them read before, {len(todo)} to download", flush=True)
     t0 = time.time(); n = [0]
     def one(h):
         if out_of_time(): return
@@ -249,6 +263,11 @@ def harvest_catalogue(workers=5):
             print(f'   {n[0]} of {len(todo)} downloaded, about {left:.0f} minutes left', flush=True)
     with ThreadPoolExecutor(workers) as ex: errors = [e for e in map(_quiet, [ex.submit(one, h) for h in todo]) if e]
     if errors: print(f'   {len(errors)} failed (they will be tried again next time), first: {errors[0]}')
+    if known.exists():                                               # remember what has been read, so that the next session starts where this one stopped
+        with known.open(encoding='utf-8', newline='') as f: old = {r['id']: r for r in csv.DictReader(f)}
+        if any(i not in old for i in recs.d):
+            for i, r in recs.d.items(): old.setdefault(i, r)
+            with known.open('w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, ['id', 'ref', 'date'], extrasaction='ignore', restval='', lineterminator='\n'); w.writeheader(); w.writerows(sorted(old.values(), key=lambda r: (r['ref'], r['id'])))
     return list(recs.d.values())
 
 def _quiet(future):
@@ -484,7 +503,7 @@ def harvest_nznews():
             for x in j['results']: got[str(x['id'])] = dict(title=x.get('title'), text=re.sub(r'\s+', ' ', x.get('fulltext') or ''), date=str((x.get('date') or [''])[0])[:10], url=x.get('landing_url'))
             if page * 100 >= j['result_count']: break
         return q, got
-    for q in [q for q in NEWS_SEARCHES if q not in done or SEARCH_AGAIN]:
+    for q in [q for q in NEWS_SEARCHES if q not in done]:
         try: q, got = one(q)
         except RuntimeError as e:
             if 'HTTP 403' in str(e): print('New Zealand newspapers: the service is turning this computer away today. Nothing lost: these 60 searches were read for the case table in December 2026.'); break
@@ -516,7 +535,9 @@ def harvest_volunteers():
         try: j = get('https://fromthepage.com/iiif/collection/' + c, headers=SCRIPT).json()
         except RuntimeError as e: print('   skipped', c, '-', e); continue
         for m in j.get('manifests') or [m for m in j.get('members', []) if m.get('@type') == 'sc:Manifest']: works[re.search(r'/iiif/(\d+)/', m['@id']).group(1)] = (c, m.get('label'))
-    print(f'Volunteers: {len(works)} volumes and letters listed', flush=True); n = [0]
+    known = HERE / 'data' / 'volunteer_volumes.txt'; listed = set(known.read_text().split()) if known.exists() else set(); seen = set() if EVERYTHING else set(listed)
+    print(f'Volunteers: {len(works)} volumes and letters listed, {sum(1 for w in works if w not in seen)} of them new', flush=True); n = [0]
+    works = {i: w for i, w in works.items() if i not in seen or w[0] in FTP_LOGS}                       # logbooks are looked at again, because more pages get typed up
     def one(w):
         i, (c, label) = w; f = folder / f'{i}.txt'
         if not f.exists() or (SEARCH_AGAIN and c in FTP_LOGS):
@@ -537,6 +558,7 @@ def harvest_volunteers():
                             text=t[max(0, m.start() - 600):m.end() + 900], url=f'https://fromthepage.com/display/read_all_works?work_id={i}'))
         return out
     with ThreadPoolExecutor(5) as ex: out = [x for r in ex.map(lambda w: _safe(one, w), works.items()) for x in r]
+    seen |= listed | {i for i in works if (folder / f'{i}.txt').exists()}; known.write_text('\n'.join(sorted(seen, key=int)) + '\n')
     print(f'Volunteers: {len(out)} passages flagged'); return out
 
 # ----------------------------------------------------------------------------------------------------------------------
@@ -590,6 +612,7 @@ def harvest_voc():
         if twin is not None: keep[twin][1].append(r[1]); continue
         keep.append((r, []))
         for g in r[6]: index[g].add(len(keep) - 1)
+    from read_handwriting import already_read
     read = already_read(); out = []
     for r, copies in keep:
         page = next((p for p in [r[1]] + copies if f'voc {p}' in read), r[1]); inv = re.search(r'1\.04\.02_(\w+?)_\d{4}$', page)      # if any copy has been read, the story has been read
@@ -598,8 +621,57 @@ def harvest_voc():
     print(f'Dutch East India Company: {len(found)} passages with a ship or sailor near by, {len(out)} separate stories'); return out
 
 # ----------------------------------------------------------------------------------------------------------------------
+# 11. Dutch West India Company and the Guianas, 1621-1806: another two million scans read by machine (Zenodo 11209325, CC BY 4.0)
+# ----------------------------------------------------------------------------------------------------------------------
+WEST = {'1.05.01.01': 'first West India Company', '1.05.01.02': 'second West India Company', '1.05.02': 'West Indies committees', '1.05.03': 'Suriname', '1.05.05': 'Berbice', '1.05.06': 'Suriname appeals', '1.05.21': 'Guiana councils and courts', '2.01.28.01': 'West Indies council', '2.01.28.02': 'West Indies council'}
+def harvest_west():
+    import zipfile
+    from collections import Counter
+    words = re.compile('|'.join(DUTCH).replace('lunat', r'\blunati[ceq]').replace('[iyj]{0,2}lhoof', r'[iy]j?l ?hoof'), re.I); years = re.compile(r'\b1[67]\d\d\b|\b180\d\b'); out = []; total = 0
+    for a, what in WEST.items():
+        d = HARVEST / 'west' / a
+        if not d.exists():
+            if out_of_time(): break
+            print(f'{what}: downloading ...', flush=True); z = HARVEST / f'{a}.zip'; z.write_bytes(get(f'https://zenodo.org/api/records/11209325/files/HTR%20results%20{a}%20TXT.zip/content', headers=SCRIPT, timeout=900).content)
+            with zipfile.ZipFile(z) as f: f.extractall(d)
+            z.unlink()
+        pages = {}
+        for p in d.rglob('*.txt'): m = re.search(r'NL-HaNA_[\d.]+_(.+?)_(\d{4})\.txt$', p.name.replace('\\', '/')); pages[(m[1], int(m[2]))] = p if m else None
+        text = {k: re.sub(r'\s+', ' ', p.read_text(encoding='utf-8', errors='replace').replace('„', '').replace('¬', '')) for k, p in pages.items() if p}; total += len(text)
+        for (inv, n), t in sorted(text.items()):
+            m = next((m for m in words.finditer(t) if not re.search(r'[ao]lhoof|xhoof', t[max(0, m.start() - 1):m.end()], re.I)), None)
+            if not m: continue
+            whole = text.get((inv, n - 1), '')[-700:] + ' // ' + t + ' // ' + text.get((inv, n + 1), '')[:700]; at = whole.index(' // ') + 4 + m.start(); y = Counter(y for k in range(n - 10, n + 11) for y in years.findall(text.get((inv, k), ''))).most_common(1); page = f'NL-HaNA_{a}_{inv}_{n:04d}'
+            out.append(dict(collection='west', key=f'west {page}', ref=what, date=y[0][0] if y else '', where=page, name='', age='', group='company papers, in Dutch', diagnosis=m[0], text=whole[max(0, at - 750):at + 850], url=f'https://www.nationaalarchief.nl/onderzoeken/archief/{a}/invnr/{inv}/file/{page}'))
+    print(f'Dutch West India Company and the Guianas: {total} pages searched, {len(out)} flagged'); return out
+
+# ----------------------------------------------------------------------------------------------------------------------
+# 12. State Library of South Australia: emigrants' diaries, whaling logs and company letters with typed transcripts
+# ----------------------------------------------------------------------------------------------------------------------
+def harvest_diaries():
+    try: from pypdf import PdfReader
+    except ImportError: subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'pypdf'], check=True); from pypdf import PdfReader
+    folder = HARVEST / 'diaries'; folder.mkdir(parents=True, exist_ok=True); guide = get('https://guides.slsa.sa.gov.au/transcripts/shipboard').text; out = []
+    records = list(dict.fromkeys(re.findall(r'catalog\.slsa\.sa\.gov\.au/record=(b\d+)', guide))); print(f'South Australian diaries: {len(records)} listed', flush=True)
+    def one(b):
+        page = get(f'https://www.catalog.slsa.sa.gov.au/record={b}~S1').text; t = re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', ' ', page))); title = re.search(r'Title (.{4,120}?) (?:Dates|Publication|Connect)', t); found = []
+        for u in dict.fromkeys(re.findall(r'https?://[^"\'<> ]*?transcript[^"\'<> ]*?\.pdf', page, re.I)):
+            name = u.rsplit('/', 1)[1][:-4]; f = folder / (name + '.txt')
+            if not f.exists():
+                if out_of_time(): return found
+                f.write_text(' '.join(p.extract_text() or '' for p in PdfReader(io.BytesIO(get(u).content)).pages), encoding='utf-8')
+            x = re.sub(r'\s+', ' ', f.read_text(encoding='utf-8')); last = -10 ** 9
+            for m in DIARY_WORDS.finditer(x):
+                if m.start() - last < 350: continue
+                last = m.start(); d = re.findall(r'\b1[78]\d\d\b|\b190\d\b', x[max(0, m.start() - 6000):m.start() + 500])
+                found.append(dict(collection='diaries', key=f'slsa {name} {signature(x, m.start())}', ref=title[1] if title else name, date=d[-1] if d else '', where=f'{100 * m.start() / max(1, len(x)):.0f}% of the way through', name='', age='', group='diary, log or letter', diagnosis=m.group(0), text=x[max(0, m.start() - 600):m.end() + 900], url=u))
+        return found
+    with ThreadPoolExecutor(3) as ex: out = [x for r in ex.map(lambda b: _safe(one, b), records) for x in r]
+    print(f'South Australian diaries: {len(out)} passages flagged'); return out
+
+# ----------------------------------------------------------------------------------------------------------------------
 JOBS = {'whaling': harvest_whaling, 'voyages': harvest_voyages, 'typed': harvest_typed, 'navy': harvest_navy, 'books': harvest_books, 'volunteers': harvest_volunteers, 'nznews': harvest_nznews,
-        'hospital': harvest_hospital, 'catalogue': lambda: flag_catalogue(harvest_catalogue()), 'voc': harvest_voc}
+        'hospital': harvest_hospital, 'diaries': harvest_diaries, 'catalogue': lambda: flag_catalogue(harvest_catalogue()), 'voc': harvest_voc, 'west': harvest_west}
 FIELDS = ['collection', 'key', 'ref', 'date', 'where', 'name', 'age', 'group', 'diagnosis', 'text', 'url', 'lat', 'lon']
 
 def save(path, rows):
@@ -607,27 +679,19 @@ def save(path, rows):
     with path.open('w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, FIELDS, extrasaction='ignore', restval=''); w.writeheader(); w.writerows(rows)
 
-def already_read():
-    """Every passage that has been read and coded, whether or not it turned out to be a case."""
-    p = HERE / 'coding' / 'read_already.txt'
-    return set(p.read_text(encoding='utf-8').split('\n')) if p.exists() else set()
-
+GROWING = ('volunteers', 'diaries', 'catalogue')
 def main():
-    global DEADLINE, SEARCH_AGAIN
+    global DEADLINE, EVERYTHING
     a = argparse.ArgumentParser(description="Search ships' records for madness.")
-    a.add_argument('--only', choices=JOBS, help='run one collection'); a.add_argument('--minutes', type=float, help='stop after this long')
-    a.add_argument('--search-again', action='store_true', help='also search the National Archives for records added since December 2026')
-    a = a.parse_args(); DEADLINE = time.time() + a.minutes * 60 if a.minutes else None; SEARCH_AGAIN = a.search_again
+    a.add_argument('--only', choices=JOBS, help='run one collection, from the beginning'); a.add_argument('--everything', action='store_true', help='run every collection from the beginning, including what has been read'); a.add_argument('--minutes', type=float, help='stop after this long')
+    a = a.parse_args(); DEADLINE = time.time() + a.minutes * 60 if a.minutes else None; EVERYTHING = a.everything or bool(a.only)
     for name, job in JOBS.items():
-        if a.only and a.only != name: continue
+        if a.only and a.only != name or not EVERYTHING and name not in GROWING: continue
         if out_of_time(): print('Out of time before', name); break
         try: rows = job()
         except Exception as e: print(f'{name}: could not finish ({e})'); continue
         if rows: save(FOUND / f'flagged_{name}.csv', rows)
-    finds = []                                                       # this run and any earlier one
-    for p in sorted(FOUND.glob('flagged_*.csv')):
-        with p.open(encoding='utf-8', newline='') as f: finds += list(csv.DictReader(f))
-    read = already_read(); new = [r for r in finds if r['key'] not in read]; save(FOUND / 'new_finds.csv', new)
-    print(f'\nDone. {len(finds)} passages flagged, {len(new)} of them not read yet. Open found/new_finds.csv')
+    from read_handwriting import gather
+    print(); gather()
 
 if __name__ == '__main__': main()
