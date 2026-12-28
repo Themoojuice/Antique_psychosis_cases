@@ -24,7 +24,7 @@ r,t=G('https://nara-national-archives-catalog.s3.amazonaws.com/?list-type=2&pref
 r,t=G('https://whalinghistory.org/participate/download/'); P('WHIST',re.findall(r'href="([^"]+\.(?:zip|csv|txt|xlsx))"',r.text))
 # LoC phrase
 for u in ('https://www.loc.gov/collections/chronicling-america/?dl=page&ops=PHRASE&qs=became+insane+on+the+voyage&searchType=advanced&fo=json&c=5&at=pagination,results','https://www.loc.gov/collections/chronicling-america/?q=%22became+insane+on+the+voyage%22&fo=json&c=5&at=pagination,results&dl=page'):
-    r,t=G(u,timeout=90)
+    r,t=G(u,timeout=45)
     try: j=r.json(); P('LOC',t,j['pagination'].get('of'),json.dumps(j['results'][:2])[:1800])
     except Exception as e: P('LOC',t,tx(r,300))
 # IA FTS
@@ -32,4 +32,4 @@ for u in ('https://archive.org/services/search/beta/page_production/?service_bac
     r,t=G(u); 
     try: P('FTS',t,r.status_code,json.dumps(r.json().get('response'))[:1500], json.dumps(r.json())[-800:])
     except Exception: P('FTS',t,tx(r,1500))
-print('PROBE3'); done('PROBE3'); print('.'*60000)
+print('PROBE3END')

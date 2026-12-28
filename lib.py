@@ -9,11 +9,11 @@ def G(u,**k):
         r=S.get(u,timeout=k.pop('timeout',60),**k); return r,round(time.time()-t,1)
     except Exception as e: return e,round(time.time()-t,1)
 out=[]
-def P(*a): out.append(' '.join(str(x) for x in a))
+def P(*a): print(' '.join(str(x) for x in a),flush=True)
 def tx(r,n=300):
     if isinstance(r,Exception): return 'FAIL '+type(r).__name__+' '+str(r)[:200]
     ct=r.headers.get('content-type','')
     b=r.text if any(z in ct for z in ('text','json','xml')) else f'<{len(r.content)} bytes>'
     return f"{r.status_code} {ct[:30]} len {len(r.content)} | "+re.sub(r'\s+',' ',re.sub(r'<(script|style)[^>]*>.*?</\1>','',b,flags=re.S))[:n]
 def done(name): 
-    print(name+'\n'+'\n'.join(out)+'\n'+name+'END'); out.clear()
+    print(name+' END',flush=True)
