@@ -2,8 +2,14 @@ import subprocess,re,json,time,collections,os,bisect,sys
 t0=time.time()
 A=r"[ck]ran[ckg]{1,3}h?[sz]{1,2}[iy]n|[sz]inn?e?lo{1,2}[sz]|u[iyj]{1,2}[td]{0,2}[sz]{1,2}inn|dol[sz]{1,2}in|r[ae]{1,2}[sz]en[dt]|ra{1,2}[sz]ern|(ph|f)ren[ei][sz]i|(ph|f)ren[ei]ti|dol+[ -]?h[uy][iyjs]|m[iyj]{1,2}mer[ie]|[iyj]{1,2}lhoof|m[ea]l[ae]n[ck]{1,2}h?[oe]l|[sz]wa[ae]rmoe[dt]|droefgee?st|(gek|geck|dol|mal|rasent|ra[sz]end) (geworden|gewo[ro]d)|\bmanie\b|\bmania\b|gek?ren[ck]{1,2}t in |onno[sz]el|sotheij?[dt]|gek+heij?[dt]|geckheij?[dt]|on[td][sz]inn|insania|lunat|delire|delirium|delireer|her[sz]{1,2}en(en|loo)|har[sz]{1,2}en(en|loo)|[sz]innen\b|verstan[dt]e? (ber|qu|gek|ver|ont|gem|gef|gek)|(berooft|beroofd|gekrenkt|gekrenckt) van (sijn|zijn|syn|zyn|haar|haer) (verst|sin|zin)"
 def rg(p): 
-    r=subprocess.run(['rg','-o','-i','-b','--no-heading','--no-line-number','-g','*.txt','-e',p,'/content/glob'],capture_output=True); return r.stdout.decode('utf-8','replace').split('\n')
-L=rg(A); print('raw',len(L),round(time.time()-t0),'s',flush=True)
+    r=subprocess.run(['rg','-o','-i','-b','--no-unicode','-j','2','--no-heading','--no-line-number','-g','*.txt','-e',p,'/content/glob'],capture_output=True); return r.stdout.decode('utf-8','replace').split('\n')
+L=[]
+parts=[r"[ck]ran[ckg]{1,3}h?[sz]{1,2}[iy]n|[sz]inn?e?lo{1,2}[sz]|dol[sz]{1,2}in|dol+[ -]?h[uy][iyjs]|on[td][sz]inn|u[iyj]{1,2}[td]{1,2}[sz]{1,2}inn",
+r"r[ae]{1,2}[sz]en[dt] (mens|kerel|man|dol|gew|van|in |sijn|zijn|en |geworden)|ra{1,2}[sz]ern[iyj]|(ph|f)ren[ei][sz]i|(ph|f)ren[ei]ti|m[ea]l[ae]n[ck]{1,2}h?[oe]l|[sz]wa[ae]rmoe[dt]ig|droefgee?stig",
+r"(gek|geck|dol|mal|rasent|ra[sz]end) (geworden|gewo[ro]d)|\bmania\b|gek?ren[ck]{1,2}t in |sotheij?[dt]|geck?heij?[dt]|insania|lunat|deliri|delireer|m[iyj]{1,2}mer(en|ing)|[iyj]{1,2}lhoof",
+r"her[sz]{1,2}en(en|loo)|har[sz]{1,2}en(en|loo)|[sz]innen\b|(berooft|beroofd|gekrenkt|gekrenckt) van (sijn|zijn|syn|zyn|haar|haer) (verst|sin|zin)|verstand (berooft|beroofd|quijt|quyt|gekren|verloo|ontst)"]
+for p in parts:
+    x=rg(p); L+=x; print('raw',len(x),round(time.time()-t0),'s',p[:50],flush=True)
 H=collections.defaultdict(list)
 for l in L:
     m=re.match(r'^(.*?\.txt):(\d+):(.*)$',l)
