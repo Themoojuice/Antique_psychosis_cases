@@ -655,7 +655,7 @@ def harvest_west():
             m = next((m for m in words.finditer(t) if not re.search(r'[ao]lhoof|xhoof', t[max(0, m.start() - 1):m.end()], re.I)), None)
             if not m: continue
             whole = text.get((inv, n - 1), '')[-700:] + ' // ' + t + ' // ' + text.get((inv, n + 1), '')[:700]; at = whole.index(' // ') + 4 + m.start(); y = Counter(y for k in range(n - 10, n + 11) for y in years.findall(text.get((inv, k), ''))).most_common(1); page = f'NL-HaNA_{a}_{inv}_{n:04d}'
-            out.append(dict(collection='west', key=f'west {page}', ref=what, date=y[0][0] if y else '', where=page, name='', age='', group='company papers, in Dutch', diagnosis=m[0], text=whole[max(0, at - 750):at + 850], url=f'https://www.nationaalarchief.nl/onderzoeken/archief/{a}/invnr/{inv}/file/{page}'))
+            out.append(dict(collection='west', key=f'west {page}', ref=what, date=y[0][0] if y else '', where=page, name='', age='', group='company papers, in Dutch', diagnosis=m[0], text=whole[max(0, at - 750):at + 850], url=f"https://www.nationaalarchief.nl/onderzoeken/archief/{a}/invnr/{inv.split('_')[0]}/file/{page}"))
     print(f'Dutch West India Company and the Guianas: {total} pages searched, {len(out)} flagged'); return out
 
 # ----------------------------------------------------------------------------------------------------------------------

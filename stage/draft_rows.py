@@ -90,7 +90,7 @@ def row(find, d):
 
 def main():
     if not list(FOUND.glob('flagged_*.csv')): sys.exit('Nothing to do yet: run ships_log_scraper.py or read_handwriting.py first.')
-    finds = gather()
+    finds = gather(quiet=os.environ.get('READING_TOOLS') == 'yes')
     if not finds: print('No new passages to draft. The table is up to date.'); return
     tools()                                                          # from here on it runs inside the reading model's own software folder
     from vllm import LLM, SamplingParams

@@ -41,7 +41,7 @@ def already_read():
     return done
 
 FIND_COLS = ['collection', 'key', 'ref', 'date', 'where', 'name', 'age', 'group', 'diagnosis', 'text', 'url', 'lat', 'lon']
-def gather():
+def gather(quiet=False):
     """Puts every flagged passage that nobody has dealt with into found/new_finds.csv, whichever script flagged it."""
     csv.field_size_limit(10 ** 9); finds = {}
     for p in sorted(FOUND.glob('flagged_*.csv')):
@@ -49,7 +49,8 @@ def gather():
             for r in csv.DictReader(f): finds[r['key']] = r
     done = already_read(); new = [r for k, r in finds.items() if k not in done]; FOUND.mkdir(exist_ok=True)
     with (FOUND / 'new_finds.csv').open('w', encoding='utf-8', newline='') as f: w = csv.DictWriter(f, FIND_COLS, extrasaction='ignore', restval=''); w.writeheader(); w.writerows(new)
-    print(f'{len(finds)} passages flagged altogether, {len(finds) - len(new)} of them dealt with before, {len(new)} new.' + (' Next: draft_rows.py' if new else ''), flush=True); return new
+    if not quiet: print(f'{len(finds)} passages flagged altogether, {len(finds) - len(new)} of them dealt with before, {len(new)} new.' + (' Next: draft_rows.py' if new else ''), flush=True)
+    return new
 
 def tools():
     """Installs the reading model's software once, in its own folder, and carries on from inside it."""
@@ -63,7 +64,10 @@ def tools():
         subprocess.run([sys.executable, '-m', 'uv', 'venv', '-q', '--python', '3.12', str(ENV)], check=True)
         subprocess.run([sys.executable, '-m', 'uv', 'pip', 'install', '-q', '--python', str(py), 'vllm>=0.30', 'pillow', 'requests', 'huggingface_hub'], check=True); (ENV / 'ready').write_text('')
     os.environ['READING_TOOLS'] = 'yes'; os.environ.setdefault('VLLM_LOGGING_LEVEL', 'ERROR'); os.environ.setdefault('HF_HUB_DISABLE_PROGRESS_BARS', '1')
-    sys.exit(subprocess.run([str(py), *sys.argv]).returncode)
+    log = HERE / 'reading_log.txt'
+    with log.open('w', encoding='utf-8') as f: code = subprocess.run([str(py), *sys.argv], stderr=f).returncode      # the software's own chatter goes to the log
+    if code: print('It stopped with an error. The end of reading_log.txt says:\n' + '\n'.join(log.read_text(encoding='utf-8', errors='replace').splitlines()[-12:]), flush=True)
+    sys.exit(code)
 
 def finish():
     """Ends the reading model's helper processes as well, so that the next step finds the graphics card empty."""
