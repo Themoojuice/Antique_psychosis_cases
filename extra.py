@@ -17,11 +17,6 @@ def full(v,a,b):
     for k in range(a,b):
         p=pathlib.Path(f'/content/read/{v}/{k:04d}.txt')
         if p.exists(): print(f'## {v[:12]} {k}: '+re.sub(r'<[^>]+>|\s+',' ',p.read_text()))
-import urllib.request
-N=json.load(open('/content/vol_pages.json')); print('pages',{k:v for k,v in N.items() if k in ('odhs-97','atlasshipofnewyo00atla','stellabarkofnewb00stel','logbookofkathlee1871kath')})
-try:
-    x=json.load(urllib.request.urlopen('https://archive.org/metadata/atlasshipofnewyo00atla/metadata',timeout=60))['result']; d=x.get('description'); print(re.sub(r'\s+',' ',' '.join(d) if isinstance(d,list) else str(d)))
-except Exception as e: print(e)
-J=[['logbookofkathlee1871kath',n] for n in range(256,292)]+[['odhs-97',n] for n in range(2,(N.get('odhs-97') or 420))]
-pathlib.Path('/content/jobs/008_more.json').write_text(json.dumps([j for j in J if not os.path.exists(f'/content/read/{j[0]}/{j[1]:04d}.txt')]))
-print('=== pierce so far'); print([int(f[-8:-4]) for f in sorted(glob.glob('/content/read/odhs-97/*.txt'))]); full('odhs-97',2,420)
+J=json.load(open('/content/jobs/030_random.json')); RV=sorted({v for v,n in J}); print('random volumes',len(RV),'pages',len(J),'read',sum(1 for v,n in J if os.path.exists(f'/content/read/{v}/{n:04d}.txt')))
+print('=== kathleen after'); print([int(f[-8:-4]) for f in sorted(glob.glob('/content/read/logbookofkathlee1871kath/*.txt')) if int(f[-8:-4])>240][-40:]); grep('logbookofkathlee1871kath',r'\bJohn\b|Suer|Surm|Suar|Serm|confine|crazy|insane',110,241,300)
+P=sorted(int(f[-8:-4]) for f in glob.glob('/content/read/odhs-97/*.txt')); print('=== peirce',len(P),P[-1])
