@@ -1,3 +1,7 @@
-exec(open('/content/wb/lib.py').read())
-K=json.load(open('/content/h/dnz_keep.json')); F={x['id']:re.sub(r'\s+',' ',x.get('fulltext') or '') for x in json.load(open('/content/h/dnz.json'))}
-print('OFF',json.dumps([[o['id'],max(0,F[o['id']].find(o['w'][60:160])-60),len(o['w'])] for o in K],separators=(',',':')))
+import subprocess,time,os
+sh=lambda c:subprocess.run(c,shell=True,capture_output=True,text=True).stdout
+if not os.path.exists('/content/ships'): sh('git clone -q --depth 1 https://github.com/Themoojuice/Antique_psychosis_cases /content/ships')
+sh('cp /content/wb/stage/ships_log_scraper.py /content/ships/')
+if not os.path.exists('/content/st1.log'):
+    subprocess.Popen('cd /content/ships && (python ships_log_scraper.py --only hospital; python ships_log_scraper.py --only nznews; python ships_log_scraper.py --only volunteers) > /content/st1.log 2>&1 &',shell=True); time.sleep(20)
+print(sh('tail -n 12 /content/st1.log; ls -la /content/ships/found'))
