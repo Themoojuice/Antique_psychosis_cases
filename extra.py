@@ -13,7 +13,5 @@ def grep(v,pat,w=200,a=0,b=9999,cap=60):
             if n<=cap: print(f'{v[:16]} n{k}: ...'+x[max(0,m.start()-w):m.end()+w])
 for q in sorted(glob.glob('/content/jobs/*.json')):
     J=json.load(open(q)); print(os.path.basename(q),len(J),'pages,',sum(1 for v,n in J if os.path.exists(f'/content/read/{v}/{int(n):04d}.txt')),'read')
-print('=== kathleen after'); print([int(f[-8:-4]) for f in sorted(glob.glob('/content/read/logbookofkathlee1871kath/*.txt')) if int(f[-8:-4])>255])
-grep('logbookofkathlee1871kath',r'Sue?r|Suar|Serm|Shurm|Surem|confine|crazy|insane|sick man|off duty|out of his',130,232,400)
+print('=== palmetto',len(glob.glob('/content/read/palmettobarkofne00palm_0/*.txt'))); grep('palmettobarkofne00palm_0',r'Heyer|Hyer|Hayer|Budd?ington|Capt\.? ?(has|remain|gone|went|left|came|still|is|sick|bet|go|arriv)|new captain|prostrat',170,90,382,40)
 ship('peirce',{f[-8:-4]:open(f).read() for f in sorted(glob.glob('/content/read/odhs-97/*.txt'))})
-ship('kathleen',{f[-8:-4]:open(f).read() for f in sorted(glob.glob('/content/read/logbookofkathlee1871kath/*.txt')) if int(f[-8:-4])>222})
