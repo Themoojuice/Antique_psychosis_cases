@@ -18,6 +18,19 @@ def run(root,tag):
         b=open(f,'rb').read(); c=re.sub(r'\s+',' ',b[max(0,o-420):o+520].decode('utf-8','replace')); near=c[180:720]
         out.append((f[len(root)+1:],w,len({s.lower() for s in LIFE.findall(near)}),c))
     P(tag,len(out),collections.Counter(re.sub(r'[^a-z]','',w.lower())[:7] for _,w,_,_ in out).most_common(40)); return out
+import zipfile
+def unz(d):
+    n=0
+    for f in list(os.walk(d)):
+        for a in f[2]:
+            if a.endswith('.zip'):
+                p=os.path.join(f[0],a)
+                try: zipfile.ZipFile(p).extractall(p[:-4]); os.remove(p); n+=1
+                except Exception as e: P('bad zip',p,e)
+    return d,n
+with ThreadPoolExecutor(4) as ex:
+    for r in ex.map(unz,['/content/znx/'+d for d in os.listdir('/content/znx')]): P(r)
+P(subprocess.run('find /content/znx -type f | shuf -n 8; du -sh /content/znx',shell=True,capture_output=True,text=True).stdout)
 O=[]
 for d in sorted(os.listdir('/content/znx')): O+=[(d,)+x for x in run('/content/znx/'+d,d)]
 json.dump(O,open('/content/h/zn_hits.json','w'),ensure_ascii=False)
