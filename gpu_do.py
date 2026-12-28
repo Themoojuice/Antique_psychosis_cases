@@ -1,9 +1,15 @@
-import json,subprocess,os,glob,collections,csv
+import json,gzip,base64,re,os,glob,importlib.util,subprocess
+def ship(n,o):
+    b=base64.b64encode(gzip.compress(json.dumps(o,ensure_ascii=False).encode())).decode(); print(f'<<{n}|{len(b)}|{b}>>',flush=True)
 sh=lambda c:subprocess.run(c,shell=True,capture_output=True,text=True).stdout
-J=json.load(open('/content/jobs/005_trouble.json')); print(type(J),len(J),J[0] if isinstance(J,list) else list(J.items())[:1])
-V=collections.OrderedDict()
-for j in J:
-    v,n=(j[0],j[1]) if isinstance(j,(list,tuple)) else (j.get('v'),j.get('n')); V.setdefault(v,[]).append(n)
-done={v:len(glob.glob(f'/content/read/{v}/*.txt')) for v in V}
-print(len(V)); print([(v,len(p),done[v]) for v,p in V.items()])
-print(sh('tail -n 2 /content/reader.log | cut -c1-200; find /content/read -name "*.txt" | wc -l; grep -n "jobs\|glob" /content/wb/reader.py | head -20'))
+spec=importlib.util.spec_from_file_location('rh','/content/wb/stage/read_handwriting.py'); M=importlib.util.module_from_spec(spec); spec.loader.exec_module(M); out=[]; cnt={}
+seen=set(json.load(open('/content/seen_flags.json'))) if os.path.exists('/content/seen_flags.json') else set()
+for v in sorted(os.listdir('/content/read')):
+    P={int(f[-8:-4]):open(f,encoding='utf-8',errors='replace').read() for f in glob.glob(f'/content/read/{v}/*.txt')}; real=[n for n,t in P.items() if t.strip()]
+    F=M.flag(v,'','',P); cnt[v]=[len(P),len(real),len(F),max(P) if P else 0]
+    for r in F:
+        t=r['text']; m=re.search(re.escape(r['diagnosis'].split(';')[0]),t,re.I); out.append([r['key'],r['diagnosis'],t[max(0,m.start()-250):m.start()+450] if m else t[:600]])
+new=[o for o in out if o[0] not in seen]; json.dump([o[0] for o in out],open('/content/seen_flags.json','w'))
+ship('prodflags2',out); ship('readcounts2',cnt); print(len(out),'flagged,',len(new),'new since last look')
+for o in new: print('*',o[0],'<',o[1],'>',re.sub(r'\s+',' ',o[2])[:560])
+print(sh('tail -n 1 /content/reader.log | cut -c1-250; find /content/read -name "*.txt" | wc -l; date'))
