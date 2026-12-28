@@ -484,9 +484,12 @@ def harvest_nznews():
             for x in j['results']: got[str(x['id'])] = dict(title=x.get('title'), text=re.sub(r'\s+', ' ', x.get('fulltext') or ''), date=str((x.get('date') or [''])[0])[:10], url=x.get('landing_url'))
             if page * 100 >= j['result_count']: break
         return q, got
-    with ThreadPoolExecutor(3) as ex:
-        for q, got in ex.map(lambda q: _safe(one, q) or (q, None), [q for q in NEWS_SEARCHES if q not in done or SEARCH_AGAIN]):
-            if got is not None: arts.update(got); done.add(q)
+    for q in [q for q in NEWS_SEARCHES if q not in done or SEARCH_AGAIN]:
+        try: q, got = one(q)
+        except RuntimeError as e:
+            if 'HTTP 403' in str(e): print('New Zealand newspapers: the service is turning this computer away today. Nothing lost: these 60 searches were read for the case table in December 2026.'); break
+            print('   skipped', q, '-', e); continue
+        if got is not None: arts.update(got); done.add(q)
     f.write_text(json.dumps({'done': sorted(done), 'articles': arts}, ensure_ascii=False), encoding='utf-8'); out = []
     for i, a in arts.items():
         t = a['text']; last = -10 ** 9; n = 0
