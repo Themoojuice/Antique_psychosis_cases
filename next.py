@@ -1,25 +1,20 @@
 exec(open('/content/wb/hms.py').read())
 import pickle,subprocess
-if not os.path.exists('/content/h/hms.pkl'):
-    rows,meta=run(); pickle.dump((rows,meta),open('/content/h/hms.pkl','wb'))
-rows,meta=pickle.load(open('/content/h/hms.pkl','rb'))
-n=0; T=[]
-for f,p in rows.items():
-    for i,cs in p.items():
-        d={c:best(v) for c,v in cs.items() if v}
-        T.append((f,i,d))
-P('pages',len(rows),'rows',len(T),'with complaint',sum('complaint' in d for _,_,d in T),'with name',sum('name' in d for _,_,d in T))
-pickle.dump(T,open('/content/h/hms_T.pkl','wb'))
-cc=collections.Counter(c for _,_,d in T for c in d); P(cc)
-y=collections.Counter()
+T=pickle.load(open('/content/h/hms_T.pkl','rb')); rows,meta=pickle.load(open('/content/h/hms.pkl','rb'))
+g=lambda d,c: d[c][0] if c in d else ''
+D=collections.Counter(g(d,'disposed').lower() for _,_,d in T); P('disposed',D.most_common(60))
+AS=re.compile(r"asyl|lunat|insan|hanwell|colney|bedlam|bethl|beth\w*m hosp|hoxton|peckham|mad\s?house|bow road|observation|barming|banstead|cane hill|claybury|bexley|napsbury|caterham|leavesden|wandsworth asy|mental|deranged|crazy|out of his mind|idiot",re.I)
+W=re.compile(r"insan|\bmani[ac]|\bmania|lunac|lunat|\bmad\b|melanch|melenc|melonch|deliri|\bd\.?\s?t\b|dement|\bmental|hypochondria[sc]?\b|hypochondriasis|hypochon|epilep|hyster(?!ec)|\bfits?\b|convuls|nervous|soften|general par[ae]|g\.?\s?p\.?\s?i\b|suicid|cut\s?throat|self.?inflict|alcohol|inebri|drunk|imbec|idiot|catalep|hallucin|delusion|brain|cerebr|neurasth|shell.?shock|nostalg|home\s?sick|sun\s?stroke|chorea|temulen|excite|mental dep|depression|trance|stupor|catat|paranoi|wander|intemper|e potu|a potu|loss of memory|amnesi|confus|psycho|neuros|malinger|feign|pretend|sham",re.I)
+X=re.compile(r"depressed|depression of|fracture with dep",re.I)
+keep=[]
 for f,i,d in T:
-    if 'complaint' in d and 'entry' in d: y[(yr(d['entry'][0]) or 0)//10*10]+=1
-P('by decade',sorted(y.items()))
-W=re.compile(r"insan|mani[ac]|\bmania|lunac|lunat|\bmad|melanch|melenc|deliri|\bd\.?\s?t\.?s?\b|dement|mental|hypochon|epilep|hyster|\bfits?\b|convuls|nerv|soften|general paral|g\.?p\.?i|suicid|throat|alcohol|inebri|drunk|imbec|idiot|catalep|hallucin|delusion|brain|cerebr|neurasth|shell|nostalg|home\s?sick|sun\s?stroke|chorea|temulen|excite|depress|hysteric|trance|stupor|catat|paranoi|wander|intemper",re.I)
-cp=collections.Counter()
+    c=g(d,'complaint'); a=' '.join(g(d,k) for k in ('disposed','ship','name','quality','from','port'))
+    w=bool(W.search(c)) and not (X.search(c) and not re.search('mental|melanch|insan',c,re.I)); s=bool(AS.search(a)) or bool(AS.search(c))
+    if w or s: keep.append((f,i,meta[f][0],{k:v[0] for k,v in d.items()},{k:v[1:] for k,v in d.items() if k in ('complaint','disposed','name')},int(s)))
+P('kept',len(keep),'asylum-ish',sum(k[-1] for k in keep)); P([ (k[3].get('complaint'),k[3].get('disposed'),k[3].get('ship'),k[3].get('entry')) for k in keep if k[-1]][:150])
+Y=collections.Counter(); YA=collections.Counter()
 for f,i,d in T:
-    if 'complaint' in d and W.search(d['complaint'][0]): cp[d['complaint'][0].lower()]+=1
-P('distinct psych-like complaints',len(cp),'total',sum(cp.values()))
-P(cp.most_common(400))
-P(subprocess.run('tail -1 /content/glob.log; du -sh /content/glob',shell=True,capture_output=True,text=True).stdout)
-P('HMSEND')
+    y=yr(g(d,'entry')); Y[y]+=1
+ship('hmskeep',keep); ship('hmsyears',sorted((str(a),b) for a,b in Y.items()))
+P(subprocess.run('tail -1 /content/glob.log',shell=True,capture_output=True,text=True).stdout)
+P('HMS2END')
