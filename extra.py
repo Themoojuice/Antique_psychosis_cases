@@ -17,8 +17,11 @@ def full(v,a,b):
     for k in range(a,b):
         p=pathlib.Path(f'/content/read/{v}/{k:04d}.txt')
         if p.exists(): print(f'## {v[:12]} {k}: '+re.sub(r'<[^>]+>|\s+',' ',p.read_text()))
-print('=== 877'); full('ODHS-877',187,189)
-D=json.load(open('/content/h/ia_logs.json')); D=D if isinstance(D,dict) else {x['identifier']:x for x in D}
-for v in [k for k in ('atlasshipofnewyo00atla','fenelonshipofnew00fene','ODHS-877','palmettobarkofne00palm_0','odhs-97') if k in D or print('not listed',k)]:
-    d=D[v].get('description'); d=' '.join(d) if isinstance(d,list) else str(d); print('##',v,D[v].get('imagecount'),re.sub(r'\s+',' ',d))
-print([ (k,x.get('title')) for k,x in D.items() if 'solomon saltus' in str(x).lower() or ('louisa' in str(x.get('title')).lower() and '1828' in str(x))])
+import urllib.request
+N=json.load(open('/content/vol_pages.json')); print('pages',{k:v for k,v in N.items() if k in ('odhs-97','atlasshipofnewyo00atla','stellabarkofnewb00stel','logbookofkathlee1871kath')})
+try:
+    x=json.load(urllib.request.urlopen('https://archive.org/metadata/atlasshipofnewyo00atla/metadata',timeout=60))['result']; d=x.get('description'); print(re.sub(r'\s+',' ',' '.join(d) if isinstance(d,list) else str(d)))
+except Exception as e: print(e)
+J=[['logbookofkathlee1871kath',n] for n in range(256,292)]+[['odhs-97',n] for n in range(2,(N.get('odhs-97') or 420))]
+pathlib.Path('/content/jobs/008_more.json').write_text(json.dumps([j for j in J if not os.path.exists(f'/content/read/{j[0]}/{j[1]:04d}.txt')]))
+print('=== pierce so far'); print([int(f[-8:-4]) for f in sorted(glob.glob('/content/read/odhs-97/*.txt'))]); full('odhs-97',2,420)
