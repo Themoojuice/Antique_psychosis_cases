@@ -1,9 +1,9 @@
-exec(open('/content/wb/lib.py').read())
-seen=set()
-for q in ('Qwen3.5','Qwen3.6','Qwen3 AWQ','Qwen3.5 AWQ','Qwen3.5 GPTQ','Qwen3.5 FP8','gemma-4','gemma 3 qat w4a16','Mistral Small AWQ','Ministral 3','gpt-oss-20b','EuroLLM','Qwen3 30B A3B'):
-    r,t=G('https://huggingface.co/api/models',params={'search':q,'sort':'downloads','direction':-1,'limit':14,'full':'false'})
-    if isinstance(r,Exception): P(q,r); continue
-    P('##',q)
-    for m in r.json():
-        if m['id'] in seen: continue
-        seen.add(m['id']); P('  ',m['id'],m.get('downloads'),'gated' if m.get('gated') else '',(m.get('pipeline_tag') or ''),str(m.get('createdAt'))[:10])
+import re
+t=open('/content/ftp/32182457.txt',errors='replace').read(); t=re.sub(r'\s+',' ',t)
+print(len(t)); print('HEAD',t[:700])
+s=t[41000:112000]
+D=re.split(r'(?=\b(?:Sunday |Monday |Tuesday |Tusday |Wednesday |Thursday |Friday |Saturday )?(?:April|May|June|July|August) \d{1,2}(?:st|nd|rd|th)?\b)',s)
+K=re.compile(r"daniel|do[ck]t[eo]r|\bhe\b|\bhis\b|\bhim\b|sick|operation|hospital|consul|crazy|mind",re.I)
+for d in D:
+    S=re.split(r'(?<=[.!?]) +| (?=I (?:have|had|am|was|thought|hope)\b)',d); k=[x for x in S if K.search(x)]
+    if k: print('>>',d[:22],'|',' / '.join(k)[:1500])
