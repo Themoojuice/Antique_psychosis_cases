@@ -55,8 +55,10 @@ def gather(quiet=False):
 def tools():
     """Installs the reading model's software once, in its own folder, and carries on from inside it."""
     if os.environ.get('READING_TOOLS') == 'yes': return
-    if subprocess.run('nvidia-smi', shell=True, capture_output=True).returncode:
-        sys.exit('This step needs a graphics card. In Colab: Runtime > Change runtime type > L4 GPU, then run it again.')
+    card = subprocess.run('nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits', shell=True, capture_output=True, text=True)
+    if card.returncode: sys.exit('Skipped: this step needs a graphics card. In Colab: Runtime > Change runtime type > L4 GPU, then Run all again.')
+    if int(card.stdout.split()[0]) < 20000:                          # a T4, for example, has 15 GB
+        sys.exit('Skipped: Colab had no L4 free and gave you an older graphics card that is too small for this step. Nothing is lost. Try again later, or pick another card under Runtime > Change runtime type (an A100 should do, but costs more units).')
     py = ENV / 'bin' / 'python'
     if not (ENV / 'ready').exists():
         print('Installing the handwriting reader. This takes three or four minutes, once per session ...', flush=True)
@@ -64,6 +66,7 @@ def tools():
         subprocess.run([sys.executable, '-m', 'uv', 'venv', '-q', '--python', '3.12', str(ENV)], check=True)
         subprocess.run([sys.executable, '-m', 'uv', 'pip', 'install', '-q', '--python', str(py), 'vllm>=0.30', 'pillow', 'requests', 'huggingface_hub'], check=True); (ENV / 'ready').write_text('')
     os.environ['READING_TOOLS'] = 'yes'; os.environ.setdefault('VLLM_LOGGING_LEVEL', 'ERROR'); os.environ.setdefault('HF_HUB_DISABLE_PROGRESS_BARS', '1')
+    subprocess.run(['pkill', '-9', '-f', 'VLLM::Engine'])                              # left over if an earlier step was stopped by hand: it would still hold the graphics card
     log = HERE / 'reading_log.txt'
     with log.open('w', encoding='utf-8') as f: code = subprocess.run([str(py), *sys.argv], stderr=f).returncode      # the software's own chatter goes to the log
     if code: print('It stopped with an error. The end of reading_log.txt says:\n' + '\n'.join(log.read_text(encoding='utf-8', errors='replace').splitlines()[-12:]), flush=True)
@@ -147,9 +150,7 @@ def main():
         ready.put(None)
     threading.Thread(target=feed, daemon=True).start()
     from vllm import LLM, SamplingParams
-    import torch
-    old_card = torch.cuda.get_device_capability()[0] < 8           # a T4, which Colab hands out when it has no L4 free
-    model = LLM(model=MODEL, max_model_len=6144, gpu_memory_utilization=0.90, limit_mm_per_prompt={'image': 1}, max_num_seqs=40, **({'dtype': 'float16', 'enforce_eager': True} if old_card else {}))
+    model = LLM(model=MODEL, max_model_len=6144, gpu_memory_utilization=0.90, limit_mm_per_prompt={'image': 1}, max_num_seqs=40)
     how = SamplingParams(temperature=0, max_tokens=1300, repetition_penalty=1.05); texts = half; done = 0; flagged = 0; t0 = time.time(); finished = 0; over = False
     print('Reading.', flush=True); FOUND.mkdir(exist_ok=True); path = FOUND / 'flagged_logbooks.csv'; old = []
     if path.exists():
