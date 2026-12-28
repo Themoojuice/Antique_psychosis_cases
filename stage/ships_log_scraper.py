@@ -624,7 +624,7 @@ def harvest_voc():
     print(f'Dutch East India Company: {len(found)} passages with a ship or sailor near by, {len(out)} separate stories'); return out
 
 # ----------------------------------------------------------------------------------------------------------------------
-# 11. Dutch West India Company and the Guianas, 1621-1806: another two million scans read by machine (Zenodo 11209325, CC BY 4.0)
+# 11. Dutch West India Company and the Guianas, 1621-1806: another million scans read by machine (Zenodo 11209325, CC BY 4.0)
 # ----------------------------------------------------------------------------------------------------------------------
 WEST = {'1.05.01.01': 'first West India Company', '1.05.01.02': 'second West India Company', '1.05.02': 'Council of the Colonies', '1.05.03': 'Society of Suriname', '1.05.05': 'Society of Berbice', '1.05.06': 'scattered West Indian papers',
         '1.05.21': 'Essequibo, Demerara and Berbice (originals in Georgetown)', '2.01.28.01': 'committee for the colonies in Guinea and America', '2.01.28.02': 'council for the American possessions'}

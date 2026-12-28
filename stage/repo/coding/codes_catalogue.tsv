@@ -1,0 +1,2009 @@
+entry	psychosis	group	flags	features	cause	outcome	summary	coded_by
+ADM 101/1/3/3#15	X							read
+ADM 101/1/4/4#2	X							read
+ADM 101/1/6/2#19	0	-	-			-	A soldier's child listed with "mental distress" and an injured arm.	read
+ADM 101/1/6/3#9	0	epilepsy or seizures				-		rule
+ADM 101/1/7/1#1	0	infant convulsions				-		rule
+ADM 101/1/7/4#5	0	epilepsy or seizures				-		rule
+ADM 101/1/7/6#16	0	infant convulsions				-		rule
+ADM 101/1/7/6#22	X							read
+ADM 101/1/7/6#30	0	delirium				-		rule
+ADM 101/1/9/1#0	X							read
+ADM 101/1/9/1#15	0	feigned or doubted	D	giddiness			Giddiness, "suspected of being a sham".	read
+ADM 101/1/9/4#23	X							rule
+ADM 101/1/9/4#31	0	heat				-		rule
+ADM 101/1/10#4	0	infant convulsions				-		rule
+ADM 101/2/1/3#5	X							read
+ADM 101/2/1/3#10	X							read
+ADM 101/2/1/3#11	X							read
+ADM 101/2/1/3#12	X							read
+ADM 101/2/1/3#13	X							read
+ADM 101/2/1/3#15	X							read
+ADM 101/2/1/3#18	X							read
+ADM 101/2/1/3#23	X							read
+ADM 101/2/1/3#25	X							read
+ADM 101/2/1/3#35	X							read
+ADM 101/2/1/4#24	X							read
+ADM 101/2/1/6#0	0	melancholia		mind "much affected"	his situation	recovered	Weak and wasted, and "his mind seems much affected by the circumstances".	read
+ADM 101/2/1/6#2	3	psychosis or mania	R	violence	after six weeks of dysentery	-	Deranged six weeks into a dysentery, "notwithstanding every method used to prevent", and soon in the strait jacket almost constantly. The surgeon's daily notes call him "the maniac".	read
+ADM 101/2/2/1#4	X							read
+ADM 101/2/2/1#6	0	hysteria or functional				-		rule
+ADM 101/2/2/1#12	0	hysteria or functional				-		rule
+ADM 101/2/2/1#15	X							read
+ADM 101/2/2/1#17	X							read
+ADM 101/2/2/1#19	X							read
+ADM 101/2/2/2#1	X							read
+ADM 101/2/2/2#2	X							read
+ADM 101/2/2/2#5	X							read
+ADM 101/2/2/2#20	X							read
+ADM 101/2/2/3#23	3	psychosis or mania	R	"perfectly insane"		recovered	Six weeks "perfectly insane" in a strait waistcoat, then recorded as cured.	read
+ADM 101/2/4/1#16	0	hysteria or functional				-		rule
+ADM 101/2/4/2#0	0	hysteria or functional				-		rule
+ADM 101/2/4/3#1	X							read
+ADM 101/2/8A#1	0	hysteria or functional				-		rule
+ADM 101/2/8A#8	0	melancholia		despair	refused a last goodbye to her husband	died	"Given herself up to despair" from the day she boarded, because the gaol would not let her say goodbye to her husband.	read
+ADM 101/2/8B#3	0	other neurological		memory loss	concussion	recovered	Memory patchy for six weeks after a blow to the head.	read
+ADM 101/2/9/2#34	0	intellectual disability or dementia				landed to hospital		read
+ADM 101/2/9/3#5	X							read
+ADM 101/2/9/3#9	0	intellectual disability or dementia		silliness;quarrels		landed to asylum		read
+ADM 101/3/1#5	0	epilepsy or seizures				recovered		read
+ADM 101/3/1#22	0	epilepsy or seizures				-		rule
+ADM 101/3/2/1#4	3	psychosis or mania	RP	excitement;violence		landed to hospital		read
+ADM 101/3/2/1#10	0	intellectual disability or dementia				died	"A poor helpless creature deficient in intellect", who died of dysentery.	read
+ADM 101/3/2/3#1	0	epilepsy or seizures				-		rule
+ADM 101/3/2/3#9	0	epilepsy or seizures				-		rule
+ADM 101/3/2/3#24	3	psychosis or mania				landed to hospital		read
+ADM 101/3/4/2#6	0	epilepsy or seizures				-		rule
+ADM 101/3/4/2#14	2	psychosis or mania				-		read
+ADM 101/3/4/2#23	0	epilepsy or seizures				-		rule
+ADM 101/3/4/3#19	X							read
+ADM 101/3/4/4#5	3	psychosis or mania		sleepless;excitement;absurd talk		-	Headache and sleeplessness, then a "morbid excitement" with absurd talk on every subject.	read
+ADM 101/3/4/4#6	0	epilepsy or seizures				-		rule
+ADM 101/3/4/4#10	0	epilepsy or seizures		seizures;severe disability		died	Seventy-two fits aboard, then death.	read
+ADM 101/3/5/2#14	2	psychosis or mania		furious delirium	drinking after bedtime	landed to hospital	The first of John Wilson's five admissions at Bermuda. The surgeon already suspected a chronic disease of the brain.	read
+ADM 101/3/5/2#20	1	delirium		violent;headache		recovered	"Furiously" delirious, with red eyes and a hot head.	read
+ADM 101/3/5/2#22	0	hysteria or functional				-		rule
+ADM 101/3/5/3#20	2	psychosis or mania		furious delirium;headache		landed to hospital	The same John Wilson, aboard his hulk: furious delirium between two admissions.	read
+ADM 101/3/5/3#23	3	psychosis or mania		incoherent;irritable		-	Messmates noticed him turn strange, quick and incoherent; back from hospital after a month, then sent in again.	read
+ADM 101/3/5/3#24	X							read
+ADM 101/3/5/4#1	0	epilepsy or seizures		violent convulsions		recovered		read
+ADM 101/3/5/4#3	1	delirium		violent;headache	fever	sent to hospital	Attacked overnight with "furious" delirium and headache.	read
+ADM 101/3/5/4#4	0	delirium		headache		sent to hospital	Repeated attacks of violent headache and delirium.	read
+ADM 101/3/5/4#9	3	epilepsy with psychosis		terrifying visions;convulsive movements;fear of death		recovered	Convulsive movements with "raving about horrible and frightful objects". Clear in four days.	read
+ADM 101/3/6/1#8	X							rule
+ADM 101/3/6/2#9	0	alcohol		violence	spirits	landed to hospital		read
+ADM 101/3/7/3#50	1	alcohol				-		rule
+ADM 101/3/7/4#9	0	epilepsy or seizures				-		rule
+ADM 101/4/2/1#8	X							read
+ADM 101/4/2/3#6	X							read
+ADM 101/4/3/1#30	0	epilepsy or seizures				-		rule
+ADM 101/4/5/2#9	0	delirium				-		rule
+ADM 101/4/5/3#1	0	delirium				-		rule
+ADM 101/4/5/3#9	X							read
+ADM 101/4/5/4#11	0	epilepsy or seizures				recovered		read
+ADM 101/4/6/1#4	X							rule
+ADM 101/4/6/3#11	1	melancholia				recovered		read
+ADM 101/4/7#3	0	epilepsy or seizures				-		rule
+ADM 101/4/7#12	0	melancholia		low mood;anxiety		-		read
+ADM 101/5/1#16	0	delirium				-		rule
+ADM 101/5/4/3#19	X							read
+ADM 101/5/4/3#20	0	delirium				-		rule
+ADM 101/5/4/4#2	0	epilepsy or seizures	P	seizure;breathless		died		read
+ADM 101/5/4/4#10	1	delirium		deaf;asked when the boat was leaving to take him home to his mother	fever	-	Deaf and delirious, he kept asking the surgeon when he would get the boat home to his mother and sisters.	read
+ADM 101/5/4/4#16	X							read
+ADM 101/5/4/5#7	X							rule
+ADM 101/5/6/5#31	0	melancholia		low mood;ravenous appetite	a boy's death	died	A Black English-born convict, ravenous yet wasting, who collapsed after a boy in the next berth died.	read
+ADM 101/5/10/2#5	0	epilepsy or seizures				-		rule
+ADM 101/5/10/3#19	X							rule
+ADM 101/5/11/1#41	0	epilepsy or seizures				-		rule
+ADM 101/5/11/2#13	0	epilepsy or seizures				-		rule
+ADM 101/5/11/2#38	0	infant convulsions				-		rule
+ADM 101/5/11/2#43	1	intellectual disability or dementia				landed to hospital		read
+ADM 101/5/11/2#44	1	intellectual disability or dementia				landed to hospital		read
+ADM 101/5/11/3#18	0	infant convulsions				-		rule
+ADM 101/5/11/3#20	1	intellectual disability or dementia				landed to hospital		read
+ADM 101/5/11/3#21	1	intellectual disability or dementia				landed to hospital		read
+ADM 101/6/3#7	2	psychosis or mania				recovered		read
+ADM 101/6/4/1#3	0	hysteria or functional				-		rule
+ADM 101/6/4/1#16	0	epilepsy or seizures				recovered		read
+ADM 101/6/4/1#24	0	hysteria or functional				-		rule
+ADM 101/6/4/1#26	0	hysteria or functional				-		rule
+ADM 101/6/4/1#29	0	hysteria or functional				-		rule
+ADM 101/6/4/1#32	0	hysteria or functional				-		rule
+ADM 101/6/5/1#5	0	epilepsy or seizures				-		rule
+ADM 101/6/5/2#7	0	epilepsy or seizures				-		rule
+ADM 101/6/6/2#34	0	delirium				-		rule
+ADM 101/6/6/3#4	2	intellectual disability or dementia		refuses food		died	Rejected for "apparent mental imbecility", then accepted once a translator was found; deranged within days and dead in ten weeks.	read
+ADM 101/6/8#2	0	hysteria or functional				-		rule
+ADM 101/6/8#3	0	infant convulsions				-		rule
+ADM 101/7/1/2#23	0	melancholia		health worries		recovered	Listed as hypochondriasis for a month.	read
+ADM 101/7/2/1#15	1	intellectual disability or dementia				-		read
+ADM 101/7/2/2#9	2	melancholia		announced the hour of his own death;tired of the voyage		died	Made his will, named the hour he would die, and died a day late with nothing physically wrong. The purest "giving up" death in the set.	read
+ADM 101/7/2/2#10	0	melancholia		guilt;mute with others;lump in the throat		recovered	A secret on his mind, silence, and a throat that would not swallow. It cleared in seven weeks.	read
+ADM 101/7/2/2#11	X							read
+ADM 101/7/2/3#1	X							read
+ADM 101/7/3/1#2	0	epilepsy or seizures		something like epilepsy		-		read
+ADM 101/7/3/2#1	0	delirium		struggled with his attendants	tuberculosis	died		read
+ADM 101/7/3/2#3	3	psychosis or mania	R	strange for a fortnight;threats;biting;headache		recovered	Up at night hunting for his musket to shoot someone he would not name; days later he attacked his wife. Six men held him while he was bled of 40 ounces.	read
+ADM 101/7/3/3#0	X							read
+ADM 101/7/6/1#7	0	hysteria or functional				-		rule
+ADM 101/7/6/1#23	0	epilepsy or seizures				-		rule
+ADM 101/7/9/2#33	0	epilepsy or seizures				-		rule
+ADM 101/7/10/2#13	X							rule
+ADM 101/7/10/4#11	X							rule
+ADM 101/7/10/4#12	X							rule
+ADM 101/8/2/3#11	X							rule
+ADM 101/8/3A#19	X							read
+ADM 101/8/4/2#17	1	psychosis or mania				-	First of five admissions in thirteen months for one convict at the Bermuda naval hospital, by turns delirium, melancholia and mania.	read
+ADM 101/8/4/3#3	2	psychosis or mania				-	First entry of a man whose melancholia becomes mania three months later.	read
+ADM 101/8/4/5#3	2	psychosis or mania				-		read
+ADM 101/8/4/5#5	2	psychosis or mania				-		read
+ADM 101/8/4/7#3	2	psychosis or mania				-	Fifth and last admission of the same man.	read
+ADM 101/8/4/9#13	0	epilepsy or seizures				-		rule
+ADM 101/8/4/15#17	2	psychosis or mania				-		read
+ADM 101/8/4/23#24	1	alcohol				-		rule
+ADM 101/8/4/25/1#5	0	epilepsy or seizures				-		rule
+ADM 101/8/4/25/2#16	0	epilepsy or seizures				-		rule
+ADM 101/8/4/27#17	1	alcohol				-		rule
+ADM 101/8/4/28#10	0	epilepsy or seizures						read
+ADM 101/8/4/29#10	0	epilepsy or seizures				-		rule
+ADM 101/12/1/1#3	0	epilepsy or seizures				-		rule
+ADM 101/12/1/1#5	3	psychosis or mania	F			-		read
+ADM 101/12/1/1#31	3	psychosis or mania				recovered		read
+ADM 101/12/1/2#30	0	epilepsy or seizures				-		rule
+ADM 101/12/1/3#18	3	psychosis or mania				-		read
+ADM 101/12/1/3#19	0	epilepsy or seizures				-		rule
+ADM 101/12/1/3#29	3	psychosis or mania				recovered		read
+ADM 101/12/1/4#2	3	psychosis or mania				-		read
+ADM 101/12/3/3#7	0	delirium		wished for raw bacon	chest infection	-		read
+ADM 101/12/4#8	0	feigned or doubted	D	starved himself;pretended sickness	to avoid transportation	died	Had starved himself out of two earlier sailings. He was sent aboard wasted, and died of dysentery at sea.	read
+ADM 101/12/4#14	X							rule
+ADM 101/12/5/1#36	0	epilepsy or seizures				-		rule
+ADM 101/12/8/1#8	X							rule
+ADM 101/13/1/5#16	X							read
+ADM 101/13/3/2#5	X							rule
+ADM 101/13/4#26	X							rule
+ADM 101/13/4#28	X							rule
+ADM 101/13/5#2	0	feigned or doubted	D	starved himself for days;self-made haemorrhoids	to avoid transportation	recovered	Had dodged the last two ships. This time he starved himself and used soap to give himself piles, until the jailor told on him and two pieces of the soap fell out.	read
+ADM 101/13/6#6	X							read
+ADM 101/13/6#11	1	delirium		low mood;delirium	grief at leaving England	-		read
+ADM 101/13/6#16	0	hysteria or functional				-		rule
+ADM 101/13/6#21	0	melancholia		silent grief	parted from her mother	died	Her sister told the surgeon that she had grieved in silence since leaving their mother. Died of a chest complaint.	read
+ADM 101/13/7#7	0	hysteria or functional				-		rule
+ADM 101/13/7#12	0	hysteria or functional				-		rule
+ADM 101/13/7#13	0	hysteria or functional				-		rule
+ADM 101/13/9/4#10	0	epilepsy or seizures			childbirth; the surgeon blamed salt pork		Three convulsions the day after she gave birth. The nurse was blamed for letting her eat salt pork.	read
+ADM 101/14/1#1	2	psychosis or mania				died	Died at sea after nineteen days of mania.	read
+ADM 101/14/1#14	X							read
+ADM 101/14/2/1#5	0	hysteria or functional		long severe fits that looked epileptic		recovered	Long, severe attacks that looked like epilepsy and kept coming back for four months.	read
+ADM 101/14/2/1#9	0	hysteria or functional				-		rule
+ADM 101/14/2/2#0	0	epilepsy or seizures				-		rule
+ADM 101/14/2/2#24	2	melancholia		low mood;self-neglect after great neatness;memory loss	all her clothes stolen	landed to hospital	A fastidious young Frenchwoman who turned melancholy and let herself go completely after the others stole every stitch she owned.	read
+ADM 101/14/2/2#29	0	epilepsy or seizures				-		rule
+ADM 101/14/2/2#34	0	epilepsy or seizures				-		rule
+ADM 101/14/2/2#35	0	epilepsy or seizures				-		rule
+ADM 101/14/2/2#40	0	epilepsy or seizures				-		rule
+ADM 101/14/2/2#42	0	hysteria or functional				-		rule
+ADM 101/14/2/3#21	0	epilepsy or seizures				-		rule
+ADM 101/14/2/3#22	0	epilepsy or seizures				-		rule
+ADM 101/14/2/3#40	0	hysteria or functional				-		rule
+ADM 101/14/6/1#42	2	psychosis or mania				recovered		read
+ADM 101/14/6/2#44	0	hysteria or functional				-		rule
+ADM 101/14/6/3#8	2	melancholia	S	sullen;withdrawal;threats		-	Sullen and solitary, kept under constant watch, and threatening "some outrage". Entered as amentia, mental alienation and melancholy by turns.	read
+ADM 101/15/1/1#10	3	puerperal				died		read
+ADM 101/15/1/2#15	3	puerperal	R	laughing and crying;incoherent;agitation	stillbirth three weeks before	died	Three weeks after a stillbirth her husband saw her turn strange; a prisoner's flogging tipped her into weeks of laughing, crying and incoherence. Doused with sea water until she died.	read
+ADM 101/15/1/2#19	X							read
+ADM 101/15/1/2#26	X							read
+ADM 101/15/2/2#10	0	epilepsy or seizures				-		rule
+ADM 101/15/2/2#19	0	melancholia		low mood		died		read
+ADM 101/15/3/1#19	2	melancholia				died		read
+ADM 101/15/3/3#19	2	melancholia		guilt;late delirium	remorse	died		read
+ADM 101/15/4/5#12	1	melancholia				died	Three days on the list with melancholia, then death.	read
+ADM 101/15/6B#21	X							rule
+ADM 101/15/7/3#36	0	delirium			fever	died		read
+ADM 101/16/4#13	0	hysteria or functional				-		rule
+ADM 101/16/6/1#1	0	epilepsy or seizures				-		rule
+ADM 101/16/6/1#8	0	epilepsy or seizures				-		rule
+ADM 101/16/6/1#26	0	epilepsy or seizures				-		rule
+ADM 101/16/7#8	X							read
+ADM 101/16/7#13	1	delirium		raging;blasphemous;extreme fear of death	dysentery	died	Dying of dysentery, he could not be kept in bed and raged at the damnation he was sure was waiting for him.	read
+ADM 101/16/7#17	X							read
+ADM 101/16/8/1#3	0	feigned or doubted	D	pain;said that he vomited blood;not eating	wanted to be put ashore	sent back to prison	The surgeon could find nothing wrong but a fast pulse and a month of not eating. Sent back to gaol for swearing at the nurses.	read
+ADM 101/16/9/2#4	0	epilepsy or seizures				-		rule
+ADM 101/16/9/2#13	0	epilepsy or seizures	P	headache		recovered		read
+ADM 101/16/9/2#27	0	epilepsy or seizures				-		rule
+ADM 101/16/9/3#9	X							read
+ADM 101/16/9/6#21	0	epilepsy or seizures				-		rule
+ADM 101/16/9/6#44	0	epilepsy or seizures				-		rule
+ADM 101/16/9/7#1	0	epilepsy or seizures				-		rule
+ADM 101/16/9/8#6	0	epilepsy or seizures				-		rule
+ADM 101/16/9/8#22	X							read
+ADM 101/16/9/8#23	X							read
+ADM 101/16/10/2#4	0	melancholia		low mood	transported for life over the death of a ship's boy	died	A young schooner captain, "mild and harmless", convicted of manslaughter. Low, then fever.	read
+ADM 101/17/1/3#0	0	epilepsy or seizures				-		rule
+ADM 101/17/1/5#0	X							read
+ADM 101/17/3A/1#8	0	hysteria or functional				-		rule
+ADM 101/17/3A/2#12	0	hysteria or functional				-		rule
+ADM 101/17/3A/2#13	0	hysteria or functional				-		rule
+ADM 101/17/3B#28	0	epilepsy or seizures				recovered		read
+ADM 101/17/3B#29	2	psychosis or mania				-	An army lieutenant sent to the Liverpool asylum.	read
+ADM 101/17/3B#38	0	epilepsy or seizures				recovered		read
+ADM 101/17/3B#39	2	melancholia		low mood, or "a paroxysm"		landed to asylum	An army lieutenant, a passenger, handed over to a doctor at the Liverpool asylum.	read
+ADM 101/17/4/2#3	X							rule
+ADM 101/17/4/3#2	X							rule
+ADM 101/17/5/1#5	0	melancholia	-	no appetite;extremely emaciated;no disease found	"affection of the mind"	recovered	A convict of 58 who wasted for three months from an "affection of the mind", with nothing else wrong. Kept alive on baths, wine and food from the captain's table, he was landed "in good spirits".	read
+ADM 101/17/7/1#21	0	epilepsy or seizures				-		rule
+ADM 101/17/7/1#28	0	hysteria or functional				-		rule
+ADM 101/17/7/4#0	X							read
+ADM 101/17/9/2#2	0	melancholia		low mood	respectable upbringing, life sentence	died		read
+ADM 101/17/10/2#5	0	epilepsy or seizures				-		rule
+ADM 101/17/10/3#31	0	delirium		disturbed at times	an infected leg wound	sent to hospital	His mind was "at times slightly disordered" while the wound was infected.	read
+ADM 101/17/10/4#3	0	infant convulsions				-		rule
+ADM 101/18/1/2#12	0	delirium				-		rule
+ADM 101/18/1/8#5	0	delirium				-		rule
+ADM 101/18/1/10#33	0	melancholia		low mood;presentiment of death		died	Told them on admission he "would not give us much trouble long", and was right.	read
+ADM 101/18/2/1#4	1	delirium		incoherent about family		landed to hospital	A 19-year-old at Cove, talking incoherently of his friends and relatives.	read
+ADM 101/18/4#7	X							rule
+ADM 101/19/1/1#25	X							read
+ADM 101/19/1/4#3	X							read
+ADM 101/19/1/4#4	0	hysteria or functional		fits each evening			A male convict with evening fits of hysteria in 1819.	read
+ADM 101/19/1/5#2	X							read
+ADM 101/19/1/5#3	X							read
+ADM 101/19/1/5#6	X							read
+ADM 101/19/1/5#7	0	melancholia		low mood;delirium	leaving wife and three children	died	Desponding since he left his wife and children; dead in low delirium.	read
+ADM 101/19/1/9#2	X							rule
+ADM 101/19/1/10#1	X							read
+ADM 101/19/1/10#7	X							read
+ADM 101/19/3/1#16	0	melancholia		low mood;nervous;refused treatment	scurvy	died	Died of scurvy while refusing the medicine. The surgeon wrote of a "disease of mind as well as body".	read
+ADM 101/19/3/2#11	0	epilepsy or seizures				-		rule
+ADM 101/19/3/2#17	X							read
+ADM 101/19/4/1#21	0	epilepsy or seizures				-		rule
+ADM 101/19/5#6	0	epilepsy or seizures				died		read
+ADM 101/19/6/8#20	X							rule
+ADM 101/19/7#20	1	psychosis or mania				-		read
+ADM 101/19/7#41	2	psychosis or mania		incoherent;wild look;giddiness		recovered	Talking incoherently, with "wildness in his looks". Listed two days before John Ford, and well the same day.	read
+ADM 101/19/7#42	1	psychosis or mania		eccentric behaviour;giddiness		recovered	"Peculiar eccentricity in his conduct", two days after John Williams went on the list. Both were well on 7 March.	read
+ADM 101/20/1/4#13	0	delirium				-		rule
+ADM 101/20/2/1#27	0	epilepsy or seizures				-		rule
+ADM 101/20/3/1#1	0	hysteria or functional				-		rule
+ADM 101/20/3/1#2	0	hysteria or functional				-		rule
+ADM 101/20/3/1#11	0	hysteria or functional				-		rule
+ADM 101/20/3/1#15	0	hysteria or functional				-		rule
+ADM 101/20/3/1#16	0	hysteria or functional				-		rule
+ADM 101/20/3/1#17	0	hysteria or functional				-		rule
+ADM 101/20/3/1#18	0	hysteria or functional				-		rule
+ADM 101/20/3/1#22	0	hysteria or functional				-		rule
+ADM 101/20/3/1#23	0	hysteria or functional				-		rule
+ADM 101/20/3/1#24	0	hysteria or functional				-		rule
+ADM 101/20/3/1#25	0	hysteria or functional				-		rule
+ADM 101/20/3/1#26	0	hysteria or functional				-		rule
+ADM 101/20/3/1#27	0	hysteria or functional				-		rule
+ADM 101/20/3/1#28	0	hysteria or functional				-		rule
+ADM 101/20/3/1#29	0	hysteria or functional				-		rule
+ADM 101/20/3/1#31	0	hysteria or functional				-		rule
+ADM 101/20/3/1#32	0	hysteria or functional				-		rule
+ADM 101/20/3/1#36	0	hysteria or functional				-		rule
+ADM 101/20/3/1#39	0	hysteria or functional				-		rule
+ADM 101/20/3/1#40	0	hysteria or functional				-		rule
+ADM 101/20/3/1#41	0	hysteria or functional				-		rule
+ADM 101/20/3/1#42	0	hysteria or functional				-		rule
+ADM 101/20/3/1#43	0	hysteria or functional				-		rule
+ADM 101/20/3/1#44	0	hysteria or functional				-		rule
+ADM 101/20/3/1#45	0	hysteria or functional				-		rule
+ADM 101/20/3/1#46	0	hysteria or functional				-		rule
+ADM 101/20/3/1#48	0	hysteria or functional				-		rule
+ADM 101/20/3/2#13	0	hysteria or functional				-		rule
+ADM 101/20/3/2#22	0	hysteria or functional				-		rule
+ADM 101/20/3/2#34	0	hysteria or functional				-		rule
+ADM 101/20/3/2#35	0	hysteria or functional				-		rule
+ADM 101/20/7/1#8	0	delirium				-		rule
+ADM 101/20/7/1#10	2	psychosis or mania				recovered		read
+ADM 101/21/2/1#7	1	melancholia		wandering mind;dwelt on his only son;not eating	his sentence, and the son he had left	died	His mind had been "wandering" since his conviction, always back to his only son. Boarded already wasted.	read
+ADM 101/21/4/1#14	1	alcohol				-		rule
+ADM 101/21/4/1#39	0	epilepsy or seizures				-		rule
+ADM 101/21/4/1#41	0	melancholia		fever;colic		recovered		read
+ADM 101/21/4/1#44	0	infant convulsions				-		rule
+ADM 101/21/4/2#39	1	intellectual disability or dementia		refuses food;starvation		landed to hospital	A 19-year-old wasted by "perverse and protracted starvation"; the surgeon queried amentia.	read
+ADM 101/21/4/3#16	X							read
+ADM 101/21/5/2#1	0	hysteria or functional				-		rule
+ADM 101/21/5/2#30	1	delirium		fatuity	typhus	-		read
+ADM 101/21/5/3#44	1	melancholia				landed to hospital		read
+ADM 101/21/5/3#51	0	infant convulsions				-		rule
+ADM 101/21/5/4#6	0	infant convulsions				-		rule
+ADM 101/21/5/4#12	0	infant convulsions				-		rule
+ADM 101/21/5/4#13	0	infant convulsions				-		rule
+ADM 101/21/5/4#18	0	infant convulsions				-		rule
+ADM 101/21/5/4#20	0	infant convulsions				-		rule
+ADM 101/21/5/4#21	X							read
+ADM 101/21/5/4#23	X							read
+ADM 101/21/5/5#3	1	melancholia	S	low mood;wild and hysterical		landed to hospital		read
+ADM 101/21/5/5#5	X							read
+ADM 101/21/6#30	0	hysteria or functional				-		rule
+ADM 101/21/6#31	0	hysteria or functional				-		rule
+ADM 101/21/6#32	0	hysteria or functional				-		rule
+ADM 101/21/6#33	2	psychosis or mania				-		read
+ADM 101/21/7B/2#27	X							rule
+ADM 101/21/9/1#12	0	melancholia		low mood	separation from family	recovered		read
+ADM 101/22/1/1#0	X							read
+ADM 101/22/1/1#9	0	epilepsy or seizures				-		rule
+ADM 101/22/2/1#1	0	melancholia		low mood;ate little		died	Pensive on the hulk, "ever brooding over some deep and secret grief".	read
+ADM 101/22/2/1#4	0	intellectual disability or dementia		fever		died	Treated as an imbecile by his mates; the surgeon could not tell what was the fever and what was his dialect.	read
+ADM 101/22/2/1#8	0	melancholia	S			died		read
+ADM 101/22/2/1#9	X							read
+ADM 101/22/2/2#1	X							read
+ADM 101/22/3/1#1	0	epilepsy or seizures				-		rule
+ADM 101/22/3/2#7	0	melancholia		hypochondria		-		read
+ADM 101/22/5/2#44	0	delirium				-		rule
+ADM 101/22/5/3#11	0	delirium				-		rule
+ADM 101/22/5/3#14	X							read
+ADM 101/22/9#10	2	psychosis or mania				landed to hospital	"Affectation of the mind": listed and sent to hospital on the same day, as the voyage ended.	read
+ADM 101/22/10B#4	X							read
+ADM 101/23/2/5#9	X							read
+ADM 101/23/2/5#14	0	epilepsy or seizures				-		rule
+ADM 101/23/2/5#27	X							read
+ADM 101/23/3/1#8	X							read
+ADM 101/23/3/3#5	X							rule
+ADM 101/23/4/1#29	0	melancholia	SP	low mood;weakness;loss of appetite	gaol	recovered	"Low and desponding" since an attempt on his life in the county gaol.	read
+ADM 101/23/6/2#9	0	hysteria or functional				-		rule
+ADM 101/23/6/2#10	0	hysteria or functional				-		rule
+ADM 101/23/6/2#11	0	hysteria or functional				-		rule
+ADM 101/23/6/2#12	X							read
+ADM 101/23/6/2#13	3	epilepsy with psychosis	RP	seizures;excitement;incoherent	heat	died		read
+ADM 101/23/6/2#16	X							read
+ADM 101/23/7/1#8	0	epilepsy or seizures				-		rule
+ADM 101/23/7/1#9	0	epilepsy or seizures				-		rule
+ADM 101/23/7/1#10	0	epilepsy or seizures				-		rule
+ADM 101/23/7/1#34	X							read
+ADM 101/23/7/14#11	X							read
+ADM 101/23/7/14#13	0	epilepsy or seizures				recovered	Kept on as the hospital's assistant so that the surgeon could watch him. No more fits.	read
+ADM 101/23/7/15#5	X							read
+ADM 101/23/8/1#31	0	delirium				-		rule
+ADM 101/23/8/2#13	2	psychosis or mania			solitary confinement	-		read
+ADM 101/23/8/3#2	1	delirium		severe headache;irritable	floggings and solitary confinement	recovered		read
+ADM 101/23/8/3#7	2	psychosis or mania		excitable	long solitary confinement	-	Bowel illness and mania in a man long punished with solitary confinement.	read
+ADM 101/23/8/3#10	X							read
+ADM 101/24/1/1#4	X							read
+ADM 101/24/1/1#25	0	intellectual disability or dementia				-	An old woman recorded as "an idiot" on a female convict ship.	read
+ADM 101/24/3/1#10	0	epilepsy or seizures				-		rule
+ADM 101/24/3/1#11	1	hysteria or functional	D	not eating for days;refused medicine;would not move		recovered	Refused food for days, refused medicine and would not stir, which the surgeon put down to "tricks, perversity of mind" and laziness. Declared herself well after a large blister.	read
+ADM 101/24/3/1#12	0	-		fits of passion;convinced she would die		recovered	A 14-year-old convict aboard with her mother, convinced that she was dying. She was not.	read
+ADM 101/24/3/1#14	1	melancholia		not eating;barely spoke;barely moved		recovered	Six feet tall and silent. She had eaten nothing for so long that her pulse was fading, and it was "extremely difficult" to get her to move.	read
+ADM 101/24/3/2#4	0	infant convulsions				-		rule
+ADM 101/24/3/2#13	X							read
+ADM 101/24/3/2#14	0	infant convulsions				-		rule
+ADM 101/24/3/3#1	0	epilepsy or seizures	P	fits;pain		-		read
+ADM 101/24/3/3#40	0	epilepsy or seizures				-		rule
+ADM 101/24/3/4#29	0	epilepsy or seizures				-		rule
+ADM 101/24/3/5#1	X							read
+ADM 101/24/5#9	0	hysteria or functional				recovered		read
+ADM 101/24/8/1#1	0	hysteria or functional				-		rule
+ADM 101/24/8/1#3	0	hysteria or functional				-		rule
+ADM 101/24/8/1#8	0	hysteria or functional				-		rule
+ADM 101/24/8/1#34	0	hysteria or functional				-		rule
+ADM 101/24/8/1#36	0	hysteria or functional				-		rule
+ADM 101/24/8/2#0	0	hysteria or functional				-		rule
+ADM 101/24/8/2#1	0	hysteria or functional				-		rule
+ADM 101/24/8/2#5	0	hysteria or functional				-		rule
+ADM 101/24/8/2#9	0	hysteria or functional				-		rule
+ADM 101/24/8/2#13	0	hysteria or functional				-		rule
+ADM 101/24/9/1#11	2	psychosis or mania				-	A 61-year-old embarked insane; his fellow prisoners said the hulk officers must have known.	read
+ADM 101/24/11/2#11	0	feigned or doubted	D			recovered	A troublemaker of sixteen who "attempted to feign illness". He also had scurvy.	read
+ADM 101/25/2#17	X							rule
+ADM 101/25/3#11	0	melancholia		general despondency		recovered	Old men from inland Ireland who had never seen the sea.	read
+ADM 101/25/4#7	0	feigned or doubted	D	feigned catalepsy	to escape a swindling charge	recovered	Feigned catalepsy to dodge being caught for swindling. The surgeon only found out afterwards.	read
+ADM 101/25/5A/1#10	2	psychosis or mania				-		read
+ADM 101/25/5A/1#11	2	psychosis or mania				-		read
+ADM 101/25/5A/1#23	0	infant convulsions				-		rule
+ADM 101/25/5A/1#27	0	infant convulsions				-		rule
+ADM 101/25/5A/3#3	0	infant convulsions				-		rule
+ADM 101/25/5A/3#6	0	infant convulsions				-		rule
+ADM 101/25/5A/3#8	0	infant convulsions				-		rule
+ADM 101/25/5B/2#8	1	alcohol				-		rule
+ADM 101/25/5B/2#29	1	alcohol				-		rule
+ADM 101/25/5B/3#13	0	epilepsy or seizures				-		rule
+ADM 101/25/5B/3#14	1	alcohol				-		rule
+ADM 101/25/5B/3#15	0	epilepsy or seizures				-		rule
+ADM 101/25/6/1#13	0	nostalgia				died		read
+ADM 101/25/6/1#25	0	other neurological		paralysis;palpitations	the treadmill at Millbank	landed to hospital	She blamed the prison treadmill for ruining her health. Two Millbank surgeons had argued over whether she was fit to be transported at all.	read
+ADM 101/25/6/1#28	X							read
+ADM 101/25/6/2#3	0	nostalgia		low mood;withdrawal;aversion to moving		died		read
+ADM 101/25/6/2#7	X							read
+ADM 101/25/7/1#27	0	hysteria or functional				-		rule
+ADM 101/25/7/1#35	0	hysteria or functional				-		rule
+ADM 101/25/7/1#48	0	hysteria or functional				-		rule
+ADM 101/25/8/6#1	0	epilepsy or seizures				-		rule
+ADM 101/26/1/1#7	X							rule
+ADM 101/26/1/1#9	X							rule
+ADM 101/26/3/4#47	0	epilepsy or seizures				-		rule
+ADM 101/26/4/1#20	2	psychosis or mania				-		read
+ADM 101/26/4/2#9	2	psychosis or mania				-		read
+ADM 101/26/6/3#11	0	epilepsy or seizures				-		rule
+ADM 101/26/6/3#21	0	hysteria or functional				-		rule
+ADM 101/26/6/4#20	X							read
+ADM 101/26/6/5#5	X							read
+ADM 101/26/7#3	0	other neurological		paralysis		died	Paralysed in all four limbs and dead in three days; not a psychiatric case.	read
+ADM 101/26/9/1#9	X							read
+ADM 101/26/9/2#18	0	epilepsy or seizures				-		rule
+ADM 101/26/9/2#40	0	melancholia		health worries		recovered	Listed as "hypochondria" for eleven days.	read
+ADM 101/27/2/1#34	0	infant convulsions				-		rule
+ADM 101/27/2/2#19	0	infant convulsions				-		rule
+ADM 101/27/3/6#3	X							rule
+ADM 101/27/4/3#14	0	delirium				-		rule
+ADM 101/27/4/5#4	X							rule
+ADM 101/27/6/2#23	0	epilepsy or seizures				-		rule
+ADM 101/27/6/5#22	2	psychosis or mania		phthisis		-	Early consumption, then monomania.	read
+ADM 101/28/2/1#20	X							read
+ADM 101/28/3#5	0	hysteria or functional				-		rule
+ADM 101/28/3#7	0	hysteria or functional				-		rule
+ADM 101/29/3/3#1	X							read
+ADM 101/29/5/1#11	0	delirium				-		rule
+ADM 101/29/5/1#13	X							read
+ADM 101/29/6/2#3	1	delirium		talking strangely;lucid intervals	chronic liver disease	died	His messmates heard him "talking strangely" in the night. He slid between sense and nonsense until he died.	read
+ADM 101/29/7/1#20	0	hysteria or functional				-		rule
+ADM 101/29/7/1#29	0	hysteria or functional				-		rule
+ADM 101/29/7/1#41	0	hysteria or functional				-		rule
+ADM 101/29/7/2#13	0	hysteria or functional				-		rule
+ADM 101/29/7/2#39	0	hysteria or functional				-		rule
+ADM 101/29/7/2#46	0	hysteria or functional				-		rule
+ADM 101/29/7/2#49	0	hysteria or functional				-		rule
+ADM 101/29/7/3#38	0	hysteria or functional				-		rule
+ADM 101/29/7/3#50	0	hysteria or functional				-		rule
+ADM 101/29/7/4#19	0	hysteria or functional				-		rule
+ADM 101/29/7/5#16	0	hysteria or functional				-		rule
+ADM 101/29/7/5#23	0	hysteria or functional				-		rule
+ADM 101/29/7/6#7	0	hysteria or functional				-		rule
+ADM 101/29/8#3	0	epilepsy or seizures	P	frequent severe fits in the tropics		recovered		read
+ADM 101/29/10#18	0	epilepsy or seizures	P	nervous temperament		-		read
+ADM 101/30/1#44	2	alcohol			grog	-	Eight weeks of "maniacal symptoms" put down to grog.	read
+ADM 101/30/3/1#5	0	epilepsy or seizures				-		rule
+ADM 101/30/3/1#36	0	infant convulsions				-		rule
+ADM 101/30/3/1#37	0	heat				-		rule
+ADM 101/30/3/4#28	0	epilepsy or seizures				-		rule
+ADM 101/30/3/4#32	1	melancholia		"it affected her mind"	a quarrel with a friend whose child she loved	died	Nearly well, she quarrelled with a woman whose child she was fond of. "It affected her mind and she declined and died" within two days.	read
+ADM 101/30/3/5#3	X							read
+ADM 101/30/4/1#35	0	epilepsy or seizures				-		rule
+ADM 101/30/4/3#8	X							read
+ADM 101/30/6/1#15	0	hysteria or functional				-		rule
+ADM 101/31/1A/2#5	1	melancholia				recovered	A week of melancholy, second time on the list.	read
+ADM 101/31/1B/1#18	0	melancholia		low mood		-	A soldier, barely ill, who took weeks to recover because he was "afflicted with melancholy in a great degree".	read
+ADM 101/31/2/4#27	X							read
+ADM 101/31/3/1#1	0	melancholia		low mood;seasick;weaker daily	anguish at his situation	died	Seventeen, and dead in eight days. The surgeon blamed seasickness and "anguish of mind" in equal parts.	read
+ADM 101/31/3/2#20	0	melancholia		anguish	seasickness and shame		A boy "worn out with sea sickness and anguish of mind owing to his degraded situation".	read
+ADM 101/31/4/2#4	X							rule
+ADM 101/31/5#3	X							read
+ADM 101/31/5#15	X							read
+ADM 101/32/1/2#7	0	epilepsy or seizures				-		rule
+ADM 101/32/2/2#23	0	melancholia		grief	left a wife and five children with nothing	died	The surgeon's cause of death was "excessive grief" for the wife and five children he had left with nothing.	read
+ADM 101/32/5/3#14	2	psychosis or mania				died		read
+ADM 101/32/6/1#3	1	alcohol				-		rule
+ADM 101/32/6/1#29	0	hysteria or functional				-		rule
+ADM 101/32/6/4#5	0	melancholia		low mood;refuses food;weak intellect		landed to hospital	A weak-minded arsonist who grew despondent, could not eat and wasted away with no other illness found.	read
+ADM 101/32/6/4#10	0	hysteria or functional				-		rule
+ADM 101/32/7/1#2	1	alcohol				-		rule
+ADM 101/32/7/5#0	1	alcohol				-		rule
+ADM 101/32/8/1#34	0	epilepsy or seizures				-		rule
+ADM 101/32/8/2#18	0	intellectual disability or dementia				recovered		read
+ADM 101/33/5/4#19	0	melancholia		low mood;weeping	scurvy	landed to hospital	Scurvy, "accompanied by great despondence and frequent fits of weeping".	read
+ADM 101/33/6/1#15	X							read
+ADM 101/33/6/3#19	0	feigned or doubted	D			recovered		read
+ADM 101/33/6/4#13	X							rule
+ADM 101/33/7/1#32	3	psychosis or mania				died		read
+ADM 101/33/7/3#1	3	psychosis or mania	R	wandering;mutism;laughing;abstracted;lies across the bed;biting	grief at transportation	died	Wandered at night and lay crosswise in bed, then mute, laughing or wholly abstracted; dead in a week.	read
+ADM 101/33/7/3#6	0	intellectual disability or dementia		bullied		landed to hospital	"Demi-idiot" and butt of the prison youths; came in with an eye complaint.	read
+ADM 101/33/7/3#10	X							read
+ADM 101/33/8/2#18	0	melancholia		low mood		died	Two deaths from fever that the surgeon put down to despondency.	read
+ADM 101/33/9/1#14	0	hysteria or functional				-		rule
+ADM 101/33/9/1#18	0	hysteria or functional				-		rule
+ADM 101/33/9/1#23	0	hysteria or functional				-		rule
+ADM 101/33/9/1#39	0	hysteria or functional				-		rule
+ADM 101/33/9/1#46	0	hysteria or functional				-		rule
+ADM 101/33/9/1#48	0	epilepsy or seizures				-		rule
+ADM 101/33/9/3#13	0	hysteria or functional				-		rule
+ADM 101/33/9/3#17	0	hysteria or functional				-		rule
+ADM 101/33/9/3#22	0	hysteria or functional				-		rule
+ADM 101/33/9/3#38	0	hysteria or functional				-		rule
+ADM 101/33/9/4#6	0	hysteria or functional				-		rule
+ADM 101/33/9/4#8	0	epilepsy or seizures				-		rule
+ADM 101/34/1#6	0	epilepsy or seizures	P			recovered		read
+ADM 101/34/6/2#22	X							rule
+ADM 101/34/6/3#11	X							read
+ADM 101/34/6/3#22	X							read
+ADM 101/35/1/4#16	3	epilepsy with psychosis	R	seizures;paralysed arm;excitement		-	A second fit ended in "a complete fit of mania" that took four men; he was bled of three pints and tied in a strait waistcoat cut from a hospital sheet. His arm never recovered.	read
+ADM 101/35/1/8#22	X							rule
+ADM 101/35/3/5#0	X							rule
+ADM 101/35/4/1#31	0	heat				-		rule
+ADM 101/35/4/1#37	2	psychosis or mania				-		read
+ADM 101/35/4/3#11	0	heat				-		rule
+ADM 101/35/4/3#17	3	psychosis or mania		religious delusions;guilt;withdrawal;wild look		unchanged at landing	The colonel commanding the guard ran in among the convicts with a written confession in one hand and a Bible in the other.	read
+ADM 101/35/5/1#1	0	hysteria or functional				-		rule
+ADM 101/35/5/1#7	0	hysteria or functional				-		rule
+ADM 101/35/5/1#10	0	hysteria or functional				-		rule
+ADM 101/35/5/1#12	0	hysteria or functional				-		rule
+ADM 101/35/5/1#16	0	epilepsy or seizures				-		rule
+ADM 101/35/5/1#24	0	hysteria or functional				-		rule
+ADM 101/35/5/1#25	0	hysteria or functional				-		rule
+ADM 101/35/5/1#29	0	hysteria or functional				-		rule
+ADM 101/35/5/2#2	0	hysteria or functional				-		rule
+ADM 101/35/5/2#10	0	hysteria or functional				-		rule
+ADM 101/35/5/2#16	0	hysteria or functional				-		rule
+ADM 101/35/5/2#19	0	hysteria or functional				-		rule
+ADM 101/35/5/2#31	0	hysteria or functional				-		rule
+ADM 101/35/5/2#34	0	hysteria or functional				-		rule
+ADM 101/35/5/2#41	0	epilepsy or seizures				-		rule
+ADM 101/35/6/2#17	0	epilepsy or seizures				-		rule
+ADM 101/35/7/1#13	0	epilepsy or seizures				-		rule
+ADM 101/35/7/1#14	0	epilepsy or seizures				-		rule
+ADM 101/35/7/1#16	0	hysteria or functional		believed that she was pregnant		recovered	False pregnancy: she looked it and was sure of it, due in mid August. By 1 November all signs had gone.	read
+ADM 101/35/7/1#19	0	epilepsy or seizures				-		rule
+ADM 101/35/7/1#21	0	infant convulsions				-		rule
+ADM 101/35/7/1#25	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#6	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#12	0	infant convulsions				-		rule
+ADM 101/35/7/3#16	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#17	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#22	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#26	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#27	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#28	0	epilepsy or seizures				-		rule
+ADM 101/35/7/3#37	0	epilepsy or seizures				-		rule
+ADM 101/35/7/4#5	0	epilepsy or seizures				-		rule
+ADM 101/35/7/4#8	0	epilepsy or seizures				-		rule
+ADM 101/35/7/4#29	0	epilepsy or seizures				-		rule
+ADM 101/36/2/1#18	X							read
+ADM 101/36/2/2#15	X							rule
+ADM 101/36/3#9	X							read
+ADM 101/36/6/2#8	0	melancholia		hypochondria		-		read
+ADM 101/36/6/2#17	0	epilepsy or seizures				-		rule
+ADM 101/36/6/2#42	0	hysteria or functional				-		rule
+ADM 101/36/6/2#47	0	hysteria or functional				-		rule
+ADM 101/36/6/2#48	0	hysteria or functional				-		rule
+ADM 101/36/6/3#3	0	infant convulsions				-		rule
+ADM 101/36/6/4#3	0	epilepsy or seizures				-		rule
+ADM 101/36/6/4#28	0	melancholia		low mood;grieving;not eating	parted from her parents	recovered	Grieving for home and parents and barely eating since she sailed, then fever.	read
+ADM 101/36/6/5#3	X							read
+ADM 101/36/6/5#4	X							read
+ADM 101/36/7/5#12	X							read
+ADM 101/37/2/1#2	0	epilepsy or seizures				-		rule
+ADM 101/37/2/2#33	1	melancholia				landed to hospital		read
+ADM 101/37/2/3#21	1	melancholia		liver complaint		landed to hospital		read
+ADM 101/37/6A#7	0	heat				-		rule
+ADM 101/37/7/2#16	X							read
+ADM 101/37/8/2#23	0	epilepsy or seizures				-		rule
+ADM 101/38/1/8#26	X							rule
+ADM 101/38/2/1#13	X							read
+ADM 101/38/2/2#11	X							read
+ADM 101/38/2/2#20	X							read
+ADM 101/38/4#8	0	delirium				-		rule
+ADM 101/38/6/3#9	X							rule
+ADM 101/38/7/3#0	X							read
+ADM 101/39/1/1#19	0	epilepsy or seizures				-		rule
+ADM 101/39/1/2#10	0	epilepsy or seizures				-		rule
+ADM 101/39/1/3#10	X							read
+ADM 101/39/2/1#20	0	hysteria or functional				-		rule
+ADM 101/39/2/1#21	0	hysteria or functional				-		rule
+ADM 101/39/2/1#32	0	infant convulsions				-		rule
+ADM 101/39/2/2#4	0	hysteria or functional				-		rule
+ADM 101/39/2/2#5	0	hysteria or functional				-		rule
+ADM 101/39/2/2#22	0	hysteria or functional				-		rule
+ADM 101/39/2/2#23	0	infant convulsions				-		rule
+ADM 101/39/2/2#38	0	infant convulsions				-		rule
+ADM 101/39/2/3#1	X							read
+ADM 101/39/2/3#3	0	infant convulsions				-		rule
+ADM 101/39/2/3#7	X							read
+ADM 101/39/2/3#9	0	hysteria or functional				-		rule
+ADM 101/39/2/3#10	0	infant convulsions				-		rule
+ADM 101/39/2/3#14	0	infant convulsions				-		rule
+ADM 101/39/2/4#0	0	feigned or doubted	D			-		read
+ADM 101/39/3/1#17	0	melancholia		low mood;refuses medicine and food		died		read
+ADM 101/39/4/2#35	X							read
+ADM 101/39/5/2#0	2	intellectual disability or dementia				recovered		read
+ADM 101/39/5/2#28	0	epilepsy or seizures				-		rule
+ADM 101/39/5/6#6	3	psychosis or mania		rambling;fear of poisoning		recovered	Rambling at night and certain that tobacco juice was being put in his chocolate and tea. Clear in two weeks.	read
+ADM 101/39/5/6#11	0	other neurological		filthy;blank look		died		read
+ADM 101/39/5/6#15	0	epilepsy or seizures				-		rule
+ADM 101/39/5/6#25	0	delirium		wandering;incoherent	tuberculosis and scurvy	sent to hospital	Found wandering the prison at night, talking incoherently.	read
+ADM 101/39/7#21	0	delirium				-		rule
+ADM 101/40/1/1#24	0	infant convulsions				-		rule
+ADM 101/40/1/2#2	0	epilepsy or seizures				-		rule
+ADM 101/40/1/2#19	2	psychosis or mania				sent ashore		read
+ADM 101/40/1/2#27	0	epilepsy or seizures				-		rule
+ADM 101/40/1/2#36	0	delirium		confusion;breathless		died		read
+ADM 101/40/1/3#2	0	infant convulsions				-		rule
+ADM 101/40/1/3#15	0	epilepsy or seizures				-		rule
+ADM 101/40/2/1#13	0	epilepsy or seizures				-		rule
+ADM 101/40/2/2#20	0	epilepsy or seizures				-		rule
+ADM 101/40/3/1#2	X							read
+ADM 101/40/3/2#13	0	other neurological		could not explain what was wrong;mute and obscure		died	Sent away from the hulk's hospital "as a schemer", he took to his berth and died of what the surgeon called water on the brain.	read
+ADM 101/40/3/3#1	2	delirium		persecutory beliefs;fear of poisoning;hid from the surgeon;rage	dysentery and scurvy	died	Ill, he stole away from the hospital, sure that there was "a plot to poison him". He died in a rage as they carried him ashore.	read
+ADM 101/40/3/3#4	X							read
+ADM 101/40/3/4#5	0	hysteria or functional				-		rule
+ADM 101/40/6/1#16	3	melancholia				died		read
+ADM 101/40/6/3#10	3	melancholia		low mood;guilt;fits		died		read
+ADM 101/41/1/1#16	0	infant convulsions				-		rule
+ADM 101/41/1/1#18	X							read
+ADM 101/41/4#16	X							rule
+ADM 101/41/8/3#2	0	delirium				-		rule
+ADM 101/42/1/1#9	X							read
+ADM 101/42/1/1#12	0	epilepsy or seizures	P	fits since youth		died	Epileptic since boyhood; found dead face down in his bed at Hobart.	read
+ADM 101/42/1/2#15	0	epilepsy or seizures				-		rule
+ADM 101/42/2A#11	0	melancholia		low mood;headache		recovered	A man transported for high treason in 1820, "severely" depressed.	read
+ADM 101/42/8A/1#4	0	intellectual disability or dementia		incontinence		sent ashore		read
+ADM 101/42/8A/1#5	X							read
+ADM 101/42/8A/1#11	0	delirium				-		rule
+ADM 101/42/8A/1#14	X							read
+ADM 101/42/8A/2#1	0	intellectual disability or dementia		refuses food		died	"A perfect idiot, reported to be very tractable"; needed constant watching, refused food, died of scurvy and wasting at landing.	read
+ADM 101/42/8A/2#2	0	melancholia		low mood		landed to hospital		read
+ADM 101/42/8A/2#9	0	melancholia		low mood		died	John Pledger "appeared to sink from mental despondence".	read
+ADM 101/43/1#4	0	heat		coma;delirium	sun	recovered		read
+ADM 101/43/1#12	2	psychosis or mania				sent ashore	One insane convict exchanged at the Portsmouth hulks before sailing.	read
+ADM 101/43/2/1#30	0	feigned or doubted	D	said that he could not eat;ulcer that would not heal	wanted to stay on the sick list	landed to hospital	The surgeon suspected that he was keeping his own ulcer open.	read
+ADM 101/43/3/1#38	0	epilepsy or seizures				-		rule
+ADM 101/43/3/2#4	0	epilepsy or seizures				-		rule
+ADM 101/43/4#3	0	melancholia		low mood;grief		died	Oppressed with grief, purging; dead in ten days.	read
+ADM 101/43/5/2#28	0	epilepsy or seizures				-		rule
+ADM 101/43/5/5#5	X							read
+ADM 101/43/6/3#0	0	alcohol	P	earlier attacks of delirium tremens	drink	recovered		read
+ADM 101/43/6/3#2	1	intellectual disability or dementia		wasting	imprisonment	died	Had "deteriorated considerably in his mental qualifications" since he was sentenced.	read
+ADM 101/43/7#3	0	delirium				-		rule
+ADM 101/43/8/2#25	0	epilepsy or seizures		coma;headache		recovered	Found senseless in his hammock, twice in one night. The surgeon couldn't decide between a fit and a stroke.	read
+ADM 101/44/3/1#15	X							rule
+ADM 101/44/4/3#28	0	epilepsy or seizures				-		rule
+ADM 101/44/5/1#37	0	epilepsy or seizures				-		rule
+ADM 101/44/5/2#36	1	melancholia				-		read
+ADM 101/44/5/3#5	X							read
+ADM 101/44/5/3#12	0	melancholia		low mood	fear of punishment on arrival	died	Grew more despondent the nearer land came.	read
+ADM 101/44/6#20	X							read
+ADM 101/44/8/3#2	0	delirium		wild look;incoherent	heart disease	died	Swollen legs and "a wildness about the eye", incoherent next day, dead the day after.	read
+ADM 101/44/10/2#15	X							read
+ADM 101/45/1/2#10	X							rule
+ADM 101/45/2A/2#5	0	epilepsy or seizures				-		rule
+ADM 101/45/2A/2#20	0	epilepsy or seizures				-		rule
+ADM 101/45/2A/2#23	X							read
+ADM 101/45/3/4#15	0	epilepsy or seizures				-		rule
+ADM 101/45/4/4#52	X							read
+ADM 101/45/6/1#0	X							rule
+ADM 101/45/6/1#4	0	epilepsy or seizures				-		rule
+ADM 101/45/6/1#9	X							rule
+ADM 101/45/6/2#12	0	epilepsy or seizures				-		rule
+ADM 101/45/6/2#20	0	hysteria or functional				-		rule
+ADM 101/45/6/2#34	0	hysteria or functional				-		rule
+ADM 101/45/6/3#6	0	hysteria or functional				-		rule
+ADM 101/45/6/3#17	0	hysteria or functional				-		rule
+ADM 101/45/6/3#25	0	hysteria or functional				-		rule
+ADM 101/46/2/1#2	0	epilepsy or seizures				-		rule
+ADM 101/46/2/1#20	0	delirium				-		rule
+ADM 101/46/2/3#14	2	psychosis or mania				-		read
+ADM 101/46/2/4#21	0	epilepsy or seizures		convulsions	said to follow swallowing vitriol by mistake	landed to hospital		read
+ADM 101/46/2/4#26	0	delirium				-		rule
+ADM 101/46/3/2#47	0	hysteria or functional				-		rule
+ADM 101/46/3/8#0	X							rule
+ADM 101/46/3/8#3	X							rule
+ADM 101/46/6/2#6	X							rule
+ADM 101/46/6/2#7	X							rule
+ADM 101/46/6/3#30	X							rule
+ADM 101/46/6/4#3	X							rule
+ADM 101/47/2/1#8	0	epilepsy or seizures				-		rule
+ADM 101/47/2/1#9	0	epilepsy or seizures				-		rule
+ADM 101/47/2/1#10	0	epilepsy or seizures				-		rule
+ADM 101/47/4#5	0	infant convulsions				-		rule
+ADM 101/47/5#10	0	delirium				-		rule
+ADM 101/47/5#12	0	delirium				-		rule
+ADM 101/47/6/1#29	0	delirium				-		rule
+ADM 101/47/6/1#31	0	heat				-		rule
+ADM 101/47/6/2#28	0	delirium				-		rule
+ADM 101/47/6/2#30	0	heat				-		rule
+ADM 101/47/7/5#10	X							read
+ADM 101/48/2#8	0	melancholia		low mood		recovered		read
+ADM 101/48/4/1#2	X							rule
+ADM 101/48/5/1#39	0	hysteria or functional				-		rule
+ADM 101/48/5/1#40	0	hysteria or functional				-		rule
+ADM 101/48/5/3#2	0	hysteria or functional				-		rule
+ADM 101/48/5/3#18	0	hysteria or functional				-		rule
+ADM 101/48/5/4#13	0	hysteria or functional				-		rule
+ADM 101/48/5/5#25	0	delirium		blank staring;as if drunk	fever	died		read
+ADM 101/48/6#22	0	hysteria or functional				-		rule
+ADM 101/48/6#27	0	hysteria or functional				-		rule
+ADM 101/48/6#40	0	epilepsy or seizures				-		rule
+ADM 101/48/7/1#3	0	hysteria or functional				-		rule
+ADM 101/48/7/1#6	0	hysteria or functional				-		rule
+ADM 101/48/7/1#39	0	hysteria or functional				-		rule
+ADM 101/48/7/1#43	0	hysteria or functional				-		rule
+ADM 101/48/7/1#44	0	hysteria or functional				-		rule
+ADM 101/48/7/2#1	0	epilepsy or seizures				-		rule
+ADM 101/48/7/2#2	0	hysteria or functional				-		rule
+ADM 101/48/7/2#7	0	hysteria or functional				-		rule
+ADM 101/48/7/2#8	0	hysteria or functional				-		rule
+ADM 101/48/7/2#24	0	hysteria or functional		several attacks in a month		recovered		read
+ADM 101/48/7/2#26	X							read
+ADM 101/48/8/2#4	3	psychosis or mania				-		read
+ADM 101/48/8/2#11	X							read
+ADM 101/48/8/2#16	3	psychosis or mania		incoherent;staring;seizures;noises in the head	fright	-		read
+ADM 101/49/4/1#0	X							rule
+ADM 101/49/4/1#3	X							rule
+ADM 101/49/5#14	0	epilepsy or seizures				-		rule
+ADM 101/49/5#19	0	epilepsy or seizures				-		rule
+ADM 101/49/8/1#10	0	delirium				died		read
+ADM 101/49/8/2#7	0	delirium		dilated pupils;headache;giddiness	swallowed tobacco	died	Labelled "acquired amentia" but almost certainly nicotine poisoning: dead in three days with wide pupils.	read
+ADM 101/49/8/2#9	X							read
+ADM 101/49/8/2#11	X							read
+ADM 101/49/8/3#0	0	melancholia		low mood		died	"Apparently made up his mind to despondency" and wanted to die.	read
+ADM 101/49/10/1#0	X							read
+ADM 101/49/10/1#48	0	epilepsy or seizures				recovered		read
+ADM 101/49/10/3#37	0	epilepsy or seizures				recovered		read
+ADM 101/50/1/1#7	0	other neurological		left-sided weakness;convulsion		died	Sudden weakness of the left hand and arm, then a fit. Dead in three weeks; the surgeon opened the head and blamed water on the brain.	read
+ADM 101/50/3#8	0	melancholia		low mood;weakness;purple spots	scurvy	recovered	Scurvy, probably: weakness, purple spots, and thoughts that were "sad and desponding".	read
+ADM 101/50/4#16	X							read
+ADM 101/50/8/2#5	0	heat			sun	recovered		read
+ADM 101/50/8/4#12	0	heat			sun	recovered		read
+ADM 101/50/10/1#6	0	epilepsy or seizures				-		rule
+ADM 101/50/10/1#10	2	psychosis or mania				-		read
+ADM 101/50/10/2#43	0	epilepsy or seizures				-		rule
+ADM 101/50/10/3#28	0	melancholia		low mood;not eating	since boarding	died	Low and desponding from the day he came aboard, with no illness to explain it at first. Dead sixteen days after he was listed.	read
+ADM 101/51/1#14	X							read
+ADM 101/51/1#18	X							read
+ADM 101/51/1#20	X							read
+ADM 101/51/2/5#6	X							read
+ADM 101/51/2/5#9	X							read
+ADM 101/51/2/5#12	X							read
+ADM 101/52/1/1#16	2	psychosis or mania				-	Thought to be feigning in December; plainly insane by April. See the typed journal.	read
+ADM 101/52/1/2#18	1	melancholia		low mood;imaginary fears	seasickness		Debility, low spirits and "imaginary fears" in the first days at sea.	read
+ADM 101/52/2/3#1	X							rule
+ADM 101/52/2/3#9	X							rule
+ADM 101/52/4/1#27	0	infant convulsions				-		rule
+ADM 101/52/4/2#2	0	infant convulsions				-		rule
+ADM 101/52/4/2#3	X							read
+ADM 101/52/5/5#13	X							rule
+ADM 101/52/5/5#21	X							rule
+ADM 101/52/6/2#16	0	epilepsy or seizures				-		rule
+ADM 101/52/7#7	0	melancholia		low mood		died	An old man "of desponding turn of mind", with scurvy.	read
+ADM 101/53/3/2#4	0	hysteria or functional				-		rule
+ADM 101/53/3/3#0	0	hysteria or functional				-		rule
+ADM 101/53/3/3#6	0	hysteria or functional				-		rule
+ADM 101/53/3/3#9	0	epilepsy or seizures				-		rule
+ADM 101/53/3/3#11	2	psychosis or mania			solitary confinement	recovered		read
+ADM 101/53/3/3#27	0	hysteria or functional				-		rule
+ADM 101/53/6/1#12	X							rule
+ADM 101/53/6/2#4	3	psychosis or mania		persecutory delusions;fear of poisoning		-	See the typed journal: feared the medicine was poison.	read
+ADM 101/54/1/2#35	0	epilepsy or seizures				-		rule
+ADM 101/54/1/4#25	3	psychosis or mania		persecutory delusions;refuses fresh food		died	Insane from boarding, he refused fresh food as a plot against his life, and so became the only man aboard with scurvy.	read
+ADM 101/54/4#3	1	epilepsy or seizures		seizures;confusion;dilated pupils		recovered	Found convulsed and partly deranged with dilated pupils.	read
+ADM 101/54/4#4	X							read
+ADM 101/54/4#6	X							read
+ADM 101/54/6A/1#13	0	hysteria or functional				-		rule
+ADM 101/54/6A/1#20	0	epilepsy or seizures				recovered		read
+ADM 101/54/7#2	0	epilepsy or seizures				-		rule
+ADM 101/54/7#4	0	epilepsy or seizures				-		rule
+ADM 101/55/1#9	3	psychosis or mania		hallucinations		-	The only case in the whole series listed simply as "hallucinations"; ten weeks on the list.	read
+ADM 101/55/2/4#1	X							read
+ADM 101/55/2/5#2	0	melancholia		low mood	tuberculosis	died		read
+ADM 101/55/2/5#9	0	intellectual disability or dementia				recovered		read
+ADM 101/55/2/6#0	2	psychosis or mania				sent ashore	One prisoner sent back to the hospital hulk as insane before sailing.	read
+ADM 101/55/3/5#4	1	melancholia		guilt;low mood	believed he had caused his mother's death	died	Believed he had been the cause of his mother's death.	read
+ADM 101/55/4/4#20	X							rule
+ADM 101/55/6/1#9	0	epilepsy or seizures				-		rule
+ADM 101/55/6/1#11	X							read
+ADM 101/55/6/1#16	0	epilepsy or seizures				-		rule
+ADM 101/55/6/2#23	0	melancholia		constant complaints		recovered	Always complaining, on the hulk and then on the ship. The surgeon settled on hypochondriasis.	read
+ADM 101/55/8/1#23	3	psychosis or mania				-		read
+ADM 101/55/8/3#6	0	delirium				sent to hospital		read
+ADM 101/55/8/3#51	0	epilepsy or seizures				-		rule
+ADM 101/55/8/4#5	3	psychosis or mania		violence;smearing or soiling		-	Fouled his bed and hit anyone who spoke to him; removed to the hospital hulk.	read
+ADM 101/55/8/4#16	1	melancholia		guilt;agitation;sleepless	remorse	landed to hospital	Remorse all voyage, then agitation "amounting almost to delirium" and no sleep as land came near.	read
+ADM 101/55/8/5#4	0	epilepsy or seizures		repeated attacks		landed to hospital		read
+ADM 101/56/1A/1#3	0	epilepsy or seizures				-		rule
+ADM 101/56/1A/5#9	0	epilepsy or seizures				-		rule
+ADM 101/56/1A/5#12	0	epilepsy or seizures				-		rule
+ADM 101/56/1A/5#30	0	delirium	P			recovered	Past history only: a mania or delirium in the penitentiary that misled the surgeon about her fever.	read
+ADM 101/56/1B/2#18	0	intellectual disability or dementia		never complained				read
+ADM 101/56/2/1#2	3	psychosis or mania			leaving the silent system	-		read
+ADM 101/56/2/1#49	0	hysteria or functional				-		rule
+ADM 101/56/2/3#18	3	psychosis or mania			leaving the silent system	-		read
+ADM 101/56/2/3#25	X							read
+ADM 101/56/3/3#0	0	other neurological				-		rule
+ADM 101/56/3/3#3	X							read
+ADM 101/56/4/1#36	X							rule
+ADM 101/56/4/2#29	0	melancholia		low mood	left his wife and children destitute			read
+ADM 101/56/5/2#40	1	melancholia				recovered		read
+ADM 101/56/5/4#33	0	melancholia		low mood		recovered		read
+ADM 101/56/6/2#6	0	epilepsy or seizures				-		rule
+ADM 101/56/6/2#14	X							read
+ADM 101/56/7/2#30	0	feigned or doubted	D	faintness		recovered	"Faintness sham": one day on the list.	read
+ADM 101/56/7/3#21	X							read
+ADM 101/56/7/3#25	X							read
+ADM 101/57/1#3	0	epilepsy or seizures		fits;dull and tearful		recovered		read
+ADM 101/57/1#5	0	melancholia		low mood;dyspepsia	leaving wife and family	died	A lifer who left a wife and family; dead in a week.	read
+ADM 101/57/3/1#2	1	intellectual disability or dementia				invalided		read
+ADM 101/57/4#13	0	epilepsy or seizures				-		rule
+ADM 101/57/5#11	0	melancholia		low mood	since boarding	recovered	The one unhealthy man aboard: "in a desponding way" since Spithead.	read
+ADM 101/57/6/2#15	0	epilepsy or seizures				-		rule
+ADM 101/57/6/4#29	0	epilepsy or seizures				-		rule
+ADM 101/57/8/1#0	0	epilepsy or seizures				-		rule
+ADM 101/57/8/1#16	2	epilepsy with psychosis		following the surgeon everywhere;low mood;delirium;guilt	an undisclosed murder	sent home under arrest	Trailed the surgeon round the deck, downcast; after a fit and delirium the surgeon decided it was "more of the mind than of the body", told him to make his peace, and got a signed confession to a murder.	read
+ADM 101/57/9/1#9	0	delirium				-		rule
+ADM 101/57/9/1#23	X							read
+ADM 101/57/10/2#3	0	feigned or doubted	D	weak legs		recovered		read
+ADM 101/57/10/3#2	0	delirium		wasting		died	Faded away over ten days with no single clear symptom. Listed as "atrophia", with delirium.	read
+ADM 101/58/3/2#1	0	epilepsy or seizures				-		rule
+ADM 101/58/7/1#4	0	hysteria or functional				-		rule
+ADM 101/58/7/1#12	0	epilepsy or seizures				-		rule
+ADM 101/58/7/1#14	3	psychosis or mania		persecutory delusions;fear of poisoning		recovered	Chosen as prison matron, then believed the women had poisoned her and would steal her things.	read
+ADM 101/58/7/1#17	3	melancholia	S	persecutory delusions;refuses food		unchanged at landing	The colony's new Attorney-General. See the typed journal.	read
+ADM 101/59/1/3#22	X							read
+ADM 101/59/1/4#5	X							read
+ADM 101/59/2/1#35	1	intellectual disability or dementia				died		read
+ADM 101/59/2/2#2	0	epilepsy or seizures				recovered		read
+ADM 101/59/2/2#13	0	epilepsy or seizures				recovered		read
+ADM 101/59/2/2#23	0	epilepsy or seizures				recovered		read
+ADM 101/59/2/2#32	0	infant convulsions				-		rule
+ADM 101/59/2/2#34	1	intellectual disability or dementia		consumption		died		read
+ADM 101/59/2/2#37	0	melancholia		low mood		died		read
+ADM 101/59/2/3#1	X							read
+ADM 101/59/3B#28	0	feigned or doubted				-	William Quinlan, "supposed to be feigning insanity" on a voyage with no other case worth noting.	read
+ADM 101/59/4/2#16	0	epilepsy or seizures				-		rule
+ADM 101/59/4/4#11	0	epilepsy or seizures				-		rule
+ADM 101/59/4/4#38	0	epilepsy or seizures				-		rule
+ADM 101/59/4/4#48	0	epilepsy or seizures				-		rule
+ADM 101/59/4/5#36	0	epilepsy or seizures				landed to hospital		read
+ADM 101/59/5/1#7	2	psychosis or mania				recovered		read
+ADM 101/59/5/1#26	0	hysteria or functional				-		rule
+ADM 101/59/5/1#38	0	nostalgia				recovered		read
+ADM 101/59/5/1#43	0	epilepsy or seizures				-		rule
+ADM 101/59/5/1#46	0	hysteria or functional				-		rule
+ADM 101/59/5/2#11	0	hysteria or functional				-		rule
+ADM 101/59/5/2#34	X							read
+ADM 101/59/6/2#17	X							read
+ADM 101/59/6/3#36	X							read
+ADM 101/59/6/4#9	0	melancholia		low mood		died	A well-connected young man, dejected from boarding, who died.	read
+ADM 101/59/8/1#37	0	epilepsy or seizures				-		rule
+ADM 101/59/8/4#15	0	epilepsy or seizures				-		rule
+ADM 101/59/9#10	0	melancholia		low mood		recovered	"Great dejection of mind" in a weakly man, better on wine and extra food.	read
+ADM 101/60/1/4#14	0	infant convulsions				-		rule
+ADM 101/60/3/2#10	0	melancholia		general despondency		-	Women over 50 despairing off the Cape; the surgeon put in to Simon's Bay for "a change of scene".	read
+ADM 101/60/4#13	X							rule
+ADM 101/60/6/5#14	0	delirium				-		rule
+ADM 101/60/6/10#16	0	delirium				-		rule
+ADM 101/60/6/11#4	X							read
+ADM 101/60/7/1#6	0	epilepsy or seizures				-		rule
+ADM 101/60/7/5#35	0	epilepsy or seizures				-		rule
+ADM 101/60/7/12#3	0	delirium				-		rule
+ADM 101/60/9/2#7	0	delirium				recovered	The surgeon himself, over it in two days.	read
+ADM 101/61/3#12	0	epilepsy or seizures	P	irritable;violent temper	head injury as a marine sixteen years earlier	-	Fits for sixteen years after a head injury, "irritable" and violent, transported for life for an attempt to murder.	read
+ADM 101/61/5/1#15	0	epilepsy or seizures				-		rule
+ADM 101/61/5/1#24	0	epilepsy or seizures				-		rule
+ADM 101/61/5/2#1	0	intellectual disability or dementia				died	A weak-minded lad of 18, wasted by prison.	read
+ADM 101/61/5/2#5	0	melancholia		low mood;fear of death		died		read
+ADM 101/61/5/2#9	0	epilepsy or seizures		single fit		recovered		read
+ADM 101/61/5/2#14	0	epilepsy or seizures		helpless;imbecile		died		read
+ADM 101/61/5/2#18	X							read
+ADM 101/61/7#29	X							rule
+ADM 101/61/7#30	0	epilepsy or seizures				-		rule
+ADM 101/61/7#31	0	hysteria or functional				-		rule
+ADM 101/61/7#37	X							rule
+ADM 101/62/1/1#5	0	hysteria or functional				-		rule
+ADM 101/62/1/1#14	0	hysteria or functional				-		rule
+ADM 101/62/1/1#27	0	epilepsy or seizures				-		rule
+ADM 101/62/1/2#6	0	hysteria or functional				-		rule
+ADM 101/62/1/2#15	0	hysteria or functional				-		rule
+ADM 101/62/1/2#29	0	epilepsy or seizures				-		rule
+ADM 101/62/2/1#0	0	nostalgia		fever		recovered	A 19-year-old whose month of fever was put down to homesickness.	read
+ADM 101/62/3/1#0	X							read
+ADM 101/62/3/2#10	0	melancholia		low mood;anxiety	daughters' illness	died	Sank with worry over two daughters delirious with fever.	read
+ADM 101/62/3/2#13	X							read
+ADM 101/62/4/1#8	0	hysteria or functional				-		rule
+ADM 101/62/4/1#13	0	hysteria or functional				-		rule
+ADM 101/62/4/1#24	0	feigned or doubted		fatuity		-	"Fatuity pretended": five days on the list.	read
+ADM 101/62/5/1#1	X							read
+ADM 101/62/5/3#35	2	psychosis or mania		sudden raving;fears of ruin;guilt	drink	recovered	Woke raving that his wife and children were ruined and that he had come to sea with too few clothes. Clear in four days.	read
+ADM 101/62/5/3#38	X							read
+ADM 101/62/5/4#3	0	hysteria or functional		convulsions;pain	suppressed anger	recovered	The surgeon's theory of the whole ship: anger swallowed by women prisoners coming out as convulsions.	read
+ADM 101/62/5/4#10	0	melancholia		grief;"quite unmanageable"	her child died on the voyage		Lost her child at sea and wasted with grief.	read
+ADM 101/62/5/4#14	2	epilepsy with psychosis		rages;fits, some put on;"aberrations of mind"		-	Rages that ended in fits, "sometimes real, sometimes affected", with strange conduct and aberrations of mind in between.	read
+ADM 101/62/6/1#17	0	epilepsy or seizures				-		rule
+ADM 101/62/6/2#0	X							read
+ADM 101/62/6/2#8	X							read
+ADM 101/62/7A#6	0	other neurological				died		read
+ADM 101/62/7A#7	2	psychosis or mania	P	strange manner		-	A pensioner guard repeatedly charged with neglecting duty before anyone read that he had been invalided from Bengal for "brain fever".	read
+ADM 101/62/7B#5	0	delirium				-		rule
+ADM 101/63/1#16	1	intellectual disability or dementia		quiet;some violence near the equator		died	Reported by Millbank as "affected in intellect". Harmless except in the heat near the equator. Her nurse, not she, reported the dysentery that killed her.	read
+ADM 101/63/1#19	X							read
+ADM 101/63/6/1#2	0	epilepsy or seizures				recovered		read
+ADM 101/63/6/1#4	X							read
+ADM 101/63/6/1#18	0	epilepsy or seizures				-		rule
+ADM 101/63/6/5#8	0	epilepsy or seizures				-		rule
+ADM 101/63/6/7#31	0	intellectual disability or dementia		seizures;severe disability from birth		died	A soldier's baby, severely disabled and convulsing from birth.	read
+ADM 101/63/6/8#18	0	epilepsy or seizures		convulsions;headache;vomiting	said a jailer had beaten him		Ill since a beating in Cork gaol, he said: headache, vomiting and convulsions, 118 days on the sick list.	read
+ADM 101/63/6/10#0	0	epilepsy or seizures		several seizures;aura starting in the left great toe		recovered	The aura began in his left great toe, so they tied a ligature round the calf to stop it climbing.	read
+ADM 101/63/6/10#32	X							read
+ADM 101/63/7A#12	1	intellectual disability or dementia		memory loss		died	A soldier of 38 with total loss of memory; dead in seven weeks.	read
+ADM 101/64/1/1#1	X							rule
+ADM 101/64/2/3#0	X							read
+ADM 101/64/2/3#6	X							read
+ADM 101/64/2/5#16	2	psychosis or mania				landed to asylum	"One lunatic", shipped from Hobart to the Sydney asylum with bushrangers and mutineers.	read
+ADM 101/64/2/6#2	X							read
+ADM 101/64/3A/1#2	0	epilepsy or seizures				-		rule
+ADM 101/64/3A/2#8	0	epilepsy or seizures				recovered		read
+ADM 101/64/3B/2#42	0	epilepsy or seizures				-		rule
+ADM 101/64/4#8	0	delirium				-		rule
+ADM 101/64/7A#3	0	delirium				-		rule
+ADM 101/64/7A#7	X							read
+ADM 101/64/7B/4#11	0	melancholia		fretting;wished for death	her brother's execution	landed to hospital	A lifer of 22, grieving for a brother who had been hanged for the murder that she was transported for. The tumour was where a policeman had kicked her.	read
+ADM 101/65/2/5#9	X							read
+ADM 101/65/3/1#15	0	epilepsy or seizures	P	severe fit		recovered	Croton oil on the tongue and a dousing with cold water. The dousing misfired.	read
+ADM 101/65/3/2#1	X							read
+ADM 101/65/3/2#4	X							read
+ADM 101/65/3/2#8	0	epilepsy or seizures				-		rule
+ADM 101/65/3/3#2	0	hysteria or functional				-		rule
+ADM 101/65/3/3#3	X							read
+ADM 101/65/3/4#0	X							read
+ADM 101/65/3/5#0	X							read
+ADM 101/65/4#10	2	melancholia	SP	religious ideas;low mood		died	Religious melancholy from the day he boarded, with "aberration of mind" in the last week. Died.	read
+ADM 101/65/6/2#13	0	melancholia		low mood		died	"Gave himself up to despondency and sank from the effects."	read
+ADM 101/65/7/1#0	X							rule
+ADM 101/65/7/2#3	0	epilepsy or seizures				-		rule
+ADM 101/66/2/1#1	0	hysteria or functional				-		rule
+ADM 101/66/2/1#15	0	hysteria or functional				-		rule
+ADM 101/66/2/2#4	0	hysteria or functional				-		rule
+ADM 101/66/2/2#12	0	delirium				-		rule
+ADM 101/66/2/2#34	0	delirium				-		rule
+ADM 101/66/4/1#16	0	epilepsy or seizures				-		rule
+ADM 101/66/4/1#18	0	epilepsy or seizures				-		rule
+ADM 101/66/4/1#23	0	epilepsy or seizures				-		rule
+ADM 101/66/7/1#8	0	hysteria or functional				-		rule
+ADM 101/66/7/1#35	0	hysteria or functional				-		rule
+ADM 101/66/7/1#36	0	hysteria or functional				-		rule
+ADM 101/66/7/2#11	0	hysteria or functional				-		rule
+ADM 101/66/7/2#22	0	hysteria or functional				-		rule
+ADM 101/66/7/3#7	0	hysteria or functional		severe fit of hysteria		died		read
+ADM 101/66/7/3#12	X							read
+ADM 101/66/8B#25	0	infant convulsions				-		rule
+ADM 101/66/9/2#3	0	epilepsy or seizures				-		rule
+ADM 101/66/9/4#12	0	epilepsy or seizures				-		rule
+ADM 101/66/10/1#1	3	psychosis or mania				-		read
+ADM 101/66/10/1#7	0	epilepsy or seizures				-		rule
+ADM 101/66/10/1#10	0	epilepsy or seizures				-		rule
+ADM 101/66/10/1#19	0	hysteria or functional				-		rule
+ADM 101/66/10/1#32	0	hysteria or functional				-		rule
+ADM 101/66/10/1#35	0	epilepsy or seizures				-		rule
+ADM 101/66/10/1#44	0	epilepsy or seizures				-		rule
+ADM 101/66/10/3#0	3	psychosis or mania		hoarding;stealing		-		read
+ADM 101/67/2/1#12	X							rule
+ADM 101/67/2/2#4	3	epilepsy with psychosis	R	seizures;raving		-	Violent convulsions in bed, then raving through the night; confined.	read
+ADM 101/67/2/3#6	X							read
+ADM 101/67/2/3#8	3	epilepsy with psychosis	R	repeated bouts of insanity		landed to hospital	Bouts of insanity from the first fit until he was landed three months later.	read
+ADM 101/67/4#11	0	heat				-		rule
+ADM 101/67/7/2#9	0	nostalgia		low mood;begging to go home	homesickness	died	Low and begging to go home from the day of sailing; later died of tetanus.	read
+ADM 101/67/8/1#3	X							read
+ADM 101/67/8/1#9	X							rule
+ADM 101/67/8/1#11	0	delirium				-		rule
+ADM 101/67/10/1#45	0	infant convulsions				-		rule
+ADM 101/67/10/2#28	0	melancholia		low mood;fits at embarkation		died	One of the Pentonville men: convulsions on coming aboard, then despondency and death.	read
+ADM 101/67/10/2#30	0	infant convulsions				-		rule
+ADM 101/67/10/2#32	X							rule
+ADM 101/67/10/2#35	X							read
+ADM 101/68/1/5#7	X							read
+ADM 101/68/1/5#10	X							read
+ADM 101/68/1/5#11	0	heat				-		rule
+ADM 101/68/1/6#11	X							read
+ADM 101/68/3/1#42	0	epilepsy or seizures				-		rule
+ADM 101/68/3/2#29	0	epilepsy or seizures				-		rule
+ADM 101/68/3/2#32	0	epilepsy or seizures				-		rule
+ADM 101/68/4/3#10	0	hysteria or functional				-		rule
+ADM 101/68/4/9#11	0	hysteria or functional		convulsive fits;disordered bowels	stopped periods	landed to hospital		read
+ADM 101/68/5/1#13	0	epilepsy or seizures				-		rule
+ADM 101/68/5/2#25	0	epilepsy or seizures				-		rule
+ADM 101/68/5/3#13	1	melancholia				recovered		read
+ADM 101/68/6/3#7	0	melancholia		low mood		died	"Absolutely broken hearted and devoid of all energy."	read
+ADM 101/68/7#1	0	epilepsy or seizures			drink	died	Carried aboard very drunk, had a fit within the hour and died the same day.	read
+ADM 101/68/8/1#6	0	epilepsy or seizures	P	poor sight;indistinct speech		died	Frequent fits, failing sight and a chest complaint; seven weeks' decline.	read
+ADM 101/68/10/3#6	X							read
+ADM 101/68/10/3#11	0	melancholia		low mood	a life sentence at 17	died	Seventeen, transported for life for stealing sheep. The surgeon blamed a sentence that left "no hope".	read
+ADM 101/69/1/1#8	0	hysteria or functional				-		rule
+ADM 101/69/1/1#17	0	hysteria or functional				-		rule
+ADM 101/69/2/1#9	0	infant convulsions				-		rule
+ADM 101/69/2/1#26	0	intellectual disability or dementia				recovered		read
+ADM 101/69/2/1#43	0	intellectual disability or dementia				landed to hospital		read
+ADM 101/69/2/2#0	0	infant convulsions				-		rule
+ADM 101/69/2/2#16	0	intellectual disability or dementia	S					read
+ADM 101/69/2/2#26	0	epilepsy or seizures		several seizures;joint pain		landed to hospital		read
+ADM 101/69/2/3#5	X							read
+ADM 101/69/5/1#17	0	epilepsy or seizures				-		rule
+ADM 101/69/5/1#18	2	psychosis or mania				recovered		read
+ADM 101/69/6/1#2	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#3	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#4	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#5	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#6	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#7	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#8	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#9	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#10	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#11	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#12	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#13	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#14	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#15	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#16	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#17	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#18	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#19	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#20	0	epilepsy or seizures				-		rule
+ADM 101/69/6/1#42	0	epilepsy or seizures				-		rule
+ADM 101/69/6/2#0	X							read
+ADM 101/69/6/2#1	X	epilepsy or seizures	C	fits	release from 18 to 20 months of solitary confinement	recovered	Nineteen men, all from Pentonville, had fits within two days of boarding. None of the 55 from Millbank and Parkhurst did.	read
+ADM 101/69/6/2#6	0	melancholia		low mood	daughter's accident	-		read
+ADM 101/69/6/2#9	0	epilepsy or seizures		fits;low mood	release from solitary confinement	recovered	One of the Pentonville nineteen: five or six fits, then weeks of despondency.	read
+ADM 101/69/6/2#13	X							read
+ADM 101/69/7/1#27	0	epilepsy or seizures				-		rule
+ADM 101/69/7/2#30	0	epilepsy or seizures				-		rule
+ADM 101/69/7/3#15	0	delirium				-		rule
+ADM 101/69/7/3#25	0	delirium				-		rule
+ADM 101/69/7/3#42	2	epilepsy with psychosis				-		read
+ADM 101/69/7/4#8	0	other neurological		said he was gone and that his head was on fire;convulsions		died	Walked into the sick bay, told the surgeon that "his head was on fire", fell convulsing and never stopped. Dead in four days.	read
+ADM 101/69/7/4#9	X							read
+ADM 101/69/7/4#12	0	other neurological		face swollen;collapse	bad teeth	-		read
+ADM 101/69/7/5#0	X							read
+ADM 101/69/7/5#4	0	delirium				-		rule
+ADM 101/69/7/6#0	2	epilepsy with psychosis				-		read
+ADM 101/69/7/6#1	3	epilepsy with psychosis	R	seizures;abusive		improved	Burst into the cabin alarming the ladies, apologised, then harangued the mate from the poop; held down by soldiers, and had a fit.	read
+ADM 101/70/2/2#4	X							rule
+ADM 101/70/3/1#2	X							read
+ADM 101/70/3/1#24	X							read
+ADM 101/70/5/1#2	0	epilepsy or seizures	P	fell as if dead while on sentry duty		landed to hospital		read
+ADM 101/70/5/1#4	X							read
+ADM 101/70/5/1#11	0	delirium		crying for his wife;talking to people not there		recovered	Delirious two days in, crying for his wife.	read
+ADM 101/70/5/2#9	X							read
+ADM 101/70/6/1#4	0	epilepsy or seizures	P		fall	died	Fell through the main deck drawing water, probably in a fit. Never came round properly.	read
+ADM 101/70/7A/1#4	2	psychosis or mania				-		read
+ADM 101/70/7A/1#13	0	hysteria or functional				-		rule
+ADM 101/70/7A/1#21	0	epilepsy or seizures				-		rule
+ADM 101/70/7A/2#20	0	epilepsy or seizures				recovered		read
+ADM 101/70/7B/3#20	2	psychosis or mania				recovered		read
+ADM 101/70/7B/5#11	2	psychosis or mania				recovered		read
+ADM 101/71/1/2#6	X							read
+ADM 101/71/1/2#9	X							read
+ADM 101/71/2/2#8	0	hysteria or functional				-		rule
+ADM 101/71/2/3#1	2	psychosis or mania		excitement;quarrelling		-		read
+ADM 101/71/2/3#10	0	melancholia		low mood;refuses food;little speech		died	A young mother who would not eat, seldom spoke and said she wanted to die.	read
+ADM 101/71/2/3#14	2	psychosis or mania				sent ashore	One woman relanded for insanity two days after boarding.	read
+ADM 101/71/3#12	0	melancholia		low mood;would not exercise;said that nothing was the matter	left a wife and two small children	died	Had to be forced on deck, where he said that there was nothing the matter with him. One of two deaths on the voyage.	read
+ADM 101/71/4/4#3	0	delirium				-		rule
+ADM 101/71/5/1#27	2	melancholia				landed to hospital		read
+ADM 101/71/5/2#1	2	melancholia		odd manner;denies then reports pain;wasting	parting from his wife at Millbank	landed to hospital	A model prisoner whose "undefined peculiarities" his mates dated to the day he said goodbye to his wife. He announced he was free of a pain he had always denied having.	read
+ADM 101/71/5/2#3	X							read
+ADM 101/71/6#4	0	epilepsy or seizures				-		rule
+ADM 101/71/8#9	3	psychosis or mania	PF	violent bout		-	A violent attack three months from Hobart; in an asylum four years before, with two close relatives confined for mania.	read
+ADM 101/71/9/3#15	0	epilepsy or seizures				-		rule
+ADM 101/71/10/1#13	0	epilepsy or seizures				-		rule
+ADM 101/71/10/2#21	X							read
+ADM 101/71/10/2#22	0	epilepsy or seizures		convulsive fit	threatened with punishment the day before	died	Threatened with punishment on the 7th, convulsing on the 8th, dead on the 10th. The hospital attendant had put him down as a malingerer.	read
+ADM 101/71/10/2#24	0	delirium				-		rule
+ADM 101/71/10/3#16	X							read
+ADM 101/73/1#4	0	delirium				-		rule
+ADM 101/73/2/1#0	0	other neurological		right-sided weakness;irritable;weak intellect	stroke	landed	Mild before his stroke, quick to rage after it, and "the intellectual powers very weak".	read
+ADM 101/73/3/2#1	X							read
+ADM 101/73/3/2#7	X							read
+ADM 101/73/5/3#33	0	heat				-		rule
+ADM 101/73/6/2#21	X							rule
+ADM 101/73/9/2#21	0	epilepsy or seizures				-		rule
+ADM 101/74/1/1#18	1	melancholia		low mood;"mental wandering"		died	A small farmer transported for a shooting, given to depression and mental wandering.	read
+ADM 101/74/1/2#2	0	epilepsy or seizures				-		rule
+ADM 101/74/1/2#16	0	epilepsy or seizures				-		rule
+ADM 101/74/3/1#20	0	feigned or doubted	D	weakness		recovered	Always claiming one illness or another, "his appearance always contradicting his assertion".	read
+ADM 101/74/3/1#22	X							rule
+ADM 101/74/3/5#15	0	melancholia		low mood;certain that he would never see his family again	the sentence	died	Thought his crime political and the sentence unjust. Low from the day he sailed, then dysentery.	read
+ADM 101/74/6/2#17	3	psychosis or mania				died		read
+ADM 101/74/6/3#2	3	psychosis or mania	R	excitement;incoherent;refuses food;posturing or fixed sitting		died		read
+ADM 101/74/7#3	0	heat		convulsions that were not truly epileptic	sun	recovered		read
+ADM 101/74/7#4	0	epilepsy or seizures				-		rule
+ADM 101/74/8/1#5	X							rule
+ADM 101/74/9/1#46	2	psychosis or mania				-		read
+ADM 101/74/9/6#35	3	psychosis or mania		wayward;low mood		-	Fully deranged within days of boarding; the surgeon judged it was no recent illness.	read
+ADM 101/74/10/2#4	0	infant convulsions				-		rule
+ADM 101/74/10/2#24	X							read
+ADM 101/75/1/2#1	0	infant convulsions				-		rule
+ADM 101/75/1/4#17	X							read
+ADM 101/75/2/1#19	0	epilepsy or seizures				-		rule
+ADM 101/75/2/1#26	0	epilepsy or seizures				-		rule
+ADM 101/75/2/1#28	0	epilepsy or seizures				-		rule
+ADM 101/75/2/1#41	0	epilepsy or seizures				-		rule
+ADM 101/75/2/1#48	2	psychosis or mania				recovered		read
+ADM 101/75/2/2#39	2	psychosis or mania				recovered		read
+ADM 101/75/2/4#14	0	epilepsy or seizures				-		rule
+ADM 101/75/3/1#10	0	hysteria or functional				-		rule
+ADM 101/75/3/1#15	0	hysteria or functional				-		rule
+ADM 101/75/3/2#31	0	hysteria or functional				-		rule
+ADM 101/75/3/3#41	0	hysteria or functional				-		rule
+ADM 101/75/3/4#37	0	intellectual disability or dementia		"half witted"	syphilis	landed to hospital		read
+ADM 101/75/3/5#0	0	melancholia		low mood	shame	recovered	Weak and low for three months. She seemed to "feel her disgraced situation very acutely".	read
+ADM 101/75/5/1#9	1	delirium		overwhelming sleepiness;disturbed mind		recovered	Five days of "irresistible somnolency" and a disturbed mind. The surgeon blamed constipation.	read
+ADM 101/75/5/1#17	0	epilepsy or seizures				-		rule
+ADM 101/75/5/4#17	0	epilepsy or seizures				-		rule
+ADM 101/75/6/1#2	0	hysteria or functional		violent fits	cold, wet and seasickness	recovered		read
+ADM 101/75/6/1#13	X							read
+ADM 101/75/6/2#19	0	hysteria or functional		emaciated;vomiting	five days in a schooner's hold without bed or clothing	landed to hospital	Arrived filthy after five days in a schooner's hold without bed or clothes.	read
+ADM 101/75/6/3#19	X							rule
+ADM 101/75/7/1#0	0	delirium				-		rule
+ADM 101/75/7/1#4	X							read
+ADM 101/75/7/1#11	0	epilepsy or seizures		seizures	shut below in foul air in bad weather	died		read
+ADM 101/76/2/1#8	0	infant convulsions				-		rule
+ADM 101/76/2/1#17	1	heat		singing;incoherent	a day in the sun	recovered	An emigrant boy of 12 found singing and incoherent up the St Lawrence; well in a week.	read
+ADM 101/76/4/1#2	0	hysteria or functional		violent fits	seasickness	recovered		read
+ADM 101/76/4/1#20	0	hysteria or functional				-		rule
+ADM 101/76/4/1#27	0	hysteria or functional				-		rule
+ADM 101/76/4/2#55	0	infant convulsions				-		rule
+ADM 101/76/4/3#28	X							read
+ADM 101/76/5#4	0	epilepsy or seizures				-		rule
+ADM 101/76/5#5	0	epilepsy or seizures				-		rule
+ADM 101/76/6/3#39	3	psychosis or mania		ideas of reference;persecutory delusions		-		read
+ADM 101/76/6/4#15	3	psychosis or mania		ideas of reference;persecutory delusions		landed to asylum	Convinced those around her were slandering her over an affair she had never been accused of, yet rational on everything else. Sent to the asylum near Sydney.	read
+ADM 101/76/6/4#17	1	melancholia		in bed for months;"a weak state of mind"		landed to hospital	Stayed in her bed for the whole voyage, and for months before it.	read
+ADM 101/76/7/2#0	X							read
+ADM 101/76/8#28	2	psychosis or mania				recovered		read
+ADM 101/77/1/1#22	X							read
+ADM 101/77/1/2#10	X							rule
+ADM 101/77/3/1#9	0	epilepsy or seizures				-		rule
+ADM 101/77/3/1#34	0	infant convulsions				-		rule
+ADM 101/77/8/1#4	1	delirium		muttering;vacant stare;slow answers	starvation	died	A starving emigrant with a "stupid stare" and slow, hesitant answers; died in the Quebec emigrant hospital.	read
+ADM 101/77/10/4#4	X							read
+ADM 101/77/10/4#5	0	other neurological				-		rule
+ADM 101/78/2/1#9	1	delirium		staring;incoherent;fever		died	Bright, staring eyes and wild talk; dead in eight days.	read
+ADM 101/78/4#4	0	delirium				-		rule
+ADM 101/78/5/1#5	X							read
+ADM 101/78/5/1#13	0	melancholia		low mood		died		read
+ADM 101/78/6/1#2	0	infant convulsions				-		rule
+ADM 101/78/6/1#10	X							read
+ADM 101/78/6/2#1	0	infant convulsions				died	Died the day she was listed.	read
+ADM 101/78/6/2#3	0	infant convulsions				died	Eight days of convulsions.	read
+ADM 101/78/6/3#1	X							read
+ADM 101/78/7/1#2	0	epilepsy or seizures				-		rule
+ADM 101/78/7/1#35	0	epilepsy or seizures				-		rule
+ADM 101/78/7/4#1	X							read
+ADM 101/78/7/4#3	X							read
+ADM 101/78/7/4#10	X							read
+ADM 101/78/9/1#23	0	hysteria or functional				-		rule
+ADM 101/78/9/1#24	0	hysteria or functional				-		rule
+ADM 101/78/9/1#35	X							read
+ADM 101/78/9/2#7	0	hysteria or functional				-		rule
+ADM 101/78/9/3#20	0	hysteria or functional				-		rule
+ADM 101/78/9/4#14	X							read
+ADM 101/78/9/5#4	X							read
+ADM 101/78/9/5#12	X							read
+ADM 101/79/1/1#10	1	melancholia		low mood "approaching to imbecility"	husband's death	died	Widowed at sea and mute with grief for two weeks, then dead.	read
+ADM 101/79/1/1#32	0	epilepsy or seizures				-		rule
+ADM 101/79/1/5#21	0	other neurological				-		rule
+ADM 101/79/1/5#22	X							read
+ADM 101/79/1/6#5	X							rule
+ADM 101/79/2/3#17	2	psychosis or mania				-		read
+ADM 101/79/3#14	X							rule
+ADM 101/79/5/1#8	1	melancholia		low mood	dread of meeting her husband	died	Mrs Bradley: the surgeon thought dread of meeting her husband in New South Wales killed her, not her dysentery.	read
+ADM 101/79/7/1#19	0	infant convulsions				-		rule
+ADM 101/79/7/2#0	0	infant convulsions				-		rule
+ADM 101/79/7/3#31	0	infant convulsions				-		rule
+ADM 101/79/7/4#31	0	infant convulsions				-		rule
+ADM 101/79/8/2#22	0	heat				-		rule
+ADM 101/79/8/4#10	0	hysteria or functional				-		rule
+ADM 101/80/1A/2#13	X							rule
+ADM 101/80/1A/3#11	2	psychosis or mania				-		read
+ADM 101/80/1A/3#25	0	heat		headache;delirium	sun	landed to hospital		read
+ADM 101/80/1B/2#9	0	epilepsy or seizures				-		rule
+ADM 101/80/2B#9	X							rule
+ADM 101/80/3/1#10	0	melancholia		hypochondria		-		read
+ADM 101/80/3/3#8	0	nervous debility		trembling		recovered		read
+ADM 101/80/3/4#5	0	epilepsy or seizures				-		rule
+ADM 101/80/4/2#4	0	epilepsy or seizures				-		rule
+ADM 101/80/4/3#15	X							rule
+ADM 101/80/4/3#26	1	delirium		raving;vomiting		sent to hospital	A boy of seventeen found raving in his cot.	read
+ADM 101/80/4/3#32	0	melancholia		hypochondria		-		read
+ADM 101/80/5A/1#14	0	feigned or doubted	D	made his own eye worse	wanted to be sent to hospital	sent to hospital	A shipmate said that he had put filth in his own eye to get to hospital. He lost the eye. Often drunk.	read
+ADM 101/80/5A/2#4	X							read
+ADM 101/80/5A/2#8	3	psychosis or mania		refuses hammock;anxiety;low mood		-	Would not lie in a hammock but slept standing or slumped over a gun; flogged weekly for eight months without effect.	read
+ADM 101/81/1/1#14	X							rule
+ADM 101/81/1/2#5	X							rule
+ADM 101/81/1/2#9	X							rule
+ADM 101/81/5C#8	X							rule
+ADM 101/81/6A/1#1	0	epilepsy or seizures				-		rule
+ADM 101/81/6A/1#15	0	epilepsy or seizures				-		rule
+ADM 101/81/6A/1#18	0	epilepsy or seizures				-		rule
+ADM 101/82/2/3#12	1	delirium		left the ship in delirium	fever on the River Niger	died	On the 1841 Niger expedition he left the ship at night in delirium. Two of the African crew went in after him and saved him; he died a month later.	read
+ADM 101/82/2/4#0	1	alcohol		persecutory beliefs;suspicious;violence	drink, soon after fever	died	Just over two months of river fever on the Niger Expedition, he came back from shore drunk, sure that the sappers were plotting against him, and attacked one. Died of a head injury from the fight.	read
+ADM 101/82/2/6#5	X							read
+ADM 101/82/2/8#6	X							read
+ADM 101/82/2/10#23	1	intellectual disability or dementia				landed to asylum		read
+ADM 101/82/2/10#24	1	intellectual disability or dementia				landed to asylum		read
+ADM 101/82/3B#19	0	epilepsy or seizures				-		rule
+ADM 101/82/3B#21	0	epilepsy or seizures				-		rule
+ADM 101/82/3D/1#26	X							rule
+ADM 101/82/3G/1#16	X							rule
+ADM 101/82/3I#10	X							rule
+ADM 101/83/1/2#6	X							rule
+ADM 101/83/1/2#13	X							rule
+ADM 101/83/1/4#11	0	delirium		pulled his splints apart	compound fracture	-		read
+ADM 101/83/1/6#4	X							read
+ADM 101/83/2/1#20	3	psychosis or mania	SP	muttering;Bible reading for hours without turning a page;mutism;withdrawal		invalided	Read his Bible for hours without turning a page, muttered on the gangway and never spoke to his messmates.	read
+ADM 101/83/2/4#10	X							rule
+ADM 101/83/2/6#1	0	delirium				-		rule
+ADM 101/83/4/5#22	X							rule
+ADM 101/84/1B#4	X							rule
+ADM 101/84/3/2#12	X							rule
+ADM 101/84/4/2#1	X							read
+ADM 101/84/4/4#37	0	epilepsy or seizures				-		rule
+ADM 101/84/4/5#20	0	epilepsy or seizures				-		rule
+ADM 101/84/4/7#33	0	epilepsy or seizures				-		rule
+ADM 101/84/4/7#35	0	epilepsy or seizures				-		rule
+ADM 101/84/4/8#10	0	epilepsy or seizures				-		rule
+ADM 101/84/6A/1#6	1	psychosis or mania		low mood;jaundice		-	Midshipman of 17, yellow, low and briefly maniacal: probably a physical illness.	read
+ADM 101/84/6A/1#10	0	delirium				-		rule
+ADM 101/84/6A/1#13	X							read
+ADM 101/84/6A/2#9	0	feigned or doubted	D	self-induced vomiting;roaring with pain;would not stand		landed to hospital	Roared so loudly that nobody could sleep. The surgeon was sure that he was faking, and sent him to hospital in case he wasn't.	read
+ADM 101/84/6B/1#7	0	epilepsy or seizures				-		rule
+ADM 101/84/6B/1#11	0	melancholia		dread of the climate		recovered		read
+ADM 101/84/6B/1#12	0	delirium				-		rule
+ADM 101/84/6C#22	X							rule
+ADM 101/84/6D/1#7	X							rule
+ADM 101/84/6D/1#9	X							rule
+ADM 101/85/2/2#2	0	epilepsy or seizures				-		rule
+ADM 101/85/3/2#31	1	alcohol				-		rule
+ADM 101/85/3/3#1	0	feigned or doubted	D	pain out of proportion		sent to hospital	His pains bore "no proportion" to what the surgeon could find.	read
+ADM 101/85/3/3#11	1	alcohol		raving;insensible	drink	landed to hospital		read
+ADM 101/85/4A/1#8	0	epilepsy or seizures				-		rule
+ADM 101/85/4A/1#22	1	melancholia		low mood		recovered		read
+ADM 101/85/4A/1#27	0	other neurological		violent convulsions	poisoned by manchineel apple	-		read
+ADM 101/85/4A/5#0	1	delirium		melancholy;insensible to speech	spider bite	recovered	"Poisoned by a tarantula": melancholy and deaf to anything said for a day, slow to clear. Tarantism, entered as a straight medical diagnosis in 1800.	read
+ADM 101/85/5A#21	0	epilepsy or seizures				-		rule
+ADM 101/85/5B/2#3	X							rule
+ADM 101/85/5C/1#10	1	epilepsy or seizures		seizures;furious delirium	exertion in the sun	-	A first lieutenant who convulsed, went into coma and woke in furious delirium after working in the Barbados sun.	read
+ADM 101/85/5C/2#0	X							rule
+ADM 101/85/5C/2#1	X							rule
+ADM 101/85/6/3#33	2	psychosis or mania		odd behaviour		-	Odd since he joined and teased by his shipmates; sent ashore because the ship had no sick bay.	read
+ADM 101/85/6/4#17	X							rule
+ADM 101/85/6/5#13	X							read
+ADM 101/85/6/5#14	X							read
+ADM 101/85/7/1#31	2	psychosis or mania				-		read
+ADM 101/85/7/1#33	2	psychosis or mania				-		read
+ADM 101/85/7/1#42	0	epilepsy or seizures				-		rule
+ADM 101/85/7/1#46	2	psychosis or mania				sent to hospital	Six weeks on the list for his "mental stability", presumably the want of it. This was the ship's boatswain.	read
+ADM 101/85/7/1#48	0	epilepsy or seizures				-		rule
+ADM 101/85/7/2#0	X							rule
+ADM 101/86/1/1#1	X							rule
+ADM 101/86/1/1#6	X							rule
+ADM 101/86/1/2#7	0	feigned or doubted	D	headache	wanted to avoid a flogging	recovered	Suspected of a headache of convenience, with a punishment for drunkenness due. Did animal impressions in exchange for grog.	read
+ADM 101/86/1/3#11	0	epilepsy or seizures	P		a fright at twelve	recovered	Fits since his sister frightened him when he was twelve. The surgeon tried squeezing the carotid, as Dr Parry of Bath advised.	read
+ADM 101/86/1/4#0	X							read
+ADM 101/86/1/4#6	0	epilepsy or seizures				-		rule
+ADM 101/86/1/4#7	X							read
+ADM 101/86/1/4#21	0	other neurological		convulsions	poisoned by carbonic and hydrogen gases	landed to hospital		read
+ADM 101/86/2A/1#6	0	delirium				-		rule
+ADM 101/86/2B/1#17	2	psychosis or mania				invalided		read
+ADM 101/86/2B/1#19	0	epilepsy or seizures				-		rule
+ADM 101/86/3A/1#30	0	epilepsy or seizures				-		rule
+ADM 101/86/3C/1#7	X							rule
+ADM 101/86/3D/1#2	X							rule
+ADM 101/86/3D/1#22	0	alcohol				died	"A regular drunkard" of fifty, off his food and failing.	read
+ADM 101/86/3E/2#13	X							rule
+ADM 101/87/1#6	X							read
+ADM 101/87/3B#7	X							read
+ADM 101/87/3B#9	1	melancholia	P	"morbid cerebral impressions"		landed to hospital	A tailor who told them that at 19 he was suddenly struck by strange sensations and "morbid cerebral impressions".	read
+ADM 101/87/5/2#1	0	nostalgia		dread of returning to Africa		died	An invalid turner on Ascension, seized with dread at going back to the African station; dead in two months. A post-mortem was done.	read
+ADM 101/87/6#10	2	psychosis or mania				recovered		read
+ADM 101/87/6#18	0	epilepsy or seizures				-		rule
+ADM 101/87/7/2#9	X							rule
+ADM 101/87/8/3#20	X							rule
+ADM 101/88/1/2#29	0	epilepsy or seizures				-		rule
+ADM 101/88/3/1#34	0	epilepsy or seizures				recovered		read
+ADM 101/88/3/5#8	X							read
+ADM 101/88/5/2#7	1	psychosis or mania		debility		-	Worn out by a prolapse, in a state "that borders on insanity".	read
+ADM 101/88/5/3#3	2	psychosis or mania			feigned at first	died	A known malingerer who put on insanity to be discharged, "which in the end became real". Dead within three months.	read
+ADM 101/88/5/4#15	X							read
+ADM 101/89/2/1#9	0	epilepsy or seizures				-		rule
+ADM 101/89/3A#25	X							rule
+ADM 101/91/1/2#0	0	delirium				-		rule
+ADM 101/91/1/2#10	X							read
+ADM 101/91/1/2#15	X							read
+ADM 101/91/1/3#11	X							rule
+ADM 101/91/1/4#1	X							rule
+ADM 101/91/1/4#23	X							rule
+ADM 101/91/1/5#4	X							read
+ADM 101/91/4/2#11	X							rule
+ADM 101/91/4/3#1	X							rule
+ADM 101/91/4/4#5	X							read
+ADM 101/93/1A/1#30	2	psychosis or mania				-		read
+ADM 101/93/1A/2#21	0	melancholia	S	despair	expected a flogging	recovered	Harmed himself in despair at a coming punishment. Back at duty twelve days later.	read
+ADM 101/93/1B/2#33	0	epilepsy or seizures				-		rule
+ADM 101/93/2A/1#25	X							rule
+ADM 101/93/2A/3#23	0	epilepsy or seizures				recovered	One of three men listed with epilepsy on three days running, all back at duty on the same day.	read
+ADM 101/93/2A/3#24	0	epilepsy or seizures				recovered	One of three men listed with epilepsy on three days running, all back at duty on the same day.	read
+ADM 101/93/2A/3#25	0	epilepsy or seizures				recovered	One of three men listed with epilepsy on three days running, all back at duty on the same day.	read
+ADM 101/93/2A/4#27	0	epilepsy or seizures				-		rule
+ADM 101/93/2A/5#0	X							read
+ADM 101/93/2A/5#11	0	epilepsy or seizures				-		rule
+ADM 101/93/2A/6#27	0	epilepsy or seizures				-		rule
+ADM 101/93/2B/1#2	0	epilepsy or seizures	P	weak legs		recovered		read
+ADM 101/93/2B/1#4	0	epilepsy or seizures				-		rule
+ADM 101/93/2B/1#29	3	psychosis or mania		stupor or immobility;staring		invalided	Sat for hours without moving, eyes fixed on one object. A textbook catatonic stupor, seventy-six years before the word.	read
+ADM 101/93/2B/2#32	3	psychosis or mania		wild eyes;talks to himself		-	Sudden onset, wild-eyed and talking to himself without pause.	read
+ADM 101/93/2B/3#4	2	psychosis or mania				-	Seized suddenly with "symptoms of insanity".	read
+ADM 101/93/2B/4#16	X							rule
+ADM 101/93/2B/5#9	X							rule
+ADM 101/93/2C/1#15	X							read
+ADM 101/93/2C/1#23	2	psychosis or mania				-	Judged deranged by his messmates and the whole ship's company, and sent ashore on the marine captain's word.	read
+ADM 101/93/2C/1#24	X							read
+ADM 101/93/2C/2#32	0	alcohol	S		drink	-	One act of self-harm "in a fit of frenzy occasioned by drinking"; back at duty in eleven days.	read
+ADM 101/93/2C/3#0	1	alcohol	S	frenzy	drink	recovered	Harmed himself in a frenzy brought on by drink. Back at duty in eleven days.	read
+ADM 101/93/2D/5#35	1	melancholia	S	low mood for some days		died	A messmate had seen his spirits sink over several days.	read
+ADM 101/93/2D/6#15	0	epilepsy or seizures				-		rule
+ADM 101/93/3/1#13	0	epilepsy or seizures				-		rule
+ADM 101/94/1/2#5	X							rule
+ADM 101/94/2A/3#28	X							read
+ADM 101/94/2A/6#22	0	epilepsy or seizures				-		rule
+ADM 101/94/2A/6#23	X							read
+ADM 101/94/2B/3#26	1	delirium	P			recovered	First of three 1841 entries for the ship's fiddler, who had the same trouble "several times" since 1838.	read
+ADM 101/94/2B/4#11	0	delirium				-		rule
+ADM 101/94/2B/4#27	1	delirium	P			-		read
+ADM 101/94/2C#5	1	delirium	P			invalided	Invalided at last with "chronic cerebritis": a relapsing brain or mind disorder over three years.	read
+ADM 101/94/2C#10	X							read
+ADM 101/94/3#0	X							read
+ADM 101/94/3B#31	X							read
+ADM 101/95/1/1#2	0	feigned or doubted	D			punished	"A sham case", with the punishment written up eleven pages later.	read
+ADM 101/95/1/1#18	0	feigned or doubted		singing day and night		-	Flogged for malingering, then sang day and night until a reduced diet produced a confession.	read
+ADM 101/95/2#1	X							rule
+ADM 101/95/2#14	X							rule
+ADM 101/95/3A/2#40	0	epilepsy or seizures				-		rule
+ADM 101/95/3A/7#0	0	nervous debility		irritable;low mood;wasting	joint disease	invalided	Came back from hospital with "great nervous irritability and depression".	read
+ADM 101/95/3A/7#3	2	melancholia		fixed belief he would die in that climate		invalided	A diligent young steward became sure the West Indies would kill him. "The mind was the disease; the body partook."	read
+ADM 101/95/3B/1#29	1	intellectual disability or dementia		hearing disturbance		invalided	A boy of 19 with "paracusis" (false or altered hearing) and mental imbecility. One word short of a hallucination.	read
+ADM 101/95/3B/2#20	1	alcohol				-		rule
+ADM 101/95/3B/2#50	1	nervous debility		"mental and bodily infirmity"		invalided		read
+ADM 101/95/3B/7#7	X							read
+ADM 101/95/3B/7#12	0	nervous debility		no memory of it;weakness	struck by lightning	invalided	Lightning came down the chain cable. He remembered nothing of it and never recovered his nerve.	read
+ADM 101/95/4A#8	0	epilepsy or seizures				-		rule
+ADM 101/95/4B#5	0	epilepsy or seizures				-		rule
+ADM 101/95/5/1#30	1	alcohol				recovered		read
+ADM 101/95/5/1#37	1	alcohol				recovered		read
+ADM 101/95/5/2#47	1	alcohol				-		rule
+ADM 101/95/5/3#27	1	melancholia				recovered		read
+ADM 101/95/5/9#10	1	alcohol				recovered		read
+ADM 101/95/5/10#21	1	alcohol				-		rule
+ADM 101/95/5/10#22	1	alcohol				-		rule
+ADM 101/95/5/10#23	1	alcohol				-		rule
+ADM 101/95/5/14#35	1	alcohol				-		rule
+ADM 101/95/5/17#12	3	psychosis or mania	S	bouts of derangement;abdominal attacks	change of climate and living	died	The surgeon of HMS Philomel; his madness rose and fell with violent bowel attacks, a pattern worth a porphyria question. Died on passage home.	read
+ADM 101/96/1/5#10	0	delirium				-		rule
+ADM 101/96/4#13	X							rule
+ADM 101/96/5B#9	X							rule
+ADM 101/96/5B#22	X							rule
+ADM 101/97/1B/2#17	0	epilepsy or seizures				-		rule
+ADM 101/97/1B/4#12	0	epilepsy or seizures				recovered		read
+ADM 101/97/2/1#2	0	delirium				-		rule
+ADM 101/97/2/1#3	0	epilepsy or seizures				-		rule
+ADM 101/97/2/4#8	0	feigned or doubted	D	stiff arm		-	Claimed a useless arm. The day before, he had been seen knocking down and dressing a bullock with both.	read
+ADM 101/97/5A/2#6	0	epilepsy or seizures				-		rule
+ADM 101/97/5B/3#32	1	melancholia				landed to hospital		read
+ADM 101/97/5B/9#31	1	melancholia		hypochondria		landed to hospital	A purser with hypochondriasis off Navarino, months after the battle.	read
+ADM 101/97/5B/10#4	X							rule
+ADM 101/97/5B/10#13	X							rule
+ADM 101/97/5B/11#2	X							rule
+ADM 101/97/5B/11#14	X							rule
+ADM 101/98/1#3	X							rule
+ADM 101/98/1#4	X							rule
+ADM 101/98/1#15	0	delirium				-		rule
+ADM 101/98/3A/2#7	2	psychosis or mania				invalided	Three men sent off together, labelled mania and "idiotism" and invalided.	read
+ADM 101/98/3A/2#24	0	epilepsy or seizures	P	seizures	drink	landed to hospital	Fits whenever he drank; one had lasted hours the day before.	read
+ADM 101/98/3A/3#0	2	psychosis or mania	D	undressing;self-neglect		-	Found naked and filthy in midwinter; the surgeon could not decide whether he was mad or pretending.	read
+ADM 101/98/3A/3#3	2	psychosis or mania				-		read
+ADM 101/98/3A/3#5	X							read
+ADM 101/98/3A/3#12	X							read
+ADM 101/98/3A/4#3	2	psychosis or mania			drink, venereal disease	-	Captain's clerk found ashore with his wits gone; the surgeon blamed intemperance and "improprieties".	read
+ADM 101/98/3A/4#24	X							read
+ADM 101/98/3B/1#18	X							rule
+ADM 101/98/3B/4#9	X							read
+ADM 101/98/4#6	0	delirium				-		rule
+ADM 101/98/4#16	X							rule
+ADM 101/99/4/2#2	0	hysteria or functional				-		rule
+ADM 101/99/4/4#2	1	melancholia				-		read
+ADM 101/99/4/4#5	1	melancholia				-		read
+ADM 101/99/4/4#8	1	melancholia				-		read
+ADM 101/99/4/4#32	1	melancholia			Arctic winter	landed to hospital	Four spells of melancholia in an Arctic winter on the Franklin search.	read
+ADM 101/99/4/5#3	0	nostalgia		low mood;foreboding;craving for home		-	A Jamaican seaman in the Arctic, listed with nostalgia: foreboding, fears for his friends and "an eternal craving to return home".	read
+ADM 101/99/4/5#10	1	melancholia		irritable;dyspepsia		-	Irascible to the edge of "maniacal frenzy" in the Arctic winter at Port Leopold.	read
+ADM 101/99/5/1#8	X							rule
+ADM 101/100/1/4#33	0	epilepsy or seizures				-		rule
+ADM 101/100/1/6#14	1	melancholia	S	convinced that he must die;refused help	accused of theft;fever	died	A Chinese gardener shipped in from St Helena, accused of theft and never cleared. Each day he insisted that he would be dead by the next.	read
+ADM 101/100/1/6#16	1	alcohol		seizures	more than a pint of spirits a day	died		read
+ADM 101/100/1/6#17	0	delirium		confused;convulsions	fever	-		read
+ADM 101/100/1/7#11	X							rule
+ADM 101/100/4A/1#6	1	alcohol				died		read
+ADM 101/100/4A/1#10	X							read
+ADM 101/100/4A/1#15	X							read
+ADM 101/100/4A/1#21	1	alcohol				-		read
+ADM 101/100/4A/1#22	1	alcohol				died		read
+ADM 101/100/4A/2#9	X							rule
+ADM 101/100/4B/2#6	X							rule
+ADM 101/100/4C/1#2	1	psychosis or mania		dream taken as evidence;suspicion	drink	recovered	Accused two shipmates of theft on the strength of a "very remarkable dream", and was watched discreetly on return to duty.	read
+ADM 101/100/4C/1#15	1	alcohol				died		read
+ADM 101/101/1#11	X							read
+ADM 101/101/1#18	0	intellectual disability or dementia		consumption		landed to hospital		read
+ADM 101/101/2/1#2	3	psychosis or mania		persecutory delusions;excitement;incoherent		landed to hospital	A young ship's surgeon found in his cabin wild and incoherent, listing the people about to injure him and an imaginary calamity.	read
+ADM 101/101/2/2#2	0	heat		fits;cataleptic for 24 hours	sun at the mast	invalided	Collapsed in the mizzen top, fitted, then lay "cataleptic" for a day.	read
+ADM 101/101/2/2#3	0	heat				-		rule
+ADM 101/101/2/2#13	X							read
+ADM 101/101/4A/1#3	0	epilepsy or seizures				-		rule
+ADM 101/101/4A/1#4	0	delirium				-		rule
+ADM 101/101/4A/1#5	0	epilepsy or seizures	P	fits		landed to hospital	Put ashore because his captain feared that he would fall overboard. A previous ship had already discharged him for the same thing.	read
+ADM 101/101/4A/2#24	X							read
+ADM 101/101/4B/1#2	X							read
+ADM 101/101/4B/1#11	X							read
+ADM 101/101/4B/1#15	X							read
+ADM 101/101/4B/2#14	X							read
+ADM 101/101/6/1#3	X							rule
+ADM 101/101/6/1#13	X							rule
+ADM 101/101/6/2#22	X							rule
+ADM 101/101/6/2#23	X							rule
+ADM 101/101/6/2#24	X							rule
+ADM 101/101/6/2#25	X							rule
+ADM 101/101/6/2#26	X							rule
+ADM 101/101/6/2#43	X							rule
+ADM 101/101/6/2#44	X							rule
+ADM 101/101/6/2#45	X							rule
+ADM 101/101/6/2#46	X							rule
+ADM 101/101/6/3#0	X							rule
+ADM 101/101/6/3#1	X							rule
+ADM 101/101/6/3#2	X							rule
+ADM 101/101/6/3#3	X							rule
+ADM 101/101/6/3#4	X							rule
+ADM 101/101/6/3#5	X							rule
+ADM 101/101/6/3#6	X							rule
+ADM 101/101/6/3#7	X							rule
+ADM 101/101/6/3#8	X							rule
+ADM 101/101/6/3#9	X							rule
+ADM 101/103/1/1#35	X							rule
+ADM 101/103/3/2#25	X							rule
+ADM 101/103/4A#8	0	epilepsy or seizures				-		rule
+ADM 101/103/4A#12	0	intellectual disability or dementia				invalided	Sent aboard by order and at once unfit for any duty through "fatuity".	read
+ADM 101/103/5/3#16	X							rule
+ADM 101/103/5/4#14	X							read
+ADM 101/104/1/1#1	X							read
+ADM 101/104/1/1#6	X							read
+ADM 101/104/1/1#11	X							read
+ADM 101/104/1/2#2	0	epilepsy or seizures				invalided		read
+ADM 101/104/2/1#8	X							rule
+ADM 101/104/2/4#18	0	feigned or doubted	DS	counterfeit fits		invalided	Counterfeited fits and a suicide attempt, then lost half a thumb to his own musket. The captain refused him a pension; the surgeon invalided him anyway.	read
+ADM 101/104/4/1#20	1	epilepsy or seizures	P	violent fits;hates light;wildness in his eyes		sent home	Two years of an "affection of the brain", with violent fits and wildness in his eyes.	read
+ADM 101/104/4/2#14	X							read
+ADM 101/104/4/2#18	X							read
+ADM 101/104/5B/1#12	X							rule
+ADM 101/104/5B/1#17	X							rule
+ADM 101/104/5D/1#2	X							rule
+ADM 101/104/5D/1#13	X							rule
+ADM 101/104/5D/1#31	X							rule
+ADM 101/104/5D/2#6	X							rule
+ADM 101/104/5D/2#18	X							rule
+ADM 101/104/7#3	1	alcohol		sleepless;tremor	drink	recovered	Two days missing ashore, brought back drunk, then sleepless and shaking: delirium tremens in all but name.	read
+ADM 101/104/7#8	0	epilepsy or seizures				-		rule
+ADM 101/104/7#16	X							rule
+ADM 101/105/3/4#0	X							rule
+ADM 101/105/4/3#15	0	delirium				-		rule
+ADM 101/105/5/1#6	2	psychosis or mania				invalided	Held in an asylum near Sydney until a warship could take him home.	read
+ADM 101/105/5/2#3	X							read
+ADM 101/105/5/2#5	X							read
+ADM 101/105/5/2#21	3	psychosis or mania		laughing to himself;night terror;shrieking		recovered	Laughed to himself for days in Tonga, then ran on deck at night shrieking at something only he could see.	read
+ADM 101/105/5/2#22	X							read
+ADM 101/105/5/3#2	X							read
+ADM 101/105/5/3#7	X							read
+ADM 101/105/5/3#8	X							read
+ADM 101/105/7C#6	2	psychosis or mania				-		read
+ADM 101/106/1B/3#2	0	epilepsy or seizures				died	Long epileptic; fell down a hatchway, thought drunk, and died next day.	read
+ADM 101/106/1B/6#34	0	intellectual disability or dementia		fever;cough		landed to hospital		read
+ADM 101/106/3/1#24	X							read
+ADM 101/106/3/3#12	X							rule
+ADM 101/106/3/6#4	X							rule
+ADM 101/106/4/2#1	3	psychosis or mania	FP	excitement;laughing and crying;flushed;fast pulse		-	Broke down as he went on guard: unconscious, then alternate laughing and crying. A quiet reader with "hereditary madness" in the family and an earlier attack.	read
+ADM 101/106/4/2#6	X							read
+ADM 101/106/4/2#12	X							read
+ADM 101/106/4/3#5	X							read
+ADM 101/107/1/1#10	X							rule
+ADM 101/107/1/2#2	X							rule
+ADM 101/107/2A/1#23	0	hysteria or functional		pain with no findings	fell from the main yard	sent to hospital	Nothing explained his pain, but he was "a man of good character", which told against shamming.	read
+ADM 101/107/3A/2#14	0	epilepsy or seizures				-		rule
+ADM 101/107/3A/3#3	X							read
+ADM 101/107/3A/3#5	0	intellectual disability or dementia	P			invalided	Invalided for imbecility in 1853, then sent straight back out to the Crimea with a draft.	read
+ADM 101/107/3B/1#11	1	alcohol				-		rule
+ADM 101/107/3B/2#11	X							read
+ADM 101/107/4/1#14	0	melancholia		low mood;stomach complaint		recovered	One of several French prisoners from the captured Lutine who came aboard sick and despairing.	read
+ADM 101/107/4/1#27	0	melancholia		low mood;fit		recovered	French prisoner, low and dejected after a fit.	read
+ADM 101/107/4/1#28	0	epilepsy or seizures				-		rule
+ADM 101/107/4/1#29	0	melancholia		low mood;vomiting		recovered	French prisoner.	read
+ADM 101/107/4/2#22	1	delirium		confused;tremor;vomiting		exchanged	A French prisoner, two days on the list with tremor, vomiting and a failing mind. Perhaps drink withdrawal.	read
+ADM 101/108/1A/2#26	2	psychosis or mania	S		gout	invalided	The surgeon of HMS Larne, invalided home after an act of self-harm in a "fit of mental alienation".	read
+ADM 101/108/1A/3#2	0	epilepsy or seizures				-		rule
+ADM 101/108/2/1#7	0	epilepsy or seizures				-		rule
+ADM 101/108/2/1#31	0	epilepsy or seizures				-		rule
+ADM 101/108/4B#15	X							rule
+ADM 101/109/2/2#11	1	alcohol				-		rule
+ADM 101/109/2/2#17	1	alcohol				-		rule
+ADM 101/109/2/5#36	0	delirium				-		rule
+ADM 101/109/2/6#17	1	alcohol				-		rule
+ADM 101/109/2/7#20	0	delirium				-		rule
+ADM 101/109/2/8#10	0	delirium				-		rule
+ADM 101/109/2/8#28	X							rule
+ADM 101/109/2/9#17	0	delirium				-		rule
+ADM 101/109/3#5	0	delirium				-		rule
+ADM 101/109/3#6	0	delirium				-		rule
+ADM 101/109/3#7	0	delirium				-		rule
+ADM 101/109/3#8	0	epilepsy or seizures				-		rule
+ADM 101/109/3#9	0	hysteria or functional				-		rule
+ADM 101/109/3#10	1	alcohol				-		rule
+ADM 101/110/1/3#0	X							read
+ADM 101/110/1/4#1	X							rule
+ADM 101/110/2A#8	X							rule
+ADM 101/110/3/1#24	1	alcohol				-		rule
+ADM 101/111/1A#9	X							rule
+ADM 101/111/3#4	0	epilepsy or seizures				-		rule
+ADM 101/111/3#21	0	epilepsy or seizures				-		rule
+ADM 101/111/4#6	X							rule
+ADM 101/111/5/1#8	X							read
+ADM 101/111/5/1#24	0	delirium				-		rule
+ADM 101/111/5/1#40	X							read
+ADM 101/111/5/2#23	2	psychosis or mania				-		read
+ADM 101/111/5/2#41	X							read
+ADM 101/112/1/4#5	1	psychosis or mania			after an accident	recovered	Maniacal for six days after an accident that left no mark, then complained only of his stomach.	read
+ADM 101/112/1/6#15	2	psychosis or mania				-		read
+ADM 101/112/1/6#24	0	epilepsy or seizures				landed to hospital		read
+ADM 101/112/1/6#38	2	psychosis or mania				-		read
+ADM 101/112/3#11	X							read
+ADM 101/112/4/3#4	X							rule
+ADM 101/112/5/1#6	X							rule
+ADM 101/112/5/2#2	X							read
+ADM 101/112/5/2#18	X							read
+ADM 101/112/7B#18	X							rule
+ADM 101/112/7C#5	2	alcohol		sure that he had been dismissed from the service	drink	died	A paymaster in alcohol withdrawal, certain that he had been reported and dismissed. Dead in three days.	read
+ADM 101/112/7C#7	X							read
+ADM 101/113/1A#6	0	epilepsy or seizures				recovered	An engineer on the Franklin search, off Baffin's Bay.	read
+ADM 101/113/1A#12	X							read
+ADM 101/113/1B#3	0	epilepsy or seizures				-		rule
+ADM 101/113/6/1#3	3	psychosis or mania	RS	delusional infestation;ideas of being shunned;persecutory delusions		landed to hospital	Believed he was covered in vermin and shunned by everyone, and that he was to be drowned; begged the chaplain for help.	read
+ADM 101/113/6/1#5	X							read
+ADM 101/114/1/2#0	1	alcohol				-		read
+ADM 101/114/1/2#8	X							read
+ADM 101/114/4A/3#22	0	epilepsy or seizures				-		rule
+ADM 101/114/4A/5#0	X							read
+ADM 101/114/4B/1#12	0	epilepsy or seizures				-		rule
+ADM 101/115/1/1#18	2	psychosis or mania		agitated	eight days after the Battle of Trafalgar	sent to hospital	"Agitated 'diseased' mind": listed and sent ashore at Gibraltar on the same day, eight days after Trafalgar. His ship had been there.	read
+ADM 101/115/3A/1#9	0	delirium				-		rule
+ADM 101/115/3A/1#11	X							read
+ADM 101/115/3A/2#17	X							read
+ADM 101/115/3A/2#18	X							read
+ADM 101/115/3A/2#20	X							read
+ADM 101/115/3A/3#7	0	melancholia		low mood;rigid jaw;clammy		recovered		read
+ADM 101/115/3A/3#8	0	melancholia		low mood;fainting		recovered		read
+ADM 101/115/3A/5#15	1	alcohol	R	violent;noisy;tied to a sofa	drink	died		read
+ADM 101/115/3A/6#4	0	epilepsy or seizures				-		rule
+ADM 101/115/3A/6#14	X							read
+ADM 101/115/3A/7#15	0	epilepsy or seizures		fits growing more frequent		-	For a while an emetic, given half an hour ahead, stopped his predictable fits.	read
+ADM 101/115/3A/8#1	X							read
+ADM 101/115/3B/1#16	3	psychosis or mania	S	swings of anger and joy;sleepless;big appetite		-	Violent swings of anger and joy, sleepless and ravenous: a manic picture in 1802. His messmates had known for months and kept quiet because he still did his work.	read
+ADM 101/115/3B/2#19	X							read
+ADM 101/115/5/2#7	0	epilepsy or seizures		unconscious for days;convulsions	head injury	-		read
+ADM 101/115/5/2#17	X							read
+ADM 101/116/1A/1#15	X							rule
+ADM 101/116/1B/1#5	0	epilepsy or seizures				-		rule
+ADM 101/116/3A/2#21	0	epilepsy or seizures				-		rule
+ADM 101/116/3A/2#24	0	epilepsy or seizures				-		rule
+ADM 101/116/3B/1#2	1	melancholia		anxiety;apprehension;dejection		landed to hospital	Dejection and "apprehension prevailing to a great degree" with no fever recorded.	read
+ADM 101/116/3B/1#3	X							read
+ADM 101/116/3B/1#5	X							read
+ADM 101/116/3B/1#11	X							read
+ADM 101/116/3B/1#12	X							read
+ADM 101/116/3B/1#15	X							read
+ADM 101/116/3B/1#17	X							read
+ADM 101/116/3B/1#18	X							read
+ADM 101/116/3B/1#27	X							read
+ADM 101/116/3B/2#0	0	epilepsy or seizures				-		rule
+ADM 101/116/3B/2#1	X							read
+ADM 101/116/3B/2#3	X							read
+ADM 101/116/3B/2#32	2	psychosis or mania				-		read
+ADM 101/116/4A#2	X							rule
+ADM 101/116/5A#9	1	alcohol				-		rule
+ADM 101/116/6/2#11	3	psychosis or mania		excitement;abusive		-	The ship's purser, taken off in a frenzy of outrageous behaviour and language.	read
+ADM 101/117/2A/1#8	0	epilepsy or seizures				-		rule
+ADM 101/117/2A/2#19	0	epilepsy or seizures				-		rule
+ADM 101/117/5A/3#13	X							rule
+ADM 101/117/5A/3#14	X							rule
+ADM 101/117/5A/3#20	X							rule
+ADM 101/117/5A/3#21	X							rule
+ADM 101/117/5A/3#23	X							rule
+ADM 101/117/5B/3#15	2	psychosis or mania	S	restless;alarming the ship	mistaken for drink at first	landed to hospital	Taken for drunk, then recognised as deranged; kept the whole ship in alarm for a day.	read
+ADM 101/119/1/1#3	X							read
+ADM 101/119/1/1#9	2	melancholia		low mood;crying;fear of being killed		landed to hospital	Low, tearful and afraid of being killed (the last detail from Beck, who read the original). Six days, then the hospital at Ajaccio.	read
+ADM 101/119/2/2#1	3	psychosis or mania		change of character;self-neglect;smiled when reprimanded;neglected his duty	religion, by the name given ("theomania")	invalided	A smart, neat young marine who turned slovenly and careless, and met his officers' reprimands with "a good natured smile". Invalided home within the week.	read
+ADM 101/119/2/2#14	1	alcohol				-		rule
+ADM 101/119/3/7#33	3	alcohol	S	conspiracy against him;crew threatening to throw him overboard;sleepless;took up a cutlass	days of drinking at Cavite	recovered	A ship's carpenter, sure that the crew were plotting to throw him overboard. He burst into the captain's cabin shouting murder, armed himself with a cutlass and sat on deck begging for brandy. Well in ten days.	read
+ADM 101/119/3/8#9	X							read
+ADM 101/119/3/9#0	X							read
+ADM 101/119/3/9#2	1	delirium	R	restless	fractured thigh and kneecap	recovered	Tied in a strait waistcoat to stop him getting up on a shattered leg.	read
+ADM 101/119/3/9#3	0	delirium				-		rule
+ADM 101/119/3/9#4	X							read
+ADM 101/119/3/10#0	X							read
+ADM 101/119/5/8#2	X							rule
+ADM 101/119/5/8#4	X							rule
+ADM 101/120/2#13	X							rule
+ADM 101/120/2#20	X							rule
+ADM 101/120/2#21	X							rule
+ADM 101/120/2#43	0	epilepsy or seizures				-		rule
+ADM 101/120/3A/2#18	0	epilepsy or seizures				-		rule
+ADM 101/120/3A/2#19	0	epilepsy or seizures				-		rule
+ADM 101/120/3A/4#7	1	delirium		furious delirium	sabre wounds to the head	died		read
+ADM 101/120/5A#9	0	epilepsy or seizures				recovered		read
+ADM 101/120/6A#7	0	epilepsy or seizures				-		rule
+ADM 101/120/6A#12	3	psychosis or mania	R	low mood;"furious madness"		landed to hospital	Entered as low-spirited and melancholy, then put in a makeshift strait jacket; the original journal calls it furious madness (Beck).	read
+ADM 101/120/6A#16	0	melancholia		fear;crying;not eating	pressed into a warship	recovered	A boy taken off a Gibraltar privateer against his will, so frightened of the warship that he sobbed and refused all food. Discharged at Gibraltar after two weeks.	read
+ADM 101/120/6A#20	X							read
+ADM 101/120/6A#22	2	psychosis or mania				-		read
+ADM 101/120/6A#23	0	epilepsy or seizures				-		rule
+ADM 101/120/6B/3#12	X							rule
+ADM 101/120/6F#27	X							rule
+ADM 101/121/1/4#0	X							read
+ADM 101/121/3A/3#27	X							rule
+ADM 101/121/3B/1#6	X							rule
+ADM 101/121/3B/2#2	0	delirium				-		rule
+ADM 101/121/3B/5#4	0	delirium				-		rule
+ADM 101/121/3B/6#0	X							read
+ADM 101/121/3C/1#10	0	delirium				-		rule
+ADM 101/121/3C/2#13	X							read
+ADM 101/121/3C/2#16	0	delirium				-		rule
+ADM 101/121/3C/2#18	X							read
+ADM 101/121/3C/3#1	0	delirium				-		rule
+ADM 101/121/3C/3#2	0	delirium				-		rule
+ADM 101/121/3C/4#16	X							rule
+ADM 101/121/3C/6#0	X							rule
+ADM 101/122/1/6#26	X							rule
+ADM 101/122/3/1#2	0	epilepsy or seizures		convulsions	fell from the fore-yard	landed to hospital		read
+ADM 101/122/3/1#3	1	alcohol		great nervous excitement	drink	landed to hospital		read
+ADM 101/122/3/2#1	0	delirium				-		rule
+ADM 101/122/5A/2#8	0	epilepsy or seizures				invalided	Six fits in two weeks, and invalided from the Black Sea fleet.	read
+ADM 101/122/5A/2#12	0	epilepsy or seizures			heavy drinking	invalided	Several fits since June, the first after a bout of heavy drinking.	read
+ADM 101/122/5A/3#2	0	epilepsy or seizures		failing sight		invalided	Several fits since joining the ship, and failing sight.	read
+ADM 101/122/5C/2#2	3	alcohol	P	spectral illusions;suspicion;threatened his attendants;feared he was going mad;did not care if he lived	drink;a fancied grievance	landed to hospital	A marquess's son of 23: sleepless nights full of "spectral illusions", a sober month, then a suspicious, threatening relapse. The surgeon doubted that drink explained it all.	read
+ADM 101/122/5C/2#25	1	alcohol				-		rule
+ADM 101/122/5C/2#26	1	alcohol				-		rule
+ADM 101/123/1A/1#12	0	epilepsy or seizures				-		rule
+ADM 101/123/1B/1#15	X							rule
+ADM 101/123/1B/2#5	X							rule
+ADM 101/123/1B/2#18	X							rule
+ADM 101/123/2C/5#15	X							rule
+ADM 101/123/2C/5#18	X							rule
+ADM 101/123/2C/5#21	X							rule
+ADM 101/123/2C/5#23	X							rule
+ADM 101/123/2C/6#1	X							rule
+ADM 101/123/3/1#19	0	epilepsy or seizures				-		rule
+ADM 101/123/4/3#17	1	alcohol				recovered		read
+ADM 101/123/4/4#29	1	alcohol				recovered		read
+ADM 101/123/7/1#11	0	delirium				-		rule
+ADM 101/124/1A/1#19	2	psychosis or mania	P			-	Insane for nearly six months ashore before he came aboard; passed to a hospital ship within days.	read
+ADM 101/124/1A/2#0	2	psychosis or mania				-		read
+ADM 101/124/1A/2#24	0	epilepsy or seizures				-		rule
+ADM 101/124/1C/1#29	0	epilepsy or seizures				-		rule
+ADM 101/124/1C/3#11	2	psychosis or mania				died	Died after two weeks on the sick list with insanity.	read
+ADM 101/124/2/1#21	X							rule
+ADM 101/124/3/1#23	0	delirium				-		rule
+ADM 101/124/3/2#13	X							rule
+ADM 101/124/3/3#2	0	epilepsy or seizures	P	insensible after six days in the cells	head injury ten years earlier	invalided	Six days in the punishment cells ended with him insensible on the floor.	read
+ADM 101/124/4B/2#7	0	epilepsy or seizures				-		rule
+ADM 101/125/1/4#22	X							rule
+ADM 101/125/2/2#20	1	psychosis or mania		violent crying		-	A boy of 14 sent to the Haslar asylum for uncontrollable crying and refusing to join a tender.	read
+ADM 101/125/3/1#1	X							read
+ADM 101/125/3/1#27	X							read
+ADM 101/125/3/3#11	X							rule
+ADM 101/125/3/4#13	0	feigned or doubted	D					read
+ADM 101/125/3/5#22	X							rule
+ADM 101/125/3/7#8	X							rule
+ADM 101/125/3/11#24	X							rule
+ADM 101/125/3/12#8	X							rule
+ADM 101/125/3/13#12	X							read
+ADM 101/125/3/13#26	X							read
+ADM 101/125/3/13#31	1	alcohol	RS	violence	days of drinking	-	After days of drinking, "seized with violent madness" and restrained.	read
+ADM 101/125/3/14#11	X							read
+ADM 101/125/3/14#12	X							read
+ADM 101/125/5/4#42	0	melancholia				recovered		read
+ADM 101/125/5/7#16	0	other neurological	P		drink	-		read
+ADM 101/125/5/8#1	0	melancholia		hypochondria;variable temper		recovered		read
+ADM 101/125/5/8#12	X							read
+ADM 101/127/1/2#5	X							read
+ADM 101/128/1A#2	1	nervous debility		"mental debility"	fever, after an East African river	invalided	Fever for six weeks after a river expedition, and never right in his mind afterwards.	read
+ADM 101/128/1A#3	1	alcohol				-		rule
+ADM 101/128/1A#9	1	alcohol			drink	landed to hospital		read
+ADM 101/128/1B#9	X							read
+ADM 101/128/1B#16	0	epilepsy or seizures				-		rule
+ADM 101/130/1#7	0	hysteria or functional		convulsions while drilling;nervous shock		invalided	Convulsions at drill without foaming or heavy breathing: the surgeon's own list of why it was not epilepsy.	read
+ADM 101/130/3#17	X							read
+ADM 101/131#7	1	alcohol				-		rule
+ADM 101/135/2#0	2	psychosis or mania				landed to hospital		read
+ADM 101/135/3#0	X							read
+ADM 101/135/3#2	X							read
+ADM 101/135/3#3	X							read
+ADM 101/135/4#9	X							read
+ADM 101/136/1A#4	0	epilepsy or seizures				-		rule
+ADM 101/136/1A#6	0	epilepsy or seizures				-		rule
+ADM 101/136/1A#17	2	psychosis or mania				-	A Krooman, one of the West African seamen the Navy hired on station.	read
+ADM 101/137/2#11	X							read
+ADM 101/137/2#13	0	melancholia	S	low mood;tearful;nervous	confinement below in the store room	-	Yeoman of the stores, "much confined" below. Reported by the ship's police as depressed, he was found nervous and tearful.	read
+ADM 101/137/3#17	0	epilepsy or seizures				-		rule
+ADM 101/137/4#3	X							rule
+ADM 101/139/1#9	0	epilepsy or seizures				-		rule
+ADM 101/139/1#10	0	epilepsy or seizures				-		rule
+ADM 101/139/2#21	X							rule
+ADM 101/139/3#5	X							rule
+ADM 101/139/4#37	0	epilepsy or seizures				-		rule
+ADM 101/139/4#38	0	epilepsy or seizures				-		rule
+ADM 101/140/1#20	1	alcohol				-		rule
+ADM 101/140/1#24	0	heat				-		rule
+ADM 101/143/1A/1#13	0	intellectual disability or dementia		smiled at the captain		invalided	Smiled while the captain was reading out his sentence. The surgeon stepped in, called him weak-minded, and saved him from a flogging.	read
+ADM 101/143/1A/2#12	1	alcohol				-		rule
+ADM 101/143/1A/2#13	1	alcohol				-		rule
+ADM 101/144/1#1	1	intellectual disability or dementia		weak intellect		landed to hospital		read
+ADM 101/144/1#6	X							read
+ADM 101/144/1#8	0	epilepsy or seizures	P	several attacks		invalided		read
+ADM 101/144/2#2	1	delirium		odd behaviour;fever		landed to hospital	Sent in as strange and possibly demented; the hospital found an "obscure fever".	read
+ADM 101/145/1#10	0	heat				-		rule
+ADM 101/151/1#5	0	epilepsy or seizures				-		rule
+ADM 101/151/1#12	1	alcohol				-		rule
+ADM 101/153/1A/2#21	X							rule
+ADM 101/153/1B/2#0	3	psychosis or mania		hallucinations;threats;feeble intellect		-	Strange since boarding, threatening people without cause, and "stated that he heard voices calling him".	read
+ADM 101/154/1#6	0	nervous debility				invalided		read
+ADM 101/155/1#2	0	heat				-		rule
+ADM 101/155/2#12	0	heat				-		rule
+ADM 101/155/2#21	0	heat				-		rule
+ADM 101/155/2#23	0	heat				-		rule
+ADM 101/156/1#22	3	alcohol	S	hallucinations;persecutory delusions	drink	landed to hospital	A Zulu War marine: withdrawal, then voices and the belief that the drill on deck was his execution being prepared.	read
+ADM 101/157/1#5	X							rule
+ADM 101/157/2#10	3	psychosis or mania		persecutory delusions	drink	recovered	Certain men meant to throw him overboard; searched the ship with a drawn sword for an hour and a half.	read
+ADM 101/157/2#11	3	psychosis or mania		illusions;groundless grievances;wasting		invalided	A Chinese sub-lieutenant serving at Durban in 1879, wasted and full of "illusion and groundless grievances".	read
+ADM 101/157/3#11	X							rule
+ADM 101/161/1#4	0	epilepsy or seizures		two violent fits in a month		invalided		read
+ADM 101/161/2#1	X							read
+ADM 101/161/2#11	X							read
+ADM 101/163#25	X							read
+ADM 101/164/1A/1#1	0	epilepsy or seizures				-		rule
+ADM 101/164/1A/1#6	0	alcohol		stupor	a large quantity of shamsoo	-		read
+ADM 101/164/1B#3	X							rule
+ADM 101/164/1B#5	X							rule
+ADM 101/164/1B#7	X							rule
+ADM 101/164/1B#12	X							rule
+ADM 101/165/1#15	3	psychosis or mania		persecutory delusions;talks to himself;tears clothes;self-neglect		invalided	Wandered an island off Canton as if followed, tearing his clothes; fired a rifle towards an officer's quarters.	read
+ADM 101/165/2#11	1	delirium		shock at a sudden death	witnessed death while already feverish	-	Feverish at Macao, he saw a man die suddenly and became delirious from the shock.	read
+ADM 101/165/4#17	3	psychosis or mania				invalided		read
+ADM 101/166/1B/1#19	X							rule
+ADM 101/174/2#7	0	epilepsy or seizures				-		rule
+ADM 101/174/2#15	X							read
+ADM 101/174/2#25	0	heat		insensible;partial paralysis	the stokehold	invalided		read
+ADM 101/174/2#32	1	alcohol			drink	landed to hospital		read
+ADM 101/174/3#0	1	alcohol				-		rule
+ADM 101/174/5#23	0	epilepsy or seizures				-		rule
+ADM 101/177/1#21	X							read
+ADM 101/178/1#0	1	other neurological		intellect unsettled	a blow to the head	invalided	A blow to the head on an earlier ship had "unsettled his intellect" and left him unable to stand sun or drink.	read
+ADM 101/179/2#21	X							read
+ADM 101/179/4#0	X							rule
+ADM 101/181/1#9	X							read
+ADM 101/181/2#4	X							rule
+ADM 101/182/2#4	0	heat			stokehold heat	recovered	Heatstroke in a stokehold at 140°F. He wanted to go straight back in.	read
+ADM 101/183/4#48	0	heat				-		rule
+ADM 101/184/1A/1#17	X							read
+ADM 101/184/1A/1#19	0	heat				-		rule
+ADM 101/184/1A/1#26	X							read
+ADM 101/184/1A/2#3	X							read
+ADM 101/184/1A/2#4	0	epilepsy or seizures		six fits at two-hour intervals		recovered	Six fits in twelve hours off Bahrain, then nothing more.	read
+ADM 101/184/1B#6	3	psychosis or mania		excitement;sleepless;persecutory ideas;threats with weapons;irritable	quarrel with another captain, exhaustion	invalided	A ship's commander in the Persian Gulf: held a pistol to an officer's head, ordered his ship cleared for action against a British one, wrecked his cabin.	read
+ADM 101/184/1B#10	0	heat				-		rule
+ADM 101/184/1B#12	X							read
+ADM 101/184/1B#23	0	heat				-		rule
+ADM 101/185/2#1	X							rule
+ADM 101/185/2#12	X							rule
+ADM 101/185/3#7	0	epilepsy or seizures	P	blank spells while working aloft	earlier syphilis and epilepsy	invalided	Blank spells high in the rigging without a flicker of convulsion: absence or focal seizures.	read
+ADM 101/185/8#14	0	epilepsy or seizures				-		rule
+ADM 101/188/1#2	X							read
+ADM 101/188/2#3	0	melancholia		depression out of proportion to the illness	jaundice	landed to hospital		read
+ADM 101/189/1#3	X							read
+ADM 101/189/1#7	0	epilepsy or seizures				-		rule
+ADM 101/189/1#22	0	heat				-		rule
+ADM 101/189/2#10	X							read
+ADM 101/190/1#15	1	psychosis or mania		headache		-		read
+ADM 101/190/1#17	0	nervous debility		"nervous shock"		recovered		read
+ADM 101/190/1#24	0	heat				-		rule
+ADM 101/191/1A/1#11	0	other neurological		memory loss	fractured skull	invalided	Walked over the edge of a dry dock in the dark. The bones healed; his memory did not.	read
+ADM 101/191/1B/1#14	0	other neurological		tremor of hands and tongue;thick speech;low mood;headache		invalided	Tremor of the tongue, thick speech and depression at 35. Reads like syphilis of the brain, or drink.	read
+ADM 101/191/1B/1#16	1	melancholia		palpitations		invalided		read
+ADM 101/191/1B/1#20	1	intellectual disability or dementia		headache		invalided		read
+ADM 101/191/1C/2#14	0	epilepsy or seizures	FP	two seizures	fell from the main rigging	invalided	Fell from the rigging, then had fits. His father had left the London police with epilepsy, and he had had one at 11.	read
+ADM 101/191/1C/2#18	X							read
+ADM 101/191/1C/4#1	X							read
+ADM 101/192/1B#16	0	nervous debility						read
+ADM 101/192/1B#17	1	alcohol				-		rule
+ADM 101/193/1#6	0	epilepsy or seizures				-		rule
+ADM 101/193/1#7	X							read
+ADM 101/193/1#8	0	heat				-		rule
+ADM 101/193/2#45	0	heat				-		rule
+ADM 101/193/4#29	0	epilepsy or seizures				-		rule
+ADM 101/195/1#18	X							read
+ADM 101/196/2#7	1	alcohol		incoherent;convulsions	drink	died		read
+ADM 101/197/1#1	X							read
+ADM 101/197/1#6	3	epilepsy with psychosis	RF	seizures;delusions	old head injury	invalided	After five hours of convulsions he believed he was riding a steeplechase, then that he was drowning. Thrown from a horse six years before; a brother also had fits.	read
+ADM 101/197/1#7	2	psychosis or mania				died	A distressed British subject in acute mania, who died in a Singapore gaol cell.	read
+ADM 101/197/2#20	0	heat				-		rule
+ADM 101/198/5#3	0	heat				-		rule
+ADM 101/198/5#14	0	heat				-		rule
+ADM 101/199#11	0	epilepsy or seizures				-		rule
+ADM 101/204/1#2	1	alcohol	P	left the ship in delirium	drink	landed to hospital		read
+ADM 101/204/1#9	0	epilepsy or seizures				-		rule
+ADM 101/204/1#24	1	alcohol		hallucinations;excitement	drink	sent to hospital	The chief engineer, in delirium tremens with hallucinations and "high nervous excitement".	read
+ADM 101/204/3#27	1	alcohol				sent to hospital		read
+ADM 101/204/4#41	0	epilepsy or seizures				-		rule
+ADM 101/204/6#5	1	alcohol				recovered		read
+ADM 101/204/6#6	1	alcohol				sent to hospital		read
+ADM 101/204/9#16	1	alcohol				recovered		read
+ADM 101/204/12#38	0	epilepsy or seizures				-		rule
+ADM 101/205/2#5	0	epilepsy or seizures				-		rule
+ADM 101/205/2#14	1	intellectual disability or dementia				invalided		read
+ADM 101/205/2#27	2	melancholia		low mood;crying;dull		-	Found crying alone on the forecastle at Corfu, dull and stupid when examined.	read
+ADM 101/207/1#16	0	epilepsy or seizures				-		rule
+ADM 101/207/1#31	0	intellectual disability or dementia				invalided		read
+ADM 101/207/2#10	2	psychosis or mania				-		read
+ADM 101/207/2#16	0	epilepsy or seizures				-		rule
+ADM 101/207/2#18	0	epilepsy or seizures				-		rule
+ADM 101/208#4	0	epilepsy or seizures				-		rule
+ADM 101/209/1#18	0	epilepsy or seizures				-		rule
+ADM 101/209/1#26	0	epilepsy or seizures		warning signs without the fit;giddiness;headache		landed to hospital		read
+ADM 101/209/2#11	X							rule
+ADM 101/209/2#16	0	other neurological		giddiness;headache		invalided	A year of headache and giddiness, then a faint that lasted an hour and a half.	read
+ADM 101/209/2#24	0	epilepsy or seizures				invalided	One epileptic seizure while on the list for weakness.	read
+ADM 101/209/3#0	X							read
+ADM 101/209/3#23	1	intellectual disability or dementia		failing intellect;could not answer simple questions	syphilis of the brain, in the surgeon's opinion	invalided	Nine years after syphilis he could not answer simple questions, and his messmates said that his mind had been failing.	read
+ADM 101/209/3#29	2	melancholia		low mood;little speech;silly or incoherent answers		landed to hospital	Low and nearly silent, with silly or incoherent answers; labelled dementia at 27.	read
+ADM 101/209/4#27	0	epilepsy or seizures				-		rule
+ADM 101/209/6#10	X							rule
+ADM 101/210#4	2	psychosis or mania				-		read
+ADM 101/210#26	X							read
+ADM 101/211/1#5	0	epilepsy or seizures	P	seizure at the furnace;bitten tongue		invalided		read
+ADM 101/211/1#7	1	delirium		incoherent	a head wound	sent to hospital	Came aboard at Malta talking incoherently but sober, with a cut head that he blamed on somebody in carnival costume. It was the Sunday of Carnival, so he may have been right.	read
+ADM 101/211/2#4	X							read
+ADM 101/211/6#13	0	epilepsy or seizures				-		rule
+ADM 101/213/2#4	X							rule
+ADM 101/216/2#3	0	heat				-		rule
+ADM 101/216/2#4	0	heat				-		rule
+ADM 101/216/3#16	1	intellectual disability or dementia		consumption		invalided	Eighteen years old, admitted with suspected consumption and invalided for dementia.	read
+ADM 101/216/3#18	0	epilepsy or seizures				-		rule
+ADM 101/218/1#8	1	alcohol	RS	low mood	drink	landed to hospital		read
+ADM 101/218/1#13	2	delirium		people sitting in his room;a Newfoundland dog fawning on him and rumpling his hair	yellow fever	died	An assistant surgeon dying of yellow fever saw people sitting in his room, and a Newfoundland dog that fawned on him and rumpled his hair.	read
+ADM 101/218/1#16	0	delirium			yellow fever	died		read
+ADM 101/220#23	1	nervous debility		"mental debility"		invalided		read
+ADM 101/221/8#28	2	psychosis or mania		incontinence;apathy		invalided	Soiled himself without seeming to care; his friends had twice bought him out of the service.	read
+ADM 101/223/4#32	0	epilepsy or seizures				-		rule
+ADM 101/224/1B#26	0	feigned or doubted	D					read
+ADM 101/225/1#8	0	epilepsy or seizures				-		rule
+ADM 101/225/1#34	X							read
+ADM 101/227/1#0	1	alcohol				-		rule
+ADM 101/227/1#19	1	alcohol				-		rule
+ADM 101/227/2#5	1	feigned or doubted	RS	excitement;undressing;repetitive leg movements		-	Written off as shamming, yet twice relapsed into frantic bouts with odd repetitive movements. The surgeon said it looked like neither epilepsy nor mania.	read
+ADM 101/229/1#0	0	delirium		convinced that he would die;headache		sent to hospital	Constant headache and dizziness, sure that he would die, begging to be sent home. Called encephalitis.	read
+ADM 101/229/2#24	X							read
+ADM 101/229/3#7	X							rule
+ADM 101/229/4#15	0	delirium				-		rule
+ADM 101/229/6#50	0	epilepsy or seizures				-		rule
+ADM 101/230/1#13	2	psychosis or mania				invalided		read
+ADM 101/231#4	X							read
+ADM 101/232/1#29	0	epilepsy or seizures				-		rule
+ADM 101/232/2#23	0	epilepsy or seizures				-		rule
+ADM 101/234/3#18	1	alcohol				landed to hospital		read
+ADM 101/235/1#5	0	epilepsy or seizures		fit at the wheel;two more later	put down to constipation	invalided	Had a seizure while steering the ship.	read
+ADM 101/235/1#10	X							read
+ADM 101/235/2#2	X							rule
+ADM 101/238/1A/1#30	0	epilepsy or seizures				-		rule
+ADM 101/239/1#15	2	psychosis or mania		outrageous behaviour;first trouble at 48		invalided	Thirty years of very good conduct, then stripped of rank for acts "so outrageous as to leave no doubt of his insanity". At 48, think frontal or syphilitic.	read
+ADM 101/239/1#17	X							read
+ADM 101/242/1A/1#9	0	epilepsy or seizures				-		rule
+ADM 101/242/1A/6#9	X							rule
+ADM 101/242/1A/6#10	X							rule
+ADM 101/247/1#20	0	epilepsy or seizures	P	lost consciousness while wiping a table		-		read
+ADM 101/247/1#21	X							read
+ADM 101/247/2#8	X							read
+ADM 101/247/5#13	0	epilepsy or seizures				-		rule
+ADM 101/248/1#2	X							read
+ADM 101/248/2#4	1	alcohol	S		none could be found	sent to hospital	Harmed himself without warning at Hobart. He was sober, and nobody could say why.	read
+ADM 101/249/2#8	X							read
+ADM 101/249/4#36	0	epilepsy or seizures				-		rule
+ADM 101/252/1A#4	0	hysteria or functional				-		rule
+ADM 101/252/1A#9	0	hysteria or functional				-		rule
+ADM 101/252/1A#10	0	hysteria or functional				-		rule
+ADM 101/252/1A#32	0	hysteria or functional				-		rule
+ADM 101/252/1A#33	0	hysteria or functional				-		rule
+ADM 101/252/1C#12	1	intellectual disability or dementia				-		read
+ADM 101/252/1E/1#9	0	delirium				-		rule
+ADM 101/253/1A#16	0	infant convulsions				-		rule
+ADM 101/254/1C#7	1	psychosis or mania		violence		died	Twenty-four prisons behind her, violent and "at times partially insane"; died of dysentery.	read
+ADM 101/254/1G#27	1	intellectual disability or dementia				landed to hospital		read
+ADM 101/255/1A#3	0	epilepsy or seizures				-		rule
+ADM 101/255/1A#13	X							read
+ADM 101/255/1D#21	0	infant convulsions				-		rule
+ADM 101/255/1D#23	X							read
+ADM 101/255/1F#7	0	hysteria or functional				-		rule
+ADM 101/256/2#32	0	epilepsy or seizures				-		rule
+ADM 101/256/3#3	X							rule
+ADM 101/256/4#0	0	intellectual disability or dementia		memory gone			A marine pensioner of fifty, "entirely broken down", his memory gone.	read
+ADM 101/256/5#0	X							read
+ADM 101/256/5#7	2	psychosis or mania				-	A Russian soldier, presumably a prisoner of war.	read
+ADM 101/259/1#24	0	heat			stokehold heat	died	An engineer killed by the heat of the stokehold.	read
+ADM 101/259/2#12	X							rule
+ADM 101/261/1#6	2	melancholia	S	mute;would not go to bed;refused Western clothes		died	A Japanese student taken aboard at Yokohama to learn seamanship. Six months later he had stopped speaking to anyone.	read
+ADM 101/262/1#5	0	epilepsy or seizures				-		rule
+ADM 101/262/1#30	0	epilepsy or seizures				-		rule
+ADM 101/262/1#31	0	epilepsy or seizures				-		rule
+ADM 101/262/1#32	0	epilepsy or seizures				-		rule
+ADM 101/263/2#9	X							read
+ADM 101/263/2#14	0	other neurological		discharging sinus;pain;convulsions	syphilis caught seven years earlier	died	Late syphilis reaching the brain: caries of the frontal sinus, then convulsions, then death.	read
+ADM 101/263/2#24	3	psychosis or mania		grandiose delusions;occasional violence;cheerful		-	Believed he was an admiral, Prime Minister and vastly rich, and gave imaginary bishoprics to his friends.	read
+ADM 101/263/2#26	0	epilepsy or seizures				-		rule
+ADM 101/266/1#1	0	epilepsy or seizures				-		rule
+ADM 101/266/1#3	0	epilepsy or seizures				-		rule
+ADM 101/267/1#2	3	psychosis or mania				-		read
+ADM 101/267/1#22	X							read
+ADM 101/269/2#10	X							rule
+ADM 101/271/1#19	X							rule
+ADM 101/271/2#21	0	epilepsy or seizures				-		rule
+ADM 101/271/4#20	0	epilepsy or seizures				-		rule
+ADM 101/272/1#26	0	epilepsy or seizures				-		rule
+ADM 101/272/3#0	0	epilepsy or seizures				-		rule
+ADM 101/272/3#2	0	epilepsy or seizures		seizure;giddiness	work as a diving instructor	landed to hospital	A diving instructor who had a fit straight after showing an admiral round the ship.	read
+ADM 101/272/4#19	1	intellectual disability or dementia		forgetful;got lost;mistakes at work		sent to hospital	An engineer sent home from Vancouver Island who kept getting lost and was passed from consul to consul as far as New York. "Softening of the brain".	read
+ADM 101/272/4#20	3	psychosis or mania	P	grandiose delusions;violence		-	Certain he was groom to the Prince of Wales. Already held as a lunatic in London, then in Lewes prison, and returned to his ship with no word of it.	read
+ADM 101/272/4#21	3	psychosis or mania				-		read
+ADM 101/272/6#17	0	epilepsy or seizures				-		rule
+ADM 101/272/6#26	X							read
+ADM 101/273/2#5	X							rule
+ADM 101/273/2#6	X							rule
+ADM 101/273/2#10	X							rule
+ADM 101/273/3#0	X							read
+ADM 101/275/2#6	2	psychosis or mania				-		read
+ADM 101/275/2#33	0	epilepsy or seizures				-		rule
+ADM 101/275/3#20	2	psychosis or mania				invalided		read
+ADM 101/277/2#5	X							rule
+ADM 101/278#6	0	epilepsy or seizures				-		rule
+ADM 101/279/1#7	3	alcohol		terror of instant violent death;delusions;tremor	drink	recovered	An engineer in terror "from the dread of instant violent death". Ten weeks later he was well, and a total abstainer.	read
+ADM 101/279/3#7	1	alcohol				recovered		read
+ADM 101/280#5	2	psychosis or mania	R	wild talk;pugnacious;starts from sleep		invalided	Unsettled, over-reading and quarrelsome in his grog; kept in a cell under guard.	read
+ADM 101/280#13	0	hysteria or functional		palpitations;sleepless;afraid of sudden death		sent to hospital	A lieutenant who lay awake expecting to drop dead. The surgeon thought it "more a mental than an organic disease". Reads like panic attacks.	read
+ADM 101/281/1A/1#28	1	melancholia				-		read
+ADM 101/281/1A/1#29	2	psychosis or mania				-		read
+ADM 101/281/1A/2#2	1	alcohol				-		rule
+ADM 101/282/2#13	X							rule
+ADM 101/284/1#6	0	epilepsy or seizures		single fit	recent syphilis	-		read
+ADM 101/284/1#8	0	epilepsy or seizures		seven seizures in a day		invalided		read
+ADM 101/284/1#15	X							read
+ADM 101/284/2#23	0	epilepsy or seizures				-		rule
+ADM 101/284/2#47	0	epilepsy or seizures				-		rule
+ADM 101/285/1#23	X							read
+ADM 101/286/1#18	X							read
+ADM 101/286/1#20	0	other neurological		giddiness;tremor;could not concentrate		invalided	A commander who could not use his brain without setting off the giddiness. The label is hard to read: perhaps "ramollissement", softening of the brain.	read
+ADM 101/286/2#5	0	epilepsy or seizures				-		rule
+ADM 101/286/3#5	0	epilepsy or seizures				-		rule
+ADM 101/286/3#6	0	epilepsy or seizures				-		rule
+ADM 101/286/3#11	0	epilepsy or seizures				-		rule
+ADM 101/286/3#12	2	psychosis or mania				invalided		read
+ADM 101/286/3#14	0	epilepsy or seizures				-		rule
+ADM 101/287/1#4	1	alcohol		tremor;low mood	drink	died	Delirium tremens with dropsy and failing kidneys; dead in two days.	read
+ADM 101/287/1#5	1	alcohol			drink	died		read
+ADM 101/287/1#8	1	alcohol	P	nervous excitement;tremor;muttering in his sleep	drink	invalided		read
+ADM 101/287/1#10	1	alcohol		sleepless;headache	drink and sun	recovered	A day ashore in the sun, drinking hard, then a week of delirium tremens.	read
+ADM 101/287/2#0	1	alcohol		furious;struck out wildly on waking	drink	-	Woken from a drunken sleep, he fought the air and put his hand onto a bayonet.	read
+ADM 101/287/2#6	X							read
+ADM 101/287/3#2	X							read
+ADM 101/287/4#1	2	psychosis or mania				invalided		read
+ADM 101/287/4#19	1	alcohol				died		read
+ADM 101/287/4#22	X							read
+ADM 101/287/4#24	X							read
+ADM 101/287/4#29	X							read
+ADM 101/287/4#30	X							read
+ADM 101/287/4#31	X							read
+ADM 101/287/4#37	1	alcohol				recovered		read
+ADM 101/287/6#24	0	alcohol				died	Chronic alcoholism; dead four days after he was admitted.	read
+ADM 101/289/1A#14	0	hysteria or functional		choking sensation;cannot lie down;tremor;dread of imminent death		recovered	Choking, tremor and a "great dread of impending death": a panic attack, written down in 1871.	read
+ADM 101/291/1#11	0	hysteria or functional		fit while being treated		recovered	A "fit" in the sick bay that the surgeon doubted: he "did not foam at the mouth".	read
+ADM 101/291/1#13	0	other neurological				-		rule
+ADM 101/291/1#21	0	alcohol	SP	giddiness	drink	invalided		read
