@@ -1,3 +1,5 @@
-exec(open('/content/wb/lib.py').read())
+exec(open('/content/wb/ftpscan.py').read())
 import subprocess
-P(subprocess.run('grep -v HEAD /content/globs.log | tail -c 7000; echo; grep COL /content/ftp.log; tail -3 /content/ftp.log; ps aux | grep -E "globs|ftp.py" | grep -v grep | wc -l',shell=True,capture_output=True,text=True).stdout); P('CHKEND')
+print(collections.Counter(o[3].lower() for o in out).most_common(60))
+ship('ftplogs',[o for o in out if o[0] in LOGC]); ship('ftpletters',[o for o in out if o[0] not in LOGC])
+P(subprocess.run('grep -v HEAD /content/globs.log | tail -c 7000; tail -1 /content/ftp.log',shell=True,capture_output=True,text=True).stdout); P('CHKEND')
