@@ -1,4 +1,5 @@
 exec(open("/content/wb/jobs2.py").read())
+exec(open("/content/wb/jobs4.py").read())
 exec(open("/content/wb/jobs3.py").read())
 import subprocess,time,os,json,glob,pathlib
 exec(open("/content/wb/lib.py").read())
@@ -10,4 +11,3 @@ if not sh("pgrep -f 'python /content/wb/[r]eader.py'").strip(): subprocess.Popen
 print(sh('date; grep -h Error /content/reader.log | tail -2 | cut -c1-300; tail -n 2 /content/reader.log | cut -c1-200; nvidia-smi | grep "MiB /"; ls /content/read | wc -l; find /content/read -name "*.txt" | wc -l')[-3000:])
 exec(open("/content/wb/scan.py").read())
 scan()
-pages('benjamincummings00benj_0',78,80)
