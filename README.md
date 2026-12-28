@@ -2,11 +2,11 @@
 
 People who went mad at sea, or at the far end of a sea voyage, between 1503 and 1922. They come out of naval surgeons' journals, ships' logs, hospital registers, trials, newspapers, and the papers of the Dutch East and West India Companies.
 
-**4,220 cases. 1,328 of them probable or clear psychosis.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
+**4,239 cases. 1,338 of them probable or clear psychosis.** The rest are what psychosis gets mistaken for, or hides behind: fits, hysteria, delirium, drink, grief and shamming.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Themoojuice/Antique_psychosis_cases/blob/main/ships_log_scraper.ipynb)
 
-**Start with [the cases worth your time](FINDS.md):** about sixty people who are new, strange, overlooked or wrongly called mad.
+**Start with [the cases worth your time](FINDS.md):** about eighty people who are new, strange, overlooked or wrongly called mad.
 
 > **No human has checked this yet.** Claude found, read and scored the cases. Every row links to its source, so look before you quote.
 
@@ -18,7 +18,7 @@ People who went mad at sea, or at the far end of a sea voyage, between 1503 and 
 | [`data/cases.csv`](data/cases.csv) | The master table. One row is one person on one ship or at one post. About 70 rows are groups. |
 | [`CODEBOOK.md`](CODEBOOK.md) | What the columns and scores mean, how the cases were found, and the known biases. |
 | [`data/sources.csv`](data/sources.csv) | Every source: what was searched, what is still shut, and where to dig next. |
-| [`data/logbooks.csv`](data/logbooks.csv) | 4,434 logbooks scanned on the Internet Archive that nobody has typed up. 37 have been read. The notebook works down this list. |
+| [`data/logbooks.csv`](data/logbooks.csv) | 4,434 logbooks scanned on the Internet Archive that nobody has typed up. 40 have been read. The notebook works down this list. |
 | [`data/voyages.csv`](data/voyages.csv) | 1,241 naval surgeons' journals: ship, dates, surgeon, convicts aboard, sick-list entries, cases. These are the denominators. |
 | [`data/seamens_hospital_by_year.csv`](data/seamens_hospital_by_year.csv) | Admissions to the Dreadnought Seamen's Hospital, 1826 to 1922, with the number for each kind of case. |
 | [`data/navy_1830s.csv`](data/navy_1830s.csv) | Every case of "mental disease" the Navy counted in 1830 to 1836, by station. Ship by ship in `navy_1830s_by_ship.csv`. |
@@ -40,9 +40,9 @@ People who went mad at sea, or at the far end of a sea voyage, between 1503 and 
 | Royal Marines discharge papers | 186 | 160 | catalogue descriptions |
 | New Zealand newspapers | 178 | 92 | shipping news and court reports |
 | Typed journals of female convict ships | 106 | 26 | read in full |
-| Scanned whaling and naval logbooks | 34 | 21 | 37 volumes read by machine so far |
+| Scanned whaling and naval logbooks | 34 | 21 | 40 volumes read by machine so far |
 | Emigrant diaries and letters | 22 | 4 | typed up by libraries and volunteers |
-| Trials at the Old Bailey, 1674 to 1913 | 21 | 15 | sworn evidence, typed up in full |
+| Trials at the Old Bailey, 1674 to 1913 | 40 | 25 | sworn evidence, typed up in full |
 | Everything else | 218 | 93 | voyage books, naval logs, typed whaling logs, court martials |
 
 As far as Claude can find, nobody has searched the Dutch papers for madness before.

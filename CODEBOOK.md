@@ -83,7 +83,7 @@ Methods are not recorded anywhere. In `data/catalogue_entries.csv`, 30 entries h
 
 **Dutch company papers.** The handwriting had already been read by machine: by the GLOBALISE project for the East India Company (4.8 million pages) and by the National Archives of the Netherlands for the West India Company (1 million). Claude searched every page for old Dutch words for madness in their many spellings (*krankzinnig, uitzinnig, dol, razend, ijlhoofdig, zinneloos, van zijn zinnen beroofd* and so on), read what turned up, and followed names through neighbouring pages and years. Some of the best pages were also read by eye from the scans. Most cases rest on the machine's text.
 
-**Trials.** Every trial at the Old Bailey from 1674 to 1913, in the project's own open dataset. The ones with a word for madness and several for ships were looked at. Sailors who fell ill ashore were left out.
+**Trials.** Every trial at the Old Bailey from 1674 to 1913, in the project's own open dataset. The 177 that have sailors or ships in them and words or signs of madness were looked at: 40 people. Some were ashore by then (`service` is `shore`).
 
 **Seamen's hospital registers.** All 200,751 admissions were sorted by diagnosis and by how the patient left. Fits, drink and delirium were coded by rule. Everything that mentions insanity, an asylum or a strange state of mind was read.
 
