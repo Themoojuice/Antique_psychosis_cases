@@ -571,6 +571,7 @@ DUTCH = [r"[ck]ran[ckg]{1,3}h?[sz]{1,2}[iy]n|[sz]inn?e?lo{1,2}[sz]|dol[sz]{1,2}i
          r"(gek|geck|dol|mal|rasent|ra[sz]end) (geworden|gewo[ro]d)|insania|lunat|deliri|delireer|[iyj]{0,2}lhoof",
          r"(niet|noch|nog) (wel|regt|recht) ?(bij|by|b[iyj]{1,2}) (s[iyj]{1,2}n|z[iyj]{1,2}n|haar|haer|de)? ?[sz]innen|bu[iyj]{0,2}ten (s[iyj]{1,2}n|z[iyj]{1,2}n|haar|haer|alle)? ?([sz]innen|verstand)|"
          r"(berooft|beroofd|gekrenkt|gekrenckt|onts[ae]t) van (sijn|zijn|syn|zyn|haar|haer|alle)? ?(verst|[sz]in)|[sz]innen (is |was )?(beroofd|berooft|gekrenkt)|verstand (berooft|beroofd|quijt|quyt|gekren|verloo|ontst)"]
+DUTCH_HINT = re.compile('kran|cran|inlo|innlo|inelo|innelo|dol|sinn|zinn|ras|raz|raes|raez|raaz|raas|fren|phren|melan|malan|melen|malen|geword|gewood|gewod|insania|lunat|delir|lhoof|l hoof|verst|beroof|gekren|ontset|ontsat')      # every pattern above needs one of these; looking for them first is ten times quicker
 DUTCH_SEA = re.compile(r"\b(schip\w*|scheep\w*|boo?r[dt]|matroo\w*|bootsg\w*|bosschiet\w*|bosschijt\w*|stuurma\w*|stierma\w*|onderstuur\w*|opperstuur\w*|schipper\w*|sieken?troost\w*|bod[eo]m|zeer?e?ijs|fluijt\w*|konstap\w*|constap\w*|botteli\w*|kajuit\w*|quartierme\w*|uijtgevaren|uytgevaren|"
                        r"overboo?r[dt]|kok|coc?q|jonge[n]?|zeevar\w*|varend\w*|chirurg\w*|derdewaa?k|zee|hooploper|oploper|adelborst|soldaa?e?[dt]\w*|corporaal|sergeant|seylmaker|timmerman|krankbes\w*)\b", re.I)
 DUTCH_ACT = re.compile(r"\b(hosp\w*|zieken?hui\w*|sieken?hui\w*|opgeslo\w*|vast ?ge[sz]\w*|geboei\w*|boeij\w*|ketting\w*|gesprongen|spron\w*|verdron\w*|overleden|gestorven|repatri\w*|patria|nederl\w*|vaderl\w*|gevange\w*|gequets?t|vermoord|gestoken|geslagen|dood|doot|gecureert|genesen|"
@@ -625,7 +626,8 @@ def harvest_voc():
 # ----------------------------------------------------------------------------------------------------------------------
 # 11. Dutch West India Company and the Guianas, 1621-1806: another two million scans read by machine (Zenodo 11209325, CC BY 4.0)
 # ----------------------------------------------------------------------------------------------------------------------
-WEST = {'1.05.01.01': 'first West India Company', '1.05.01.02': 'second West India Company', '1.05.02': 'West Indies committees', '1.05.03': 'Suriname', '1.05.05': 'Berbice', '1.05.06': 'Suriname appeals', '1.05.21': 'Guiana councils and courts', '2.01.28.01': 'West Indies council', '2.01.28.02': 'West Indies council'}
+WEST = {'1.05.01.01': 'first West India Company', '1.05.01.02': 'second West India Company', '1.05.02': 'Council of the Colonies', '1.05.03': 'Society of Suriname', '1.05.05': 'Society of Berbice', '1.05.06': 'scattered West Indian papers',
+        '1.05.21': 'Essequibo, Demerara and Berbice (originals in Georgetown)', '2.01.28.01': 'committee for the colonies in Guinea and America', '2.01.28.02': 'council for the American possessions'}
 def harvest_west():
     import zipfile
     from collections import Counter
@@ -642,7 +644,9 @@ def harvest_west():
             m = re.search(r'NL-HaNA_[\d.]+_(.+?)_(\d{4})\.txt$', p.name.replace('\\', '/'))
             if m: pages[(m[1], int(m[2]))] = p
         text = {k: re.sub(r'\s+', ' ', p.read_text(encoding='utf-8', errors='replace').replace('„', '').replace('¬', '').replace('&amp;', '&')) for k, p in pages.items()}; total += len(text)
+        print(f'   {what}: {len(text)} pages', flush=True)
         for (inv, n), t in sorted(text.items()):
+            if not DUTCH_HINT.search(t.lower()): continue
             m = next((m for m in words.finditer(t) if not re.search(r'[ao]lhoof|xhoof', t[max(0, m.start() - 1):m.end()], re.I)), None)
             if not m: continue
             whole = text.get((inv, n - 1), '')[-700:] + ' // ' + t + ' // ' + text.get((inv, n + 1), '')[:700]; at = whole.index(' // ') + 4 + m.start(); y = Counter(y for k in range(n - 10, n + 11) for y in years.findall(text.get((inv, k), ''))).most_common(1); page = f'NL-HaNA_{a}_{inv}_{n:04d}'
